@@ -1,6 +1,6 @@
 # Wiki
 
-- [Lifetime of a Transaction](https://github.com/fedimint/minimint/wiki/The-life-of-a-Transaction]
+- [Lifetime of a Transaction](https://github.com/fedimint/minimint/wiki/The-life-of-a-Transaction)
 
 # Weekly dev call Agendas
 
