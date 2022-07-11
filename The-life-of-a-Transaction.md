@@ -13,6 +13,12 @@ pub struct Transaction {
     pub outputs: Vec<Output>,
     pub signature: Option<schnorr::Signature>,
 }
+…
+pub enum Input {
+    Mint(<minimint_mint::Mint as FederationModule>::TxInput),
+    Wallet(<minimint_wallet::Wallet as FederationModule>::TxInput),
+    LN(<minimint_ln::LightningModule as FederationModule>::TxInput),
+}
 ```
 
 # Transaction Creation
