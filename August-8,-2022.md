@@ -27,6 +27,7 @@ dx
 - macos build problem https://github.com/fedimint/minimint/pull/290
 - rename https://github.com/fedimint/minimint/pull/293
 - add code walkthrough to fedimint.org?
+- how to schedule this call?
 
 mobile
 - connecting remote clients https://github.com/fedimint/minimint/pull/315
