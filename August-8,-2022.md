@@ -31,6 +31,9 @@ dx
 mobile
 - connecting remote clients https://github.com/fedimint/minimint/pull/315
 - fluttermint https://github.com/futurepaul/fluttermint/pulls
+- test federation http://testfed.xyz/
+- nix-bitcoin deployment https://github.com/fedimint/nix-bitcoin/pull/4
+
 
 
 
