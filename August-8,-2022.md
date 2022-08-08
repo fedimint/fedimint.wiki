@@ -34,5 +34,6 @@ mobile
 - test federation http://testfed.xyz/
 - nix-bitcoin deployment https://github.com/fedimint/nix-bitcoin/pull/4
 
-- discuss modules https://gist.github.com/justinmoon/2e5fd950e963c0e2111e9756d938a493
+module discussion
+- https://gist.github.com/justinmoon/2e5fd950e963c0e2111e9756d938a493
 
