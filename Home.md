@@ -13,3 +13,4 @@
 * [August 1, 2022](https://github.com/fedimint/minimint/wiki/August-1,-2022) 
 * [August 8, 2022](https://github.com/fedimint/minimint/wiki/August-8,-2022) 
 * [August 15, 2022](https://github.com/fedimint/fedimint/wiki/August-15,-2022)
+* [August 22, 2002](https://github.com/fedimint/fedimint/wiki/August-22,-2022)
