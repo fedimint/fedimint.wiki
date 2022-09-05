@@ -1,2 +1,15 @@
 - Should we take meeting notes? That might help people who aren't able to attend ...
 - DPC can't make these calls. Could we reschedule?
+
+- concurrent integration tests https://github.com/fedimint/fedimint/issues/493
+- setup ui https://github.com/fedimint/fedimint/pull/496
+- gateways skips lightning routing https://github.com/fedimint/fedimint/pull/495
+- mint clients skipping gateway https://github.com/fedimint/fedimint/issues/486
+- gateway constructor shouldn't have sideeffects https://github.com/fedimint/fedimint/issues/481
+- hbbft epochs in order https://github.com/fedimint/fedimint/issues/480
+- api versioning https://github.com/fedimint/fedimint/issues/479
+- tor client connections https://github.com/fedimint/fedimint/issues/391#issuecomment-1236230293
+  - https://github.com/paritytech/jsonrpsee/issues/870
+- recover from consensus restart https://github.com/fedimint/fedimint/pull/488
+- renames https://github.com/fedimint/fedimint/pull/492
+- imperative mood https://github.com/fedimint/fedimint/pull/494
