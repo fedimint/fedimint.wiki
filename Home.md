@@ -1,7 +1,3 @@
-# Wiki
-
-- [Lifetime of a Transaction](https://github.com/fedimint/minimint/wiki/The-life-of-a-Transaction)
-
 # Weekly dev call Agendas
 
 * [June 20, 2022](https://github.com/fedimint/minimint/wiki/June-20,-2022-Meeting)
