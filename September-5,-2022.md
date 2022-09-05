@@ -18,3 +18,4 @@
 - distributed key gen https://github.com/fedimint/fedimint/pull/298
 - documentation effort https://github.com/fedimint/fedimint/pull/485
 - client transaction history https://github.com/fedimint/fedimint/compare/master...justinmoon:fedimint:fluttermint
+- initialize gateways with different ports https://github.com/fedimint/fedimint/pull/497/
