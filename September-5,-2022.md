@@ -6,6 +6,7 @@
 - gateways skips lightning routing https://github.com/fedimint/fedimint/pull/495
 - mint clients skipping gateway https://github.com/fedimint/fedimint/issues/486
 - gateway constructor shouldn't have sideeffects https://github.com/fedimint/fedimint/issues/481
+  - https://github.com/fedimint/fedimint/pull/482
 - hbbft epochs in order https://github.com/fedimint/fedimint/issues/480
 - api versioning https://github.com/fedimint/fedimint/issues/479
 - tor client connections https://github.com/fedimint/fedimint/issues/391#issuecomment-1236230293
@@ -13,3 +14,6 @@
 - recover from consensus restart https://github.com/fedimint/fedimint/pull/488
 - renames https://github.com/fedimint/fedimint/pull/492
 - imperative mood https://github.com/fedimint/fedimint/pull/494
+- URLs in configs https://github.com/fedimint/fedimint/pull/466
+- distributed key gen https://github.com/fedimint/fedimint/pull/298
+- documentation effort https://github.com/fedimint/fedimint/pull/485
