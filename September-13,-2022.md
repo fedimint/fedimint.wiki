@@ -10,6 +10,7 @@ News
 - notes https://github.com/fedimint/fedimint/pull/503
 - nix build docs https://github.com/fedimint/fedimint/pull/500
 - this fixed nico's problems https://github.com/fedimint/fedimint/pull/512
+- faucet https://github.com/fedimint/faucet
 
 Current work
 
