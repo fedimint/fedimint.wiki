@@ -1,15 +1,15 @@
-first issues
-- https://github.com/fedimint/fedimint/issues/588
+First issues
+- lightning invoice expiry https://github.com/fedimint/fedimint/issues/588
 - validate denominations https://github.com/fedimint/fedimint/issues/591
 - don't panic if bitcoind not running https://github.com/fedimint/fedimint/issues/590
 
-merges
+Merges
 - test rocksdb https://github.com/fedimint/fedimint/pull/582
 - payment history https://github.com/fedimint/fedimint/issues/569
 - recurring / push payment https://github.com/fedimint/fedimint/issues/559
 - blinded statechain https://github.com/fedimint/fedimint/issues/585
 
-modularization
+Modularization
 - modularization issue https://github.com/fedimint/fedimint/issues/568
 - dpc modularization sketch https://github.com/fedimint/fedimint/pull/546
 - modular description https://github.com/fedimint/fedimint/pull/599
@@ -24,3 +24,5 @@ PRs
 - kody setup ui https://github.com/fedimint/fedimint/pull/584
 - version commands https://github.com/fedimint/fedimint/pull/583
 
+Thinking
+- How to expose fees
