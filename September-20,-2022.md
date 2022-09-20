@@ -4,7 +4,7 @@ first issues
 - don't panic if bitcoind not running https://github.com/fedimint/fedimint/issues/590
 
 merges
-- https://github.com/fedimint/fedimint/pull/582
+- test rocksdb https://github.com/fedimint/fedimint/pull/582
 - payment history https://github.com/fedimint/fedimint/issues/569
 - recurring / push payment https://github.com/fedimint/fedimint/issues/559
 - blinded statechain https://github.com/fedimint/fedimint/issues/585
