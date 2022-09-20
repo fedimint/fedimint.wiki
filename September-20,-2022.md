@@ -1,8 +1,3 @@
-First issues
-- lightning invoice expiry https://github.com/fedimint/fedimint/issues/588
-- validate denominations https://github.com/fedimint/fedimint/issues/591
-- don't panic if bitcoind not running https://github.com/fedimint/fedimint/issues/590
-
 Merges
 - test rocksdb https://github.com/fedimint/fedimint/pull/582
 - payment history https://github.com/fedimint/fedimint/issues/569
@@ -26,3 +21,8 @@ PRs
 
 Thinking
 - How to expose fees
+
+First issues
+- lightning invoice expiry https://github.com/fedimint/fedimint/issues/588
+- validate denominations https://github.com/fedimint/fedimint/issues/591
+- don't panic if bitcoind not running https://github.com/fedimint/fedimint/issues/590
