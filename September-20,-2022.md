@@ -26,3 +26,8 @@ First issues
 - lightning invoice expiry https://github.com/fedimint/fedimint/issues/588
 - validate denominations https://github.com/fedimint/fedimint/issues/591
 - don't panic if bitcoind not running https://github.com/fedimint/fedimint/issues/590
+
+Signet
+- https://github.com/futurepaul/fluttermint/releases/tag/0.0.6
+- https://faucet.sirion.io/
+- https://github.com/justinmoon/webimint
