@@ -14,3 +14,4 @@
 * [September 5, 2022](https://github.com/fedimint/fedimint/wiki/September-5,-2022)
 * [September 13, 2022](https://github.com/fedimint/fedimint/wiki/September-13,-2022)
 * [September 20, 2022](https://github.com/fedimint/fedimint/wiki/September-20,-2022)
+* [September 27, 2022](https://github.com/fedimint/fedimint/wiki/Sepember-27,-2022)
