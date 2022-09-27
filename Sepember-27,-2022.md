@@ -9,29 +9,33 @@
 
 builds
 - android builds https://github.com/fedimint/fedimint/pull/653
-- android 
+- nix build wasm32 https://github.com/fedimint/fedimint/pull/624
 
-- default location for configs https://github.com/fedimint/fedimint/issues/628
-
+setup
+- https://github.com/fedimint/fedimint/pull/584
 - dkg https://github.com/fedimint/fedimint/pull/600
+
+client
 - client state machine https://github.com/fedimint/fedimint/issues/634
 - connection info serialization https://github.com/fedimint/fedimint/issues/614
 - double payments https://github.com/fedimint/fedimint/issues/608
-
 - cli spend exact change https://github.com/fedimint/fedimint/pull/593
 - sled flushing https://github.com/fedimint/fedimint/pull/607
-
-- nix build wasm32 https://github.com/fedimint/fedimint/pull/624
-- database crates https://github.com/fedimint/fedimint/pull/611
-- fix slow external payments https://github.com/fedimint/fedimint/pull/604
 - fix websockets on android https://github.com/fedimint/fedimint/pull/658
+
+database
+- database crates https://github.com/fedimint/fedimint/pull/611
+- db prefix enums https://github.com/fedimint/fedimint/pull/663
+- transactions
+
+other
+- fix slow external payments https://github.com/fedimint/fedimint/pull/604
 - num peers https://github.com/fedimint/fedimint/pull/656
 - bitcoinrpc dyn newtype https://github.com/fedimint/fedimint/pull/668
 - federationapi dyn newtype https://github.com/fedimint/fedimint/pull/671
 - do not retry txns if in blockchain https://github.com/fedimint/fedimint/pull/675
-- db prefix enums https://github.com/fedimint/fedimint/pull/663
-- gateway cancels outgoing https://github.com/fedimint/fedimint/pull/646
 - add names to configs https://github.com/fedimint/fedimint/pull/652
+- default location for configs https://github.com/fedimint/fedimint/issues/628
 
 testing / flakiness
 - lightning flakiness fix https://github.com/fedimint/fedimint/pull/661
