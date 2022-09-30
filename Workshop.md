@@ -34,7 +34,7 @@ Until we merge [distributed key generation](https://github.com/fedimint/fedimint
 	- Past in client & federation configs sent to you by dealer
 	- Click "download configs"
 
-Network permitting, QR might work with Fluttermint. It did for 2/2 federation Justin + Kody ran in cloud. Connection string will work with `mint-client-cli` which can be run in `docker` as well. You can find [all options for `mint-client-cli` here](https://github.com/fedimint/fedimint/blob/master/docs/dev-running.md#other-options). 
+Network permitting, QR might work with Fluttermint. It did for 2/2 federation Justin + Kody ran in cloud. Connection string will work with `mint-client-cli` which can be run in `docker` as well. You can find [all subcommands for `mint-client-cli` here](https://github.com/fedimint/fedimint/blob/master/docs/dev-running.md#other-options). 
 
 If this server also ran the fedimintd command above, these configs should already be in $PWD/demo due to volume mounting. If not this could download them with:
 
