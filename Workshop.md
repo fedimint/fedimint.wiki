@@ -16,6 +16,8 @@ Follow the logs with:
 docker logs -f  <CONTAINER_ID>
 ```
 
+Open http://127.0.0.1:17440/ in your browser.
+
 Until we merge [distributed key generation](https://github.com/fedimint/fedimint/pull/600), one server acts as dealer and generates all configs and others download them manually from the dealer.
 
 - Dealer
