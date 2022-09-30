@@ -42,7 +42,13 @@ If this server also ran the fedimintd command above, these configs should alread
 docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint join-federation <connection-string>
 ```
 
-You can set a `bash` alias `alias mint-client="docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint"` for easier interaction with the client.
+You can set a `bash` alias
+
+```
+alias mint-client="docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint"
+```
+
+for easier interaction with the client.
 
 
 Handy docker things:
