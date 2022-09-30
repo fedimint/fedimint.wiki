@@ -1,3 +1,7 @@
+For prague:
+* `bitcoind` address: `bitcoin:bitcoin@192.168.52.146:18443`
+* to exchange configs: https://gist.github.com/
+
 Create a directory called `workshop`, which you can remove afterwards to remove all data created by the containers. All following commands are run inside this `workshop` directory.
 
 ```
