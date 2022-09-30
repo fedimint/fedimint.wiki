@@ -21,6 +21,8 @@ Open <http://127.0.0.1:17440/> in your browser.
 
 Until we merge [distributed key generation](https://github.com/fedimint/fedimint/pull/600), one server acts as dealer and generates all configs and others download them manually from the dealer.
 
+You will need your IP address for the steps below. You can get in the terminal with `ip a` and look at your wireless interface.
+
 - Dealer
 	- Click "Get Started"
 	- Enter your IP
