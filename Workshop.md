@@ -4,16 +4,10 @@ To run `fedimintd` via `docker` with the container name `fedimintd`:
 docker run -d --name fedimintd -p 17440:17440 -p 17340:17340 -p 17240:17240 -v $PWD/demo:/var/fedimint fedimint/fedimintd:f69f4fe5c5acb548751c937ddb614f4bf6df3162 fedimintd /var/fedimint/mint.json /var/fedimint/mint.db --run-setup
 ```
 
-To get the logs, get the container ID first:
-
-```
-docker ps -f name=fedimintd
-```
-
 Follow the logs with:
 
 ```
-docker logs -f  <CONTAINER_ID>
+docker logs -f fedimintd
 ```
 
 Open http://127.0.0.1:17440/ in your browser.
