@@ -45,3 +45,4 @@ docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb5487
 
 Handy docker things:
 - If `ctrl-c` doesn't work to kill `docker`, try `docker ps` and `docker kill <container-id>`
+- If you get the error that the container name is already in use, you can remove the container with `docker rm fedimintd`.
