@@ -1,3 +1,10 @@
+Create a directory called `workshop`, which you can remove afterwards to remove all data created by the containers. All following commands are run inside this `workshop` directory.
+
+```
+mkdir workshop
+cd workshop
+```
+
 To run `fedimintd` via `docker` with the container name `fedimintd`:
 
 ```
@@ -10,7 +17,7 @@ Follow the logs with:
 docker logs -f fedimintd
 ```
 
-Open http://127.0.0.1:17440/ in your browser.
+Open <http://127.0.0.1:17440/> in your browser.
 
 Until we merge [distributed key generation](https://github.com/fedimint/fedimint/pull/600), one server acts as dealer and generates all configs and others download them manually from the dealer.
 
@@ -34,21 +41,20 @@ Until we merge [distributed key generation](https://github.com/fedimint/fedimint
 	- Past in client & federation configs sent to you by dealer
 	- Click "download configs"
 
-Network permitting, QR might work with Fluttermint. It did for 2/2 federation Justin + Kody ran in cloud. Connection string will work with `mint-client-cli` which can be run in `docker` as well. You can find [all subcommands for `mint-client-cli` here](https://github.com/fedimint/fedimint/blob/master/docs/dev-running.md#other-options). 
+Network permitting, QR might work with Fluttermint. It did for 2/2 federation Justin + Kody ran in cloud. Connection string will work with `mint-client-cli`, which can be run in `docker` as well. You can find [all subcommands for `mint-client-cli` here](https://github.com/fedimint/fedimint/blob/master/docs/dev-running.md#other-options). 
 
-If this server also ran the fedimintd command above, these configs should already be in $PWD/demo due to volume mounting. If not this could download them with:
-
-```
-docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint join-federation <connection-string>
-```
-
-You can set a `bash` alias
+You can create a temporary alias in your current shell called `mint-client` for easier interaction with the client:
 
 ```
 alias mint-client="docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint"
 ```
 
-for easier interaction with the client.
+If this server also ran the fedimintd command above, these configs should already be in `$PWD/demo` due to volume mounting. If not this could download them with:
+
+```
+mint-client join-federation <connection-string>
+```
+
 
 
 Handy docker things:
