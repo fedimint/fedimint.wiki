@@ -1,0 +1,54 @@
+To run `fedimintd` via `docker` with the container name `fedimintd`:
+
+```
+docker run -d --name fedimintd -p 17440:17440 -p 17340:17340 -p 17240:17240 -v $PWD/demo:/var/fedimint fedimint/fedimintd:f69f4fe5c5acb548751c937ddb614f4bf6df3162 fedimintd /var/fedimint/mint.json /var/fedimint/mint.db --run-setup
+```
+
+To get the logs, get the container ID first:
+
+```
+docker ps -f name=fedimintd
+```
+
+Follow the logs with:
+
+```
+docker logs -f  <CONTAINER_ID>
+```
+
+Until we merge [distributed key generation](https://github.com/fedimint/fedimint/pull/600), one server acts as dealer and generates all configs and others download them manually from the dealer.
+
+- Dealer
+	- Click "Get Started"
+	- Enter your IP
+	- Click "Create a Federation"
+	- For each guardian they would like to add:
+		- Click "add guardian". Enter their name and connection string.
+	- To run federation, enter federation name and bitcoin-rpc connection string (`user:password@host:port`). Then click "Start your Federation".
+	  - IPv6 IPs not supported here, but if we need to we could add them tomorrow before the workshop.
+  - Send client and server configs to each player
+    - ("Copy" button might not work if browser doesn't trust the host)
+
+- Player
+	- Click "Get Started"
+	- Enter your IP
+	- Click "Join a Federation"
+	- Copy connection string and send to the dealer
+		- ("Copy" button might not work if browser doesn't trust the host)
+	- Past in client & federation configs sent to you by dealer
+	- Click "download configs"
+
+Network permitting, QR might work with Fluttermint. It did for 2/2 federation Justin + Kody ran in cloud. Connection string will work with `mint-client-cli` which can be run in `docker` as well. If this server also ran the fedimintd command above, these configs should already be in $PWD/demo due to volume mounting. If not this could download them with:
+
+```
+docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint join-federation <connection-string>
+```
+
+Now you should actually be able to exercise the federation:
+
+```
+docker run -v $PWD/demo:/var/fedimint fedimint/mint-client-cli:f69f4fe5c5acb548751c937ddb614f4bf6df3162 mint-client-cli /var/fedimint ln-invoice 1 foo
+```
+
+Handy docker things:
+- If `ctrl-c` doesn't work to kill `docker`, try `docker ps` and `docker kill <container-id>`
