@@ -61,6 +61,57 @@ If this server also ran the fedimintd command above, these configs should alread
 mint-client join-federation <connection-string>
 ```
 
+## Deposit some coins
+
+Get your fedimint address
+```
+$ mint-client peg-in-address
+<DEPOSIT_ADDRESS>
+```
+
+Send 0.0001000 btc to the peg-in address. This returns the transaction ID
+```
+$ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=bitcoin sendtoaddress <DEPOSIT_ADDRESS> 0.00001000
+<TRANSACTION_ID>
+```
+
+Get new btc address to mine to
+```
+$ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=bitcoin getnewaddress
+<BTC_ADDRESS>
+```
+
+Mine 20 block to just generated address
+```
+$ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=bitcoin generatetoaddress 20 <BTC_ADDRESS>
+```
+
+Generate the proofs using the transaction ID obtained above.
+```
+$ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=bitcoin gettxoutproof '["<TRANSACTION_ID>"]'
+<PROOF_HEX_STRING>
+```
+
+
+Get the raw transaction for the transaction ID.
+```
+$ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=bitcoin getrawtransaction <TRANSACTION_ID>
+<RAW_TRANSACTION>
+```
+
+
+Finalize Peg-in <proof> <raw_transaction>
+```
+$ mint-client peg-in <PROOF_HEX_STRING> <RAW_TRANSACTION>
+```
+
+
+Show your total amount with `info`.
+
+```
+mint-client info
+```
+
 
 
 Handy docker things:
