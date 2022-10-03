@@ -1,0 +1,31 @@
+- do not retry transactions https://github.com/fedimint/fedimint/pull/675
+- wrap gateway https://github.com/fedimint/fedimint/pull/669
+- split out fedimintd https://github.com/fedimint/fedimint/pull/684
+- container improvements https://github.com/fedimint/fedimint/pull/705/files
+- mint-client-cli -> fedimint-cli https://github.com/fedimint/fedimint/pull/713
+- parametarize bitcoind https://github.com/fedimint/fedimint/pull/715
+- improve dyn_newtype_define https://github.com/fedimint/fedimint/pull/728
+- publish to docker with master tag https://github.com/fedimint/fedimint/pull/732
+- inject FedimintConsensus into FedimintServer https://github.com/fedimint/fedimint/pull/730
+- expose expiry in invoices https://github.com/fedimint/fedimint/pull/727
+- don't panic if gateway cant send across channel https://github.com/fedimint/fedimint/pull/716
+- nightly rustfmt https://github.com/fedimint/fedimint/pull/707
+- await_outgoing_contract_execution doesn't ignore http error https://github.com/fedimint/fedimint/pull/722
+- cli logging level https://github.com/fedimint/fedimint/pull/712
+- gw architecture https://github.com/fedimint/fedimint/pull/709
+- docker-compose https://github.com/fedimint/fedimint/pull/702
+- enum db prefixes https://github.com/fedimint/fedimint/pull/663
+- db transactions https://github.com/fedimint/fedimint/pull/581
+- dkg https://github.com/fedimint/fedimint/pull/600
+- setup ui https://github.com/fedimint/fedimint/pull/584
+
+bug reports
+- db replacing element https://github.com/fedimint/fedimint/issues/726
+
+- encrypt configs at rest https://github.com/fedimint/fedimint/issues/724
+- verify tls certs with fingerprint https://github.com/fedimint/fedimint/issues/723
+- set log level of cln plugin https://github.com/fedimint/fedimint/issues/721
+- invoices without amounts https://github.com/fedimint/fedimint/issues/701
+- json for api / db structs https://github.com/fedimint/fedimint/issues/700
+- initialize gateway with federation code https://github.com/fedimint/fedimint/issues/699
+- tmuxinator millisat denominations https://github.com/fedimint/fedimint/issues/674
