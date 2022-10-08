@@ -103,8 +103,13 @@ $ bitcoin-cli -regtest -rpcconnect=192.168.52.146 -rpcpassword=bitcoin -rpcuser=
 Finalize peg-in:
 ```
 $ mint-client peg-in <PROOF_HEX_STRING> <RAW_TRANSACTION>
+<ANOTHER_TRANSACTION_ID>
 ```
 
+Fetch it:
+```
+$ mint-client fetch
+```
 
 Show your total amount with `info`.
 
