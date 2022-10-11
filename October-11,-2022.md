@@ -16,11 +16,6 @@ modularization
 - [remove feeconsensus](https://github.com/fedimint/fedimint/pull/763)
 - [dynamic api endpoint registration](https://github.com/fedimint/fedimint/pull/752)
 
-- [fix dkg attack](https://github.com/fedimint/fedimint/pull/762)
-- [roast](https://github.com/fedimint/fedimint/issues/761)
-
-- [holepunching](https://github.com/fedimint/fedimint/issues/744)
-
 ln
 - [gw pr](https://github.com/fedimint/fedimint/pull/709)
 - [gw testing](https://github.com/fedimint/fedimint/issues/742)
@@ -35,5 +30,8 @@ other
 - [make logging quieter](https://github.com/fedimint/fedimint/issues/751)
 - [stable federation identity](https://github.com/fedimint/fedimint/issues/754)
 - [authenticate with federation](https://github.com/fedimint/fedimint/issues/755)
+- [fix dkg attack](https://github.com/fedimint/fedimint/pull/762)
+- [roast](https://github.com/fedimint/fedimint/issues/761)
+- [holepunching](https://github.com/fedimint/fedimint/issues/744)
 
 
