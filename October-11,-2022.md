@@ -22,12 +22,11 @@ ln
 - [gw testing](https://github.com/fedimint/fedimint/issues/742)
 - [set expiry](https://github.com/fedimint/fedimint/issues/749)
 - [cln_rpc improvements](https://github.com/fedimint/fedimint/issues/748)
-
+- [can set invoice expiry](https://github.com/fedimint/fedimint/pull/727)
 
 other
 - [rnd traits](https://github.com/fedimint/fedimint/pull/738)
 - [tagging dockerhub releases](https://github.com/fedimint/fedimint/pull/732)
-- [can set invoice expiry](https://github.com/fedimint/fedimint/pull/727)
 - [make logging quieter](https://github.com/fedimint/fedimint/issues/751)
 - [stable federation identity](https://github.com/fedimint/fedimint/issues/754)
 - [authenticate with federation](https://github.com/fedimint/fedimint/issues/755)
