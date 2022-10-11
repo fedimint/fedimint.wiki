@@ -1,3 +1,4 @@
+news
 - Single digit open prs 🎉. Let's try to keep it this way.
 - Delete discord channels?
 - Show GitPod
