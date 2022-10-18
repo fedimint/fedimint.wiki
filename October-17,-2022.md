@@ -1,0 +1,10 @@
+- cln shouldn't crash if federation is offline https://github.com/fedimint/fedimint/issues/783
+- bitvec https://github.com/fedimint/fedimint/issues/796
+- liquidity attacks https://github.com/fedimint/fedimint/issues/801
+- some progress with dkg + setup ui https://github.com/kodylow/fedimint/tree/new-setup-ui
+- replace `clightningrpc` dep https://github.com/fedimint/fedimint/pull/784
+- gateway actors with message routing https://github.com/fedimint/fedimint/pull/794
+- don't compile rocksdb https://github.com/fedimint/fedimint/pull/799
+- modularization wip https://github.com/fedimint/fedimint/pull/782
+- gateway cln module https://github.com/fedimint/fedimint/pull/769
+- prefixes https://github.com/fedimint/fedimint/pull/663
