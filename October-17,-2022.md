@@ -8,3 +8,17 @@
 - modularization wip https://github.com/fedimint/fedimint/pull/782
 - gateway cln module https://github.com/fedimint/fedimint/pull/769
 - prefixes https://github.com/fedimint/fedimint/pull/663
+- debug builds in ci https://github.com/fedimint/fedimint/pull/798
+- debug builds for dev work https://github.com/fedimint/fedimint/pull/767
+- fedimint-derive improvement https://github.com/fedimint/fedimint/pull/797
+- `ModuleDecodable<M>` https://github.com/fedimint/fedimint/pull/795
+- git worktree https://github.com/fedimint/fedimint/pull/793
+- federation transactions https://github.com/fedimint/fedimint/pull/791
+- fix version command https://github.com/fedimint/fedimint/pull/786
+- warn debian users about tmux issues https://github.com/fedimint/fedimint/pull/781
+- justin tried and failed to get gitpod working https://gitpod.io/#https://github.com/justinmoon/fedimint/tree/gitpod
+- webpki everywhere except wasm https://github.com/fedimint/fedimint/pull/780
+- better log levels for cli https://github.com/fedimint/fedimint/pull/779
+- gateway message channels https://github.com/fedimint/fedimint/pull/768
+- bootstrap script https://github.com/fedimint/fedimint/pull/766
+- remove `FeeConsensus` https://github.com/fedimint/fedimint/pull/763
