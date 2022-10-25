@@ -18,8 +18,9 @@ GW
 - [Gateway info](https://github.com/fedimint/fedimint/issues/818)
 - [Auth](https://github.com/fedimint/fedimint/pull/837)
 - [Persist gateway configurations](https://github.com/fedimint/fedimint/issues/817)
-- [LND progress](https://github.com/justinmoon/fedimint/tree/lnd)
 - [Gateway registrations with retries](https://github.com/fedimint/fedimint/pull/840)
+- [Gateway requests with federation id](https://github.com/fedimint/fedimint/pull/820)
+- [LND progress](https://github.com/justinmoon/fedimint/tree/lnd)
 
 Testing
 - [Weird lint error](https://github.com/fedimint/fedimint/pull/836)
