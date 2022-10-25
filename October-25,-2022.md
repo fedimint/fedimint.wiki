@@ -10,11 +10,14 @@ Modularizatoin
 - Abstract module errors https://github.com/fedimint/fedimint/pull/839
 - [fedimint-bitcoind crate](https://github.com/fedimint/fedimint/pull/823)
 - [fedimintd-testing](https://github.com/fedimint/fedimint/pull/822)
+- [move core into fedimint-api](https://github.com/fedimint/fedimint/pull/816)
+- [Decodable](https://github.com/fedimint/fedimint/pull/821)
 
 GW
-- [Persist gateway configurations](https://github.com/fedimint/fedimint/issues/817)
+- [Gateway cli](https://github.com/fedimint/fedimint/pull/802)
 - [Gateway info](https://github.com/fedimint/fedimint/issues/818)
 - [Auth](https://github.com/fedimint/fedimint/pull/837)
+- [Persist gateway configurations](https://github.com/fedimint/fedimint/issues/817)
 - [LND progress](https://github.com/justinmoon/fedimint/tree/lnd)
 - [Gateway registrations with retries](https://github.com/fedimint/fedimint/pull/840)
 
@@ -28,4 +31,5 @@ Testing
 
 Other
 - [indexeddb crate](https://github.com/fedimint/fedimint/issues/841)
+- [client db transactions](https://github.com/fedimint/fedimint/pull/805)
 - [DOS](https://github.com/fedimint/fedimint/issues/826)
