@@ -30,7 +30,10 @@ Testing
 - [Timing tweaks](https://github.com/fedimint/fedimint/pull/838)
 - Test coverage?
 
-Other
+DB
 - [indexeddb crate](https://github.com/fedimint/fedimint/issues/841)
 - [client db transactions](https://github.com/fedimint/fedimint/pull/805)
+- [database inspection tool](https://github.com/fedimint/fedimint/issues/331)
+
+Other
 - [DOS](https://github.com/fedimint/fedimint/issues/826)
