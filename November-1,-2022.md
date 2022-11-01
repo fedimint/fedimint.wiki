@@ -1,6 +1,6 @@
-- standups?
+General
 
-- bitcoind_rpc crate https://github.com/fedimint/fedimint/pull/823
+- Text standups in Discord?
 
 bugs & flakiness
 - timing tweaks https://github.com/fedimint/fedimint/pull/838
@@ -17,6 +17,7 @@ db
 - wasm-compatible db crate https://github.com/fedimint/fedimint/issues/841
 
 modularization
+- bitcoind_rpc crate https://github.com/fedimint/fedimint/pull/823
 - abstract module errors https://github.com/fedimint/fedimint/pull/839
 - don't pass rng into `FedimintModule` https://github.com/fedimint/fedimint/pull/845
 
@@ -29,6 +30,7 @@ gateway
 - invoice for specific federation https://github.com/fedimint/fedimint/pull/869
 
 deterministic ecash
+- https://github.com/fedimint/fedimint/pull/811
 - test fix https://github.com/fedimint/fedimint/pull/864
 
 Other
