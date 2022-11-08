@@ -1,5 +1,6 @@
 gateway
 
+- [Register gateways](https://github.com/fedimint/fedimint/pull/870)
 - [Register federation in shell](https://github.com/fedimint/fedimint/pull/891)
 - [Hash federation id](https://github.com/fedimint/fedimint/pull/892/files)
 - [Receive invoice to specific federation](https://github.com/fedimint/fedimint/pull/869)
