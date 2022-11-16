@@ -18,7 +18,12 @@ Tests
 - [optimize ring in debug builds](https://github.com/fedimint/fedimint/pull/907)
 - [don't do pbkdf2 in debug builds](https://github.com/fedimint/fedimint/pull/908)
 - [stop retrying bitcoind](https://github.com/fedimint/fedimint/pull/911)
+- [run tests on all targets](https://github.com/fedimint/fedimint/pull/856#issuecomment-1317330905)
 
 Other
 - [multiplexing](https://github.com/fedimint/fedimint/pull/905)
 - [mutexes](https://github.com/fedimint/fedimint/issues/916)
+- [inherit workspace](https://github.com/fedimint/fedimint/pull/896)
+- [DKG UI](https://github.com/justinmoon/fedimint/tree/ui-dkg)
+- [language bindings](https://github.com/thunderbiscuit/fedimint-ffi-template)
+
