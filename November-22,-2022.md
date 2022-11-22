@@ -1,8 +1,3 @@
-upgrades 
-* serialized struct versions https://github.com/fedimint/fedimint/issues/951
-* sanity check configs and versions when connecting https://github.com/fedimint/fedimint/issues/950
-* shutdown at specific epoch https://github.com/fedimint/fedimint/issues/948
-
 dkg / setup
 * addresses https://github.com/fedimint/fedimint/pull/953
 * split configs https://github.com/fedimint/fedimint/issues/960
@@ -30,10 +25,13 @@ gateway
 * fix docs https://github.com/fedimint/fedimint/pull/929
 * docs https://github.com/fedimint/fedimint/pull/927
 
-testing
-* generic await https://github.com/fedimint/fedimint/pull/942
+upgradability
+* serialized struct versions https://github.com/fedimint/fedimint/issues/951
+* sanity check configs and versions when connecting https://github.com/fedimint/fedimint/issues/950
+* shutdown at specific epoch https://github.com/fedimint/fedimint/issues/948
 
 other
 * coin selection policies https://github.com/fedimint/fedimint/issues/962
 * fix rejoin consensus https://github.com/fedimint/fedimint/pull/954
 * remove clientd https://github.com/fedimint/fedimint/pull/952
+* generic await https://github.com/fedimint/fedimint/pull/942
