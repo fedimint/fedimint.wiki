@@ -14,7 +14,9 @@ modularization
 
 db
 * conflict filter https://github.com/fedimint/fedimint/pull/961
+* weird bug https://discord.com/channels/990354215060795454/990354215878688860/1044389742923493448
 * db dump https://github.com/fedimint/fedimint/pull/922
+* lock https://discord.com/channels/990354215060795454/990354215878688860/1044641091766464613
 
 gateway
 * panic https://github.com/fedimint/fedimint/issues/925
