@@ -19,6 +19,7 @@ modularization
 
 db
 * conflict filter https://github.com/fedimint/fedimint/pull/961
+* db dump https://github.com/fedimint/fedimint/pull/922
 
 gateway
 * panic https://github.com/fedimint/fedimint/issues/925
