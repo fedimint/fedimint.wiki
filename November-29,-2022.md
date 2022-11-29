@@ -10,6 +10,7 @@ Deployment problems
 - Fetch contracts via cli https://github.com/fedimint/fedimint/pull/991
 - Load gateway config from disk https://github.com/fedimint/fedimint/pull/992
 - Increase number of client connections https://github.com/fedimint/fedimint/pull/1001
+- Binaries https://github.com/fedimint/fedimint/issues/1008
 
 Backup
 - Backup https://github.com/fedimint/fedimint/pull/928
