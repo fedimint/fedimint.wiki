@@ -13,6 +13,7 @@ other
 * pretty logs https://github.com/fedimint/fedimint/pull/1040
 * contract tracker https://github.com/fedimint/fedimint/issues/1050
 * improve anyhow usage https://github.com/fedimint/fedimint/issues/1031
+* close websockets on inactivity https://github.com/fedimint/fedimint/issues/1017
 
 consensus
 * missing previous epoch https://github.com/fedimint/fedimint/pull/1025
@@ -39,6 +40,7 @@ gateway
 * saving config can fail https://github.com/fedimint/fedimint/pull/1056
 * wrong port / protocol https://github.com/fedimint/fedimint/issues/1047
 * version hash broken https://github.com/fedimint/fedimint/issues/1046
+* channel closures https://github.com/fedimint/fedimint/issues/1018
 
 db
 * more async https://github.com/fedimint/fedimint/pull/1032
