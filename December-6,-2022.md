@@ -1,12 +1,7 @@
-
-refactors
+misc
 * remove no_consensus_db https://github.com/fedimint/fedimint/pull/975
 * remove lifetimes from clients https://github.com/fedimint/fedimint/pull/1020
-
-cli
-* flexible `api` command https://github.com/fedimint/fedimint/pull/1012
-
-other
+* flexible `api` cli command https://github.com/fedimint/fedimint/pull/1012
 * remove bincode https://github.com/fedimint/fedimint/pull/1014
 * don't generate client config in configgen https://github.com/fedimint/fedimint/pull/1024
 * dkg logging improvement https://github.com/fedimint/fedimint/pull/1013
