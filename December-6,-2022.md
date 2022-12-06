@@ -27,9 +27,9 @@ mint
 
 gateway
 * test auth https://github.com/fedimint/fedimint/pull/1019
-* fix crash on invalid member string https://github.com/fedimint/fedimint/pull/1021
 * `test_auth` https://github.com/fedimint/fedimint/pull/1023
 * more tests https://github.com/fedimint/fedimint/pull/1027
+* fix crash on invalid member string https://github.com/fedimint/fedimint/pull/1021
 * spurious errors https://github.com/fedimint/fedimint/pull/1034
 * async mutexes https://github.com/fedimint/fedimint/pull/1041
 * show mint pubkey https://github.com/fedimint/fedimint/pull/1060
