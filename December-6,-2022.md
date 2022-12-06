@@ -11,7 +11,7 @@ other
 * don't generate client config in configgen https://github.com/fedimint/fedimint/pull/1024
 * dkg logging improvement https://github.com/fedimint/fedimint/pull/1013
 * pretty logs https://github.com/fedimint/fedimint/pull/1040
-* contract tracker https://github.com/fedimint/fedimint/issues/1050
+* conflict tracker https://github.com/fedimint/fedimint/issues/1050
 * improve anyhow usage https://github.com/fedimint/fedimint/issues/1031
 * close websockets on inactivity https://github.com/fedimint/fedimint/issues/1017
 
