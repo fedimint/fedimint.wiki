@@ -17,6 +17,7 @@ other
 
 consensus
 * missing previous epoch https://github.com/fedimint/fedimint/pull/1025
+* "not contributing valid epoch sigs" https://github.com/fedimint/fedimint/issues/1039
 
 recovery
 * ecash recovery https://github.com/fedimint/fedimint/pull/1015
