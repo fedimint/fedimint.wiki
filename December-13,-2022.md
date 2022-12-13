@@ -38,4 +38,4 @@ lightning
 - detect offline gateways https://github.com/fedimint/fedimint/issues/1094
 - save config https://github.com/fedimint/fedimint/pull/1096
 - enforce expiry https://github.com/fedimint/fedimint/pull/1074
-- new plugin design https://github.com/fedimint/fedimint/issues/1103#issuecomment-1347391916
+- new plugin design https://github.com/fedimint/fedimint/issues/1103
