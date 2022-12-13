@@ -11,6 +11,7 @@ refactors
 - don't log sensitive info https://github.com/fedimint/fedimint/issues/1098
 - fedimint-testing crate https://github.com/fedimint/fedimint/pull/1069
 - denomination sets https://github.com/fedimint/fedimint/pull/1072
+  - would be nice to have a way to produce ecash tokens without deleting from db. separate call to remove from db.
 
 recovery
 - core ecash recovery logic https://github.com/fedimint/fedimint/pull/1015
