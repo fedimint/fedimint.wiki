@@ -10,6 +10,7 @@ refactors
 - refactor configs to prepare for splitting them https://github.com/fedimint/fedimint/pull/1101#event-8018906523
 - don't log sensitive info https://github.com/fedimint/fedimint/issues/1098
 - fedimint-testing crate https://github.com/fedimint/fedimint/pull/1069
+- denomination sets https://github.com/fedimint/fedimint/pull/1072
 
 recovery
 - core ecash recovery logic https://github.com/fedimint/fedimint/pull/1015
@@ -19,9 +20,6 @@ recovery
 - fedimint-cli commands https://github.com/fedimint/fedimint/pull/1095#event-8014800679
 - fixes https://github.com/fedimint/fedimint/pull/1107
 - docs https://github.com/fedimint/fedimint/pull/1108
-
-
-- denomination sets https://github.com/fedimint/fedimint/pull/1072
 
 modularization
 - newtypes for module and decoder registries https://github.com/fedimint/fedimint/pull/1076
