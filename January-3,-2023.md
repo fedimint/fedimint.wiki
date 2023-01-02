@@ -1,0 +1,1 @@
+- How to do UIs? OK with Sensei-style react app in the repo? Or ability to embed one?
