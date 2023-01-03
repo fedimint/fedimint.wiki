@@ -34,6 +34,14 @@ Other
 - actions-rs https://github.com/fedimint/fedimint/issues/1172
 - Alternate block sources https://github.com/fedimint/fedimint/issues/1187
   - In combo with Sauron we wouldn't need bitcoind https://github.com/lightningd/plugins/tree/master/sauron
+- New crate for derivable secrets https://github.com/fedimint/fedimint/pull/1173
+- Encodable wrapper for Serializable types https://github.com/fedimint/fedimint/pull/1164
+
+Deployment
+
+- Static binaries https://github.com/fedimint/fedimint/issues/1008
+- Justin's docker experiments
+
 
 DKG
 
