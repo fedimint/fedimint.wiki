@@ -1,2 +1,50 @@
+General Questions
+
 - How to do UIs? OK with Sensei-style react app in the repo? Or ability to embed one?
+  - https://github.com/fedimint/fedimint/issues/1144
+  - https://github.com/fedimint/fedimint/pull/1155
 - How should we build APIs? Websockets? HTTP? gRPC?
+- How to pass passwords into CLIs? https://github.com/fedimint/fedimint/issues/1176#issuecomment-1368017954
+- What units should our CLIs use? https://github.com/fedimint/fedimint/issues/1177
+- Which config should API urls go in https://github.com/fedimint/fedimint/pull/1142#issuecomment-1369182636
+- Federation ID https://github.com/fedimint/fedimint/issues/754#issuecomment-1369896633
+
+Lightning
+
+- non-determinism issue in tests https://github.com/fedimint/fedimint/issues/222#issuecomment-1368065312
+- pubkey https://github.com/fedimint/fedimint/pull/1175
+- Gateway RPC https://github.com/fedimint/fedimint/pull/1143
+- Channel ids https://github.com/fedimint/fedimint/pull/1180
+- Gateway CLI ecash ops https://github.com/fedimint/fedimint/issues/1178 
+- Gateway as a module
+- Increase outgoing contract timeouts https://github.com/fedimint/fedimint/pull/1182
+
+Modules
+
+- FederationModuleConfigGen manipulates configs https://github.com/fedimint/fedimint/pull/1174
+- Backup request type https://github.com/fedimint/fedimint/pull/1179
+
+Database
+
+- Read-only transactions https://github.com/fedimint/fedimint/pull/1161#pullrequestreview-1233301090
+
+Other
+
+- Change IFederationApi https://github.com/fedimint/fedimint/issues/1169
+- actions-rs https://github.com/fedimint/fedimint/issues/1172
+- Alternate block sources https://github.com/fedimint/fedimint/issues/1187
+  - In combo with Sauron we wouldn't need bitcoind https://github.com/lightningd/plugins/tree/master/sauron
+
+DKG
+
+- Announce address https://github.com/fedimint/fedimint/issues/1188
+- Logging https://github.com/fedimint/fedimint/issues/1176
+- stderr https://github.com/fedimint/fedimint/pull/1185
+- Create dir https://github.com/fedimint/fedimint/issues/1183
+- It panics too much. This is OK for a CLI, but not for communicating with a UI
+
+
+Conclusion
+
+- What should we cover in-depth on Thursday?
+- Any new ideas for the new year? How could we improve? Any goals?
