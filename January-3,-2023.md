@@ -19,7 +19,6 @@ Lightning
 - Increase outgoing contract timeouts https://github.com/fedimint/fedimint/pull/1182
 - LN gateways christmas edition https://github.com/fedimint/fedimint/pull/1168
 - Extend gateway RPC https://github.com/fedimint/fedimint/pull/1165
-- Read gateway dir via utils https://github.com/fedimint/fedimint/pull/1166/files
 - pubkey https://github.com/fedimint/fedimint/pull/1175
 
 Modules
