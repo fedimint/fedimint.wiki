@@ -1,1 +1,2 @@
 - How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
+- Where to get Fedi schwag
