@@ -1,2 +1,1 @@
 - How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
-- When Fedimint mainnet
