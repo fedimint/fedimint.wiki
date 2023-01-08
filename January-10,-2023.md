@@ -1,2 +1,3 @@
 - How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
 - Gateway admin UI. Highlights and progress so far...
+- module hackathon https://twitter.com/fedibtc/status/1610303187160027138?s=20
