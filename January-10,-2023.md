@@ -1,8 +1,3 @@
-Questions
-
-- How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
-- Our docs are consistently outdated ...
-- multiple reviews? does this work?
 
 Database
 
@@ -74,6 +69,13 @@ Modularization
 - module id w/ version https://github.com/fedimint/fedimint/issues/1235
 - Module building docs https://github.com/fedimint/fedimint/pull/1200
 - module hackathon https://twitter.com/fedibtc/status/1610303187160027138?s=20
+
+Questions
+
+- How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
+- Our docs are consistently outdated ...
+- multiple reviews? does this work?
+
 
 Thursday
 
