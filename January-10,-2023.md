@@ -20,6 +20,7 @@ Naming
 
 Lightning
 
+- admin UI
 - short channel ids https://github.com/fedimint/fedimint/pull/1180
 - decision to make RPC translation microservice
 - interface in gRPC https://github.com/fedimint/fedimint/pull/1143
