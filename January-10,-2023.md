@@ -6,10 +6,10 @@ Questions
 
 Database
 
-- Migrations discussion w/ dpc & mistercoolguy https://github.com/fedimint/fedimint/issues/1265#issuecomment-1376722927
 - Remove polling https://github.com/fedimint/fedimint/pull/1197
 - Remove Sled https://github.com/fedimint/fedimint/pull/1270
 - Code version https://github.com/fedimint/fedimint/pull/1257
+- Migrations discussion w/ dpc & mistercoolguy https://github.com/fedimint/fedimint/issues/1265#issuecomment-1376722927
 
 Naming
 
