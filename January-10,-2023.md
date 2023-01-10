@@ -1,7 +1,6 @@
 Questions
 
 - How to name binaries? `foo-bar` or `foo_bar` or `foobar` or something else?
-- Gateway admin UI. Highlights and progress so far...
 - Our docs are consistently outdated ...
 - multiple reviews? does this work?
 
