@@ -19,13 +19,13 @@ Naming
 
 Lightning
 
-- admin UI
 - short channel ids https://github.com/fedimint/fedimint/pull/1180
 - decision to make RPC translation microservice
 - interface in gRPC https://github.com/fedimint/fedimint/pull/1143
 - cln extension https://github.com/fedimint/fedimint/pull/1224
 - gatewayd client of extension service https://github.com/fedimint/fedimint/pull/1198
 - MPP https://github.com/fedimint/fedimint/issues/1241
+- admin UI
 
 Setup
 
