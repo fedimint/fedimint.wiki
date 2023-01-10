@@ -25,7 +25,7 @@ Lightning
 - cln extension https://github.com/fedimint/fedimint/pull/1224
 - gatewayd client of extension service https://github.com/fedimint/fedimint/pull/1198
 - MPP https://github.com/fedimint/fedimint/issues/1241
-- admin UI
+- admin UI: https://mintgate.vercel.app/
 
 Setup
 
