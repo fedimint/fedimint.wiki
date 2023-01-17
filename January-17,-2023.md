@@ -50,12 +50,14 @@ Modules
 * ModuleGen tuyped and erased https://github.com/fedimint/fedimint/issues/1303
 * module_decode_stubs https://github.com/fedimint/fedimint/issues/1332
 * Store decoders inside db https://github.com/fedimint/fedimint/pull/1282
+* Unify module registries https://github.com/fedimint/fedimint/pull/1364
 
 Client
-* client erros shttps://github.com/fedimint/fedimint/issues/1304
+* client errors shttps://github.com/fedimint/fedimint/issues/1304
 * don't rely on 404 https://github.com/fedimint/fedimint/issues/1335
   * broader question: what kind of API do we have?
 * add network to info https://github.com/fedimint/fedimint/pull/1284
+* Change IFederationAPI https://github.com/fedimint/fedimint/pull/1323
 
 Wallet
 * Electrum https://github.com/fedimint/fedimint/pull/1363
@@ -88,3 +90,4 @@ DB
 * remove sled https://github.com/fedimint/fedimint/pull/1270
 * cross-compile sqlite crate in nix https://github.com/fedimint/fedimint/pull/1366
 * Inject module_instance_id https://github.com/fedimint/fedimint/pull/1331
+* Remove openssl dep https://github.com/fedimint/fedimint/pull/1360
