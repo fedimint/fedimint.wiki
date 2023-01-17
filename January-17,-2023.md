@@ -9,8 +9,6 @@ Lightning
 * cln extension https://github.com/fedimint/fedimint/pull/1295
 * gatewayd https://github.com/fedimint/fedimint/pull/1337
 * connect https://github.com/fedimint/fedimint/pull/1365
-* moduleGen https://github.com/fedimint/fedimint/pull/1320
-* ModuleGen https://github.com/fedimint/fedimint/pull/1326
 * Don't create zero amount outputs https://github.com/fedimint/fedimint/pull/1328
 
 Consensus
@@ -22,6 +20,14 @@ Consensus
 * Replace get_last_epoch with get_epoch_count https://github.com/fedimint/fedimint/issues/1340
 * Transaction replays https://github.com/fedimint/fedimint/issues/1347
 * Verify consensus config hash https://github.com/fedimint/fedimint/pull/1281
+
+DB
+* dbtool https://github.com/fedimint/fedimint/pull/1321
+* raw_find_by_prefix stream https://github.com/fedimint/fedimint/issues/1322
+* remove sled https://github.com/fedimint/fedimint/pull/1270
+* cross-compile sqlite crate in nix https://github.com/fedimint/fedimint/pull/1366
+* Inject module_instance_id https://github.com/fedimint/fedimint/pull/1331
+* Remove openssl dep https://github.com/fedimint/fedimint/pull/1360
 
 Renames
 * finality delay https://github.com/fedimint/fedimint/issues/1277
@@ -51,6 +57,8 @@ Modules
 * module_decode_stubs https://github.com/fedimint/fedimint/issues/1332
 * Store decoders inside db https://github.com/fedimint/fedimint/pull/1282
 * Unify module registries https://github.com/fedimint/fedimint/pull/1364
+* moduleGen https://github.com/fedimint/fedimint/pull/1320
+* ModuleGen https://github.com/fedimint/fedimint/pull/1326
 
 Client
 * client errors shttps://github.com/fedimint/fedimint/issues/1304
@@ -83,11 +91,3 @@ Deployment / Usage
 Logging
 * Better logging https://github.com/fedimint/fedimint/pull/1305
 * better logging https://github.com/fedimint/fedimint/pull/1357
-
-DB
-* dbtool https://github.com/fedimint/fedimint/pull/1321
-* raw_find_by_prefix stream https://github.com/fedimint/fedimint/issues/1322
-* remove sled https://github.com/fedimint/fedimint/pull/1270
-* cross-compile sqlite crate in nix https://github.com/fedimint/fedimint/pull/1366
-* Inject module_instance_id https://github.com/fedimint/fedimint/pull/1331
-* Remove openssl dep https://github.com/fedimint/fedimint/pull/1360
