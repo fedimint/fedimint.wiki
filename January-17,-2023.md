@@ -1,5 +1,6 @@
 Questions
 
+* Move dev call to discord in future?
 * How to get more test coverage?
 
 Lightning
