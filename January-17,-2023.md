@@ -6,6 +6,7 @@ Lightning
 * cln extension https://github.com/fedimint/fedimint/pull/1295
 * gatewayd https://github.com/fedimint/fedimint/pull/1337
 * connect https://github.com/fedimint/fedimint/pull/1365
+* connect UI https://mintgate.vercel.app/
 * Don't create zero amount outputs https://github.com/fedimint/fedimint/pull/1328
 
 Consensus
