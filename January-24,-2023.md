@@ -1,4 +1,4 @@
 - Manmeet tracing demo
 - https://github.com/fedimint/fedimint/issues/287
 - dbg!() is handy
-- https://github.com/fedimint/fedimint/blob/master/fedimint-api/src/db/mem_impl.rs#L52-L58 looks handy
+- https://github.com/fedimint/fedimint/blob/master/fedimint-api/src/db/mem_impl.rs#L52-L58 looks handy ... let's make a debugging.md and share all our tricks
