@@ -1,1 +1,2 @@
 - Manmeet tracing demo
+- https://github.com/fedimint/fedimint/issues/287
