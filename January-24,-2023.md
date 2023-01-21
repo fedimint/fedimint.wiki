@@ -5,3 +5,4 @@
 - made a bunch of github issue tags https://github.com/fedimint/fedimint/issues/labels
   - should we make a tracking issue tag
 - Moved a bunch of github issues to discussion https://github.com/fedimint/fedimint/discussions
+- debugging.md https://github.com/fedimint/fedimint/pull/1357#discussion_r1083334600
