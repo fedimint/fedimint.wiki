@@ -4,3 +4,5 @@
 * better multithreaded recovery https://github.com/fedimint/fedimint/pull/1582
 * versioning https://github.com/fedimint/fedimint/pull/1579
 * logging improvements starter pack https://github.com/fedimint/fedimint/pull/1571
+* parallel rust tests https://github.com/fedimint/fedimint/pull/1592
+* threshold-crypto not optimized in debug https://github.com/fedimint/fedimint/pull/1587/files
