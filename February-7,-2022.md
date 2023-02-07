@@ -14,12 +14,10 @@ Dev env
 * restart https://github.com/fedimint/fedimint/pull/1589
 * logging improvements https://github.com/fedimint/fedimint/pull/1571
 
-
 Lightning
 * Improve performance of gateway main loop https://github.com/fedimint/fedimint/issues/1603
 * Log more https://github.com/fedimint/fedimint/pull/1565
 * upstream cln logging fix https://github.com/ElementsProject/lightning/issues/5954
-
 
 Client
 * Make it faster https://github.com/fedimint/fedimint/issues/1595
@@ -37,6 +35,7 @@ Tests
 * optimize threshold crypto in tests https://github.com/fedimint/fedimint/pull/1587
 
 DB
+* https://github.com/fedimint/fedimint/pull/1605
 * find by prefix https://github.com/fedimint/fedimint/pull/1596
 * block in place https://github.com/fedimint/fedimint/pull/1568
 * example migration https://github.com/fedimint/fedimint/pull/1567
