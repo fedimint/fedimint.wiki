@@ -8,6 +8,7 @@ Lightning
 * gatewayd route hints https://github.com/fedimint/fedimint/pull/1671
 
 Modules and refactors
+Reference arch https://github.com/fedimint/fedimint/blob/master/docs/modular-architecture.md
 
 * Make decoder extensible https://github.com/fedimint/fedimint/pull/1661
 * fedimint-server doesn't depend on modules https://github.com/fedimint/fedimint/pull/1647
