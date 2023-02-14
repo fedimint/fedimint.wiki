@@ -6,6 +6,7 @@ Setup
 Lightning
 
 * gatewayd route hints https://github.com/fedimint/fedimint/pull/1671
+* Mintgate is getting better! When testnet? https://mintgate.vercel.app/
 
 Modules and refactors
 
