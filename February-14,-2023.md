@@ -21,6 +21,10 @@ Client
 * Bech32 connect string https://github.com/fedimint/fedimint/pull/1660
 * verify client config https://github.com/fedimint/fedimint/pull/1626
 
+Consensus
+* moar replay protection https://github.com/fedimint/fedimint/pull/1619
+* versioning https://github.com/fedimint/fedimint/pull/1579
+
 DB
 * Dummy migration https://github.com/fedimint/fedimint/pull/1567
 
@@ -33,10 +37,6 @@ DX / CI
 * justfile https://github.com/fedimint/fedimint/blob/master/justfile
 * tokio-console https://github.com/fedimint/fedimint/pull/1620
 * millisats parsing https://github.com/fedimint/fedimint/pull/1615
-
-Consensus
-* moar replay protection https://github.com/fedimint/fedimint/pull/1619
-* versioning https://github.com/fedimint/fedimint/pull/1579
 
 Other
 * Recovery tool https://github.com/fedimint/fedimint/pull/1649
