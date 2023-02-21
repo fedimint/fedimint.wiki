@@ -19,7 +19,7 @@ lightning
 - switch to new gateway in tests https://github.com/fedimint/fedimint/pull/1717
 - remove ln_gateway https://github.com/fedimint/fedimint/pull/1718
 - lnd https://github.com/fedimint/fedimint/pull/1719
-- gatewayd tests https://github.com/fedimint/fedimint/pull/1703
+- gatewayd tests proposal https://github.com/fedimint/fedimint/pull/1702
 - retry tests https://github.com/fedimint/fedimint/pull/1687
 
 client
