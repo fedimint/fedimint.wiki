@@ -26,6 +26,7 @@ client
 - bech32 connect string https://github.com/fedimint/fedimint/pull/1660
 - update cli to new connect string https://github.com/fedimint/fedimint/pull/1721
 - query strategy for backups https://github.com/fedimint/fedimint/issues/1697
+- single use invites https://github.com/fedimint/fedimint/issues/1727
 
 ci / dev env / tests
 - spurious rebuilds https://github.com/fedimint/fedimint/pull/1720
