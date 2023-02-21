@@ -1,3 +1,6 @@
+Questions
+- do dev calls in discord?
+
 db
 - taking self https://github.com/fedimint/fedimint/pull/1695
 - fix send requirements https://github.com/fedimint/fedimint/pull/1656
@@ -10,7 +13,6 @@ core
 - esplora https://github.com/fedimint/fedimint/pull/1564
 - simplify configgen https://github.com/fedimint/fedimint/pull/1700
 - very weird error https://github.com/fedimint/fedimint/issues/1708
-
 
 wallet
 - check peg-out validity https://github.com/fedimint/fedimint/issues/1693
