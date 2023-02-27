@@ -22,6 +22,8 @@ Lightning
 - don't pkill https://github.com/fedimint/fedimint/pull/1768
 - shutdown extension https://github.com/fedimint/fedimint/pull/1765
 - shutdown extension https://github.com/fedimint/fedimint/pull/1775
+- tests reorg https://github.com/fedimint/fedimint/pull/1703
+- test suite proposal https://github.com/fedimint/fedimint/pull/1702
 
 Modules
 - distributed_gen interface https://github.com/fedimint/fedimint/pull/1749
