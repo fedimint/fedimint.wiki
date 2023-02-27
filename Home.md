@@ -35,3 +35,4 @@
 * [February 7, 2023](https://github.com/fedimint/fedimint/wiki/February-7,-2022)
 * [February 14, 2023](https://github.com/fedimint/fedimint/wiki/February-14,-2023)
 * [February 21, 2023](https://github.com/fedimint/fedimint/wiki/February-21,-2023)
+* [February 27, 2023](https://github.com/fedimint/fedimint/wiki/February-27,-2023)
