@@ -1,8 +1,10 @@
-Every Monday we do a "dev call" where we all code changes made in the previous week, and on Thursdays we do a "deep dive" where we go in-depth on a single topic. 
+### Developer calls
 
-[Here is a public calendar with times and links for these meetings](https://calendar.google.com/calendar/embed?src=fedimintcalendar%40gmail.com). 
+Every Monday we do a "dev call" where we all code changes made in the previous week, and on Thursdays we do a "deep dive" where we go in-depth on a single topic.
 
-### Weekly dev call Agendas
+[Here is a public calendar with times and links for these meetings](https://calendar.google.com/calendar/embed?src=fedimintcalendar%40gmail.com).
+
+### Monday Dev Call Agendas
 
 * [June 20, 2022](https://github.com/fedimint/minimint/wiki/June-20,-2022-Meeting)
 * [June 27, 2022](https://github.com/fedimint/minimint/wiki/June-27,-2022)
