@@ -48,3 +48,4 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 * [March 27, 2023](https://github.com/fedimint/fedimint/wiki/March-27,-2023)
 * [April 3, 2023](https://github.com/fedimint/fedimint/wiki/April-3,-2023)
 * [April 10, 2023](https://github.com/fedimint/fedimint/wiki/April-10,-2023)
+* [April 17, 2023](https://github.com/fedimint/fedimint/wiki/April-17,-2023)
