@@ -61,7 +61,7 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 
 Recordings
 
-- [July 6 deep dive](https://bitcointv.com/w/vAAsEBFNvXgLh2njLvDvbG)
+- [bitcointv.com](https://bitcointv.com/c/fedimint_dev/videos)
 
 # Deep dive ideas
 
