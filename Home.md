@@ -59,6 +59,10 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 * [July 3, 2023](https://github.com/fedimint/fedimint/wiki/July-3,-2023)
 * [July 10, 2023](https://github.com/fedimint/fedimint/wiki/July-10,-2023)
 
+Recordings
+
+- [July 6 deep dive](https://bitcointv.com/w/vAAsEBFNvXgLh2njLvDvbG)
+
 # Deep dive ideas
 
 - load test tool
