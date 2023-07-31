@@ -61,6 +61,7 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 * [July 17, 2023](https://github.com/fedimint/fedimint/wiki/July-17,-2023)
 * [July 24, 2023](https://github.com/fedimint/fedimint/wiki/July-24,-2023)
 * [July 31, 2023](https://github.com/fedimint/fedimint/wiki/July-31,-2023)
+
 Recordings
 
 - [bitcointv.com](https://bitcointv.com/c/fedimint_dev/videos)
