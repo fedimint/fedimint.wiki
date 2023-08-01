@@ -1,6 +1,6 @@
 # Last week
 
-<prs and issues>
+`<prs and issues>`
 
 # This week
 
