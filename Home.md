@@ -4,6 +4,8 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 
 [Here is a public calendar with times and links for these meetings](https://calendar.google.com/calendar/embed?src=fedimintcalendar%40gmail.com).
 
+[dev call template](https://github.com/fedimint/fedimint/wiki/Dev-call-template)
+
 ### Monday Dev Call Agendas
 
 * [June 20, 2022](https://github.com/fedimint/minimint/wiki/June-20,-2022-Meeting)
@@ -61,6 +63,8 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 * [July 17, 2023](https://github.com/fedimint/fedimint/wiki/July-17,-2023)
 * [July 24, 2023](https://github.com/fedimint/fedimint/wiki/July-24,-2023)
 * [July 31, 2023](https://github.com/fedimint/fedimint/wiki/July-31,-2023)
+
+
 
 ### Recordings
 
