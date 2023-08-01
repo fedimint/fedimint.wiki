@@ -1,8 +1,8 @@
-Last week
+# Last week
 
-[[prs]]
+<prs and issues>
 
-This week
+# This week
 
 - standup etc
 
