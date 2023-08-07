@@ -69,8 +69,3 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 ### Recordings
 
 - [bitcointv.com](https://bitcointv.com/c/fedimint_dev/videos)
-
-### Deep dive ideas
-
-- load test tool
-- grafana tool
