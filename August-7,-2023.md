@@ -17,6 +17,7 @@
 
 ### Consensus:
 - refine the atomic broadcast before switch: https://github.com/fedimint/fedimint/pull/2881
+- validation https://github.com/fedimint/fedimint/pull/2897
 - fix: purge "block height", use "block count": https://github.com/fedimint/fedimint/pull/2878
 - Config API: Config Verification is not strictly enforced: https://github.com/fedimint/fedimint/issues/2817
 
@@ -37,6 +38,7 @@
 
 ### Misc
 - Update cln-rpc to 0.1.3: https://github.com/fedimint/fedimint/issues/2884
+- Remove fedimint-sqlite https://github.com/fedimint/fedimint/pull/2894
 
 # This week
 
