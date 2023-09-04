@@ -19,25 +19,6 @@
 | #2610 | [Tor Support Tracking Issue](https://github.com/fedimint/fedimint/issues/2610) | oleonardolima | open | 2023-05-31 13:02:12 | 2023-08-28 16:44:27 | 4 |  |
 
 
-# Closed Issues
-
-| Number | Title | User | State | Created At | Updated At | Comments | Labels |
-|--------|-------|------|-------|------------|------------|----------|--------|
-| #3087 | [RPC error messages sometimes contain entire stack traces](https://github.com/fedimint/fedimint/issues/3087) | wbobeirne | closed | 2023-09-01 20:32:09 | 2023-09-02 18:54:13 | 0 |  |
-| #3068 | [Add node alias to `list_gateways` response](https://github.com/fedimint/fedimint/issues/3068) | wbobeirne | closed | 2023-08-30 22:57:56 | 2023-09-02 07:51:47 | 0 | lightning |
-| #2038 | [Make extra LN gateway route hints optional](https://github.com/fedimint/fedimint/issues/2038) | elsirion | closed | 2023-03-27 15:33:30 | 2023-09-01 19:18:16 | 1 | lightning |
-| #3067 | [Admin UI needs RPC for unencoded module configs](https://github.com/fedimint/fedimint/issues/3067) | wbobeirne | closed | 2023-08-30 22:54:09 | 2023-09-01 12:24:46 | 1 |  |
-| #3030 | [Add paid fee to lightning send operation meta struct](https://github.com/fedimint/fedimint/issues/3030) | elsirion | closed | 2023-08-25 15:00:49 | 2023-08-31 09:26:45 | 0 | lightning, client |
-| #3029 | [Rename `operation_type` to `operation_module_kind` in `OperationLogEntry`](https://github.com/fedimint/fedimint/issues/3029) | elsirion | closed | 2023-08-25 14:59:42 | 2023-08-31 09:26:44 | 0 | client |
-| #3028 | [Make operation meta types more discoverable](https://github.com/fedimint/fedimint/issues/3028) | elsirion | closed | 2023-08-25 14:58:04 | 2023-08-31 09:26:44 | 0 | client |
-| #3031 | [Always including one-hop route hint in LN invocies](https://github.com/fedimint/fedimint/issues/3031) | elsirion | closed | 2023-08-25 15:16:55 | 2023-08-30 14:43:24 | 0 | lightning |
-| #2989 | [Names of modules (currently only have IDs, hard to distinguish which is which)](https://github.com/fedimint/fedimint/issues/2989) | EthnTuttle | closed | 2023-08-18 02:46:43 | 2023-08-29 23:19:03 | 2 |  |
-| #2988 | [Names of peers (currently only have IDs, hard to distinguish which is which)](https://github.com/fedimint/fedimint/issues/2988) | EthnTuttle | closed | 2023-08-18 02:46:39 | 2023-08-29 23:18:44 | 2 |  |
-| #2451 | [Need additional API information from running federation server to build UI](https://github.com/fedimint/fedimint/issues/2451) | wbobeirne | closed | 2023-05-08 17:22:50 | 2023-08-29 22:32:24 | 5 |  |
-| #3043 | [Add docker container tag for tagged versions](https://github.com/fedimint/fedimint/issues/3043) | wbobeirne | closed | 2023-08-28 17:26:49 | 2023-08-29 07:55:25 | 3 |  |
-| #3010 | [Cargo audit findings](https://github.com/fedimint/fedimint/issues/3010) | elsirion | closed | 2023-08-22 15:36:08 | 2023-08-29 07:05:52 | 2 | bug, security |
-
-
 # Open Pull Requests
 
 | Number | Title | User | State | Created At | Updated At | Comments | Labels |
@@ -62,6 +43,23 @@
 | #3053 | [chore: set consensus version on master to `u32::MAX`](https://github.com/fedimint/fedimint/pull/3053) | elsirion | open | 2023-08-29 16:15:38 | 2023-08-29 16:15:38 | 0 |  |
 | #2855 | [Refactor: Gateway Client Builder](https://github.com/fedimint/fedimint/pull/2855) | okjodom | open | 2023-07-28 20:00:05 | 2023-08-28 08:23:13 | 4 |  |
 
+# Closed Issues
+
+| Number | Title | User | State | Created At | Updated At | Comments | Labels |
+|--------|-------|------|-------|------------|------------|----------|--------|
+| #3087 | [RPC error messages sometimes contain entire stack traces](https://github.com/fedimint/fedimint/issues/3087) | wbobeirne | closed | 2023-09-01 20:32:09 | 2023-09-02 18:54:13 | 0 |  |
+| #3068 | [Add node alias to `list_gateways` response](https://github.com/fedimint/fedimint/issues/3068) | wbobeirne | closed | 2023-08-30 22:57:56 | 2023-09-02 07:51:47 | 0 | lightning |
+| #2038 | [Make extra LN gateway route hints optional](https://github.com/fedimint/fedimint/issues/2038) | elsirion | closed | 2023-03-27 15:33:30 | 2023-09-01 19:18:16 | 1 | lightning |
+| #3067 | [Admin UI needs RPC for unencoded module configs](https://github.com/fedimint/fedimint/issues/3067) | wbobeirne | closed | 2023-08-30 22:54:09 | 2023-09-01 12:24:46 | 1 |  |
+| #3030 | [Add paid fee to lightning send operation meta struct](https://github.com/fedimint/fedimint/issues/3030) | elsirion | closed | 2023-08-25 15:00:49 | 2023-08-31 09:26:45 | 0 | lightning, client |
+| #3029 | [Rename `operation_type` to `operation_module_kind` in `OperationLogEntry`](https://github.com/fedimint/fedimint/issues/3029) | elsirion | closed | 2023-08-25 14:59:42 | 2023-08-31 09:26:44 | 0 | client |
+| #3028 | [Make operation meta types more discoverable](https://github.com/fedimint/fedimint/issues/3028) | elsirion | closed | 2023-08-25 14:58:04 | 2023-08-31 09:26:44 | 0 | client |
+| #3031 | [Always including one-hop route hint in LN invocies](https://github.com/fedimint/fedimint/issues/3031) | elsirion | closed | 2023-08-25 15:16:55 | 2023-08-30 14:43:24 | 0 | lightning |
+| #2989 | [Names of modules (currently only have IDs, hard to distinguish which is which)](https://github.com/fedimint/fedimint/issues/2989) | EthnTuttle | closed | 2023-08-18 02:46:43 | 2023-08-29 23:19:03 | 2 |  |
+| #2988 | [Names of peers (currently only have IDs, hard to distinguish which is which)](https://github.com/fedimint/fedimint/issues/2988) | EthnTuttle | closed | 2023-08-18 02:46:39 | 2023-08-29 23:18:44 | 2 |  |
+| #2451 | [Need additional API information from running federation server to build UI](https://github.com/fedimint/fedimint/issues/2451) | wbobeirne | closed | 2023-05-08 17:22:50 | 2023-08-29 22:32:24 | 5 |  |
+| #3043 | [Add docker container tag for tagged versions](https://github.com/fedimint/fedimint/issues/3043) | wbobeirne | closed | 2023-08-28 17:26:49 | 2023-08-29 07:55:25 | 3 |  |
+| #3010 | [Cargo audit findings](https://github.com/fedimint/fedimint/issues/3010) | elsirion | closed | 2023-08-22 15:36:08 | 2023-08-29 07:05:52 | 2 | bug, security |
 
 # Closed Pull Requests
 
