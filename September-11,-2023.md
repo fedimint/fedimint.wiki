@@ -35,6 +35,7 @@
 - 3130: [chore: prevent gh workflows with secrets on forks](https://github.com/fedimint/fedimint/pull/3130) - (2023-09-11 12:52:38)
 - 3073: [feat(nix): build and publish `fedimint-devtools` container](https://github.com/fedimint/fedimint/pull/3073) - (2023-09-11 11:33:06)
 - rebuilds https://github.com/fedimint/fedimint/pull/3062
+- dump one server https://github.com/fedimint/fedimint/pull/3084
 
 ### Rust
 
