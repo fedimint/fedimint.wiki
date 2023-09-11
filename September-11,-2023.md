@@ -16,29 +16,28 @@
 ### Configs
 
 - 2815: [Config API: Split `ReadyForConfigGen` to 2 states](https://github.com/fedimint/fedimint/issues/2815) - (2023-09-11 14:19:42)
+- put my original pr in here
+- 3079: [Expose JSON encoded client config](https://github.com/fedimint/fedimint/pull/3079) - (2023-09-08 19:20:20)
 - 3080: [Remove `modules_json` from `ServerConfigConsensus`](https://github.com/fedimint/fedimint/issues/3080) - (2023-09-11 13:18:03)
-- 2781: [Config API: `run_dkg` method returns immediately](https://github.com/fedimint/fedimint/issues/2781) - (2023-09-07 16:18:39)
 - 3099: [`modules_json` returns wrong config type](https://github.com/fedimint/fedimint/issues/3099) - (2023-09-05 08:12:49)
 - 2791: [Dynamic meta fields](https://github.com/fedimint/fedimint/issues/2791) - (2023-09-07 13:26:44)
+- 3124: [Guardian "meta" for arbitrary key / value data per guardian](https://github.com/fedimint/fedimint/issues/3124) - (2023-09-08 10:32:10)
 - 3104: [On the api_endpoint failure jsonrpc server does not send any response](https://github.com/fedimint/fedimint/issues/3104) - (2023-09-06 16:23:41)
+- dkg args https://github.com/fedimint/fedimint/pull/3126
 
-### Devimint & Testing
+### Devimint & Testing & CI
 
 - 3061: [devimint docker container](https://github.com/fedimint/fedimint/issues/3061) - (2023-09-11 14:01:21)
 - 3121: [Investigate running some tests on ios simulator / android emulator](https://github.com/fedimint/fedimint/issues/3121) - (2023-09-07 02:09:09)
 - 3102: [Code Coverage tests failures/hangs/slow?](https://github.com/fedimint/fedimint/issues/3102) - (2023-09-06 08:21:54)
-- 3127: [chore: devimint docs](https://github.com/fedimint/fedimint/pull/3127) - (2023-09-11 14:33:20)
-
-### CI/CD
-
-- 2825: [Intermittant CI failure tracking issue II](https://github.com/fedimint/fedimint/issues/2825) - (2023-09-05 10:32:01)
+- 3130: [chore: prevent gh workflows with secrets on forks](https://github.com/fedimint/fedimint/pull/3130) - (2023-09-11 12:52:38)
+- 3073: [feat(nix): build and publish `fedimint-devtools` container](https://github.com/fedimint/fedimint/pull/3073) - (2023-09-11 11:33:06)
 
 ### Rust
 
 - 1031: [Look into using `anyhow` more intelligently and attaching context](https://github.com/fedimint/fedimint/issues/1031) - (2023-09-09 22:10:08)
 - 1298: [Use `SafeUrl` all over the code](https://github.com/fedimint/fedimint/issues/1298) - (2023-09-09 20:58:45)
 - 3133: [feat: Use `SafeUrl` to avoid exposing passwords in logs & UI](https://github.com/fedimint/fedimint/pull/3133) - (2023-09-11 11:44:31)
-- 2899: [chore(deps): bump bitcoincore-rpc from 0.16.0 to 0.17.0](https://github.com/fedimint/fedimint/pull/2899) - (2023-09-05 17:31:35)
 
 ### Gateway / Lightning
 
@@ -47,47 +46,20 @@
 - 3132: [chore: Update LDK deps](https://github.com/fedimint/fedimint/pull/3132) - (2023-09-11 13:57:11)
 - 3135: [fix: set gateway state to running prior to register clients timer](https://github.com/fedimint/fedimint/pull/3135) - (2023-09-10 02:25:58)
 - 2960: [cln: update to v23.08 to allow self payments](https://github.com/fedimint/fedimint/pull/2960) - (2023-09-08 10:42:22)
-- 3123: [chore(gateway): log error when config fetching failed](https://github.com/fedimint/fedimint/pull/3123) - (2023-09-08 12:41:50)
-
+- compaction https://github.com/fedimint/fedimint/pull/3070
 ### Consensus
 
-- 3124: [Guardian "meta" for arbitrary key / value data per guardian](https://github.com/fedimint/fedimint/issues/3124) - (2023-09-08 10:32:10)
-- 3008: [WIP: new backup/recovery API](https://github.com/fedimint/fedimint/pull/3008) - (2023-09-11 11:30:47)
 - 3134: [refactor: use endpoints for outpoint outcomes instead of transactions](https://github.com/fedimint/fedimint/pull/3134) - (2023-09-11 14:26:08)
+- u32::max https://github.com/fedimint/fedimint/pull/3053
 
 ### Modules
 
 - 3120: [Consolidate API endpoints between a module's client and server](https://github.com/fedimint/fedimint/issues/3120) - (2023-09-07 13:28:32)
 - 3119: [Expose helpful info about available modules from CLI](https://github.com/fedimint/fedimint/issues/3119) - (2023-09-07 13:17:06)
-- 3079: [Expose JSON encoded client config](https://github.com/fedimint/fedimint/pull/3079) - (2023-09-08 19:20:20)
-
-# Closed Issues
-
-- 1978: [Don't fork cln_plugin](https://github.com/fedimint/fedimint/issues/1978) - (2023-09-11 13:36:25)
-- 3129: [Prevent GH workflows on forks that access secrets](https://github.com/fedimint/fedimint/issues/3129) - (2023-09-11 12:00:03)
-- 2993: [wallet-client: handle timeout state](https://github.com/fedimint/fedimint/issues/2993) - (2023-09-08 18:20:46)
-- 1437: [gateway-cli: Non informative error when making a typo in password](https://github.com/fedimint/fedimint/issues/1437) - (2023-09-08 16:33:49)
-- 2605: [Audit functionality extremely slow](https://github.com/fedimint/fedimint/issues/2605) - (2023-09-06 17:37:25)
-- 3113: [Don't run `extra-docker-images` GH workflow on forks](https://github.com/fedimint/fedimint/issues/3113) - (2023-09-06 10:26:23)
-- 3076: [Audit RPC should return default values for modules without transactions](https://github.com/fedimint/fedimint/issues/3076) - (2023-09-06 09:04:32)
-- 3071: [Audit RPC endpoint should be instance-id aware](https://github.com/fedimint/fedimint/issues/3071) - (2023-09-06 09:04:32)
-- 3108: [`VerifiableResponse` is not robust against random error](https://github.com/fedimint/fedimint/issues/3108) - (2023-09-05 23:53:15)
-- 3016: [It's possible to trigger db commit conficts from the API](https://github.com/fedimint/fedimint/issues/3016) - (2023-09-05 20:33:11)
-- 2857: [Gateway: Boot even when a previously known client fails to (re)initialize](https://github.com/fedimint/fedimint/issues/2857) - (2023-09-05 14:49:09)
-- 3089: [Provide more federation info to gateway from `/info` endpoint](https://github.com/fedimint/fedimint/issues/3089) - (2023-09-05 10:38:38)
-- 3100: [Remove `ServerConfigConsensus::modules_json`](https://github.com/fedimint/fedimint/issues/3100) - (2023-09-05 08:57:14)
-- 3069: [RPC to get current bitcoin block height from wallet module](https://github.com/fedimint/fedimint/issues/3069) - (2023-09-04 23:13:18)
+- module commands https://github.com/fedimint/fedimint/pull/3118
 
 # Closed Pull Requests
 
-- 3090: [Refactor Audit RPC (module instance IDs and defaults)](https://github.com/fedimint/fedimint/pull/3090) - (2023-09-11 13:28:46)
-- 3130: [chore: prevent gh workflows with secrets on forks](https://github.com/fedimint/fedimint/pull/3130) - (2023-09-11 12:52:38)
-- 3066: [[WIP] chore: adding more logs and trying to remove flakiness](https://github.com/fedimint/fedimint/pull/3066) - (2023-09-11 12:15:38)
-- 3073: [feat(nix): build and publish `fedimint-devtools` container](https://github.com/fedimint/fedimint/pull/3073) - (2023-09-11 11:33:06)
-- 3117: [fix(wallet-client): timeout can only occur _after_ `Created` state](https://github.com/fedimint/fedimint/pull/3117) - (2023-09-11 11:20:51)
-- 3126: [feat: pass extra dkg meta to fedimintd](https://github.com/fedimint/fedimint/pull/3126) - (2023-09-08 16:52:17)
-- 3128: [fix: add missing migration test for `BlockCountVote`](https://github.com/fedimint/fedimint/pull/3128) - (2023-09-08 13:04:36)
-- 3125: [[Backport releases/v0.1] fix(client): reintroduce module commands](https://github.com/fedimint/fedimint/pull/3125) - (2023-09-08 10:53:46)
 - 3114: [Prevent `extra-docker-images` GH workflow on forks](https://github.com/fedimint/fedimint/pull/3114) - (2023-09-08 04:01:25)
 - 3118: [fix(client): reintroduce module commands](https://github.com/fedimint/fedimint/pull/3118) - (2023-09-07 22:01:13)
 - 3070: [Add LightningAuditItemKeys and db compaction](https://github.com/fedimint/fedimint/pull/3070) - (2023-09-07 21:39:03)
