@@ -28,6 +28,7 @@
 
 ### Devimint & Testing & CI
 
+- tagged docker containers https://github.com/fedimint/fedimint/pull/3044
 - 3061: [devimint docker container](https://github.com/fedimint/fedimint/issues/3061) - (2023-09-11 14:01:21)
 - 3121: [Investigate running some tests on ios simulator / android emulator](https://github.com/fedimint/fedimint/issues/3121) - (2023-09-07 02:09:09)
 - 3102: [Code Coverage tests failures/hangs/slow?](https://github.com/fedimint/fedimint/issues/3102) - (2023-09-06 08:21:54)
@@ -49,10 +50,12 @@
 - 3135: [fix: set gateway state to running prior to register clients timer](https://github.com/fedimint/fedimint/pull/3135) - (2023-09-10 02:25:58)
 - 2960: [cln: update to v23.08 to allow self payments](https://github.com/fedimint/fedimint/pull/2960) - (2023-09-08 10:42:22)
 - compaction https://github.com/fedimint/fedimint/pull/3070
+
 ### Consensus
 
 - 3134: [refactor: use endpoints for outpoint outcomes instead of transactions](https://github.com/fedimint/fedimint/pull/3134) - (2023-09-11 14:26:08)
 - u32::max https://github.com/fedimint/fedimint/pull/3053
+- redundant block height proposal https://github.com/fedimint/fedimint/issues/3063
 
 ### Modules
 
