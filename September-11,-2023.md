@@ -6,11 +6,6 @@
 - Fedimint 0.1 Release Date?
 - Deep Dives on Nix
 
-## Qs:
-
-- Are Fedimint Modules stable? Worth updating the docs and making tutorials for the dummy module or roll to later?
-- Priorities for upcoming deep dives?
-
 # Open PRs and Issues
 
 ### Configs
@@ -65,4 +60,8 @@
 - 3120: [Consolidate API endpoints between a module's client and server](https://github.com/fedimint/fedimint/issues/3120) - (2023-09-07 13:28:32)
 - 3119: [Expose helpful info about available modules from CLI](https://github.com/fedimint/fedimint/issues/3119) - (2023-09-07 13:17:06)
 - module commands https://github.com/fedimint/fedimint/pull/3118
+- resurrecting https://github.com/fedimint/fedimint-custom-modules-example
 
+## Qs:
+
+- Priorities for upcoming deep dives?
