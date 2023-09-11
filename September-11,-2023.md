@@ -24,6 +24,7 @@
 - 3124: [Guardian "meta" for arbitrary key / value data per guardian](https://github.com/fedimint/fedimint/issues/3124) - (2023-09-08 10:32:10)
 - 3104: [On the api_endpoint failure jsonrpc server does not send any response](https://github.com/fedimint/fedimint/issues/3104) - (2023-09-06 16:23:41)
 - dkg args https://github.com/fedimint/fedimint/pull/3126
+- timeout https://github.com/fedimint/fedimint/pull/3093
 
 ### Devimint & Testing & CI
 
@@ -32,6 +33,7 @@
 - 3102: [Code Coverage tests failures/hangs/slow?](https://github.com/fedimint/fedimint/issues/3102) - (2023-09-06 08:21:54)
 - 3130: [chore: prevent gh workflows with secrets on forks](https://github.com/fedimint/fedimint/pull/3130) - (2023-09-11 12:52:38)
 - 3073: [feat(nix): build and publish `fedimint-devtools` container](https://github.com/fedimint/fedimint/pull/3073) - (2023-09-11 11:33:06)
+- rebuilds https://github.com/fedimint/fedimint/pull/3062
 
 ### Rust
 
