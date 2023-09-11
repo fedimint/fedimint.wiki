@@ -29,6 +29,7 @@
 ### Devimint & Testing & CI
 
 - tagged docker containers https://github.com/fedimint/fedimint/pull/3044
+- backport bot https://github.com/fedimint/fedimint/pull/3065
 - 3061: [devimint docker container](https://github.com/fedimint/fedimint/issues/3061) - (2023-09-11 14:01:21)
 - 3121: [Investigate running some tests on ios simulator / android emulator](https://github.com/fedimint/fedimint/issues/3121) - (2023-09-07 02:09:09)
 - 3102: [Code Coverage tests failures/hangs/slow?](https://github.com/fedimint/fedimint/issues/3102) - (2023-09-06 08:21:54)
