@@ -8,7 +8,7 @@
 
 ## Qs:
 
-- Are Fedimint Modules stable? Worth updating the docs for the dummy modules?
+- Are Fedimint Modules stable? Worth updating the docs and making tutorials for the dummy module or roll to later?
 - Priorities for upcoming deep dives?
 
 # Open PRs and Issues
