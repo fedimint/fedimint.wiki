@@ -16,7 +16,7 @@
 ### Configs
 
 - 2815: [Config API: Split `ReadyForConfigGen` to 2 states](https://github.com/fedimint/fedimint/issues/2815) - (2023-09-11 14:19:42)
-- put my original pr in here
+- modules_json rpc command https://github.com/fedimint/fedimint/pull/3072
 - 3079: [Expose JSON encoded client config](https://github.com/fedimint/fedimint/pull/3079) - (2023-09-08 19:20:20)
 - 3080: [Remove `modules_json` from `ServerConfigConsensus`](https://github.com/fedimint/fedimint/issues/3080) - (2023-09-11 13:18:03)
 - 3099: [`modules_json` returns wrong config type](https://github.com/fedimint/fedimint/issues/3099) - (2023-09-05 08:12:49)
