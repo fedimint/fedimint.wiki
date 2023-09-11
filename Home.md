@@ -68,6 +68,7 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 * [August 21, 2023](https://github.com/fedimint/fedimint/wiki/August-21,-2023)
 * [August 28, 2023](https://github.com/fedimint/fedimint/wiki/August-28,-2023)
 * [September 4, 2023](https://github.com/fedimint/fedimint/wiki/September-4,-2023)
+* [September 11, 2023](https://github.com/fedimint/fedimint/wiki/September-11,-2023)
 
 ### Recordings
 
