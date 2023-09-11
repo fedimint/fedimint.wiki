@@ -51,6 +51,7 @@
 - 3135: [fix: set gateway state to running prior to register clients timer](https://github.com/fedimint/fedimint/pull/3135) - (2023-09-10 02:25:58)
 - 2960: [cln: update to v23.08 to allow self payments](https://github.com/fedimint/fedimint/pull/2960) - (2023-09-08 10:42:22)
 - compaction https://github.com/fedimint/fedimint/pull/3070
+- decouple webserver https://github.com/fedimint/fedimint/pull/3048
 
 ### Consensus
 
