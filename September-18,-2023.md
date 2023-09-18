@@ -70,7 +70,5 @@
 - SafeUrl in logs https://github.com/fedimint/fedimint/pull/3133
 - serialization https://github.com/fedimint/fedimint/issues/3184
 
-### This week
-
-- standup etc
+### This week?
 
