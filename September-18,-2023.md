@@ -2,6 +2,7 @@
 
 * Limit overpayments https://github.com/fedimint/fedimint/pull/3157
 - Retry connect_fed https://github.com/fedimint/fedimint/pull/3190
+- offline failures https://github.com/fedimint/fedimint/issues/3173
 - retry outcome fetching https://github.com/fedimint/fedimint/pull/3175
 - expose json client config https://github.com/fedimint/fedimint/pull/3079
 
@@ -21,6 +22,7 @@
 - fix codeowners https://github.com/fedimint/fedimint/pull/3203
 - macos parallel tests https://github.com/fedimint/fedimint/pull/3160
 - update fenix https://github.com/fedimint/fedimint/pull/3152
+- devimint random ports https://github.com/fedimint/fedimint/issues/3161
 
 ### Nextest
 
