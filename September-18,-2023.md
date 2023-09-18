@@ -2,6 +2,11 @@
 
 * Limit overpayments https://github.com/fedimint/fedimint/pull/3157
 - Retry connect_fed https://github.com/fedimint/fedimint/pull/3190
+- retry outcome fetching https://github.com/fedimint/fedimint/pull/3175
+
+### Consensus
+
+- wallet module spamming https://github.com/fedimint/fedimint/pull/3205
 
 ### CI / Dev env
 
@@ -9,11 +14,29 @@
 * link with mold https://github.com/fedimint/fedimint/pull/3228
 * Skip some MacOS checks https://github.com/fedimint/fedimint/pull/3225
 - Fix needless rebuilds https://github.com/fedimint/fedimint/pull/3212
+- Check flake inputs https://github.com/fedimint/fedimint/pull/3207
+- kill tests after 4 seconds https://github.com/fedimint/fedimint/pull/3197
+- open issue when backport fails https://github.com/fedimint/fedimint/pull/3185
+- fix codeowners https://github.com/fedimint/fedimint/pull/3203
+- macos parallel tests https://github.com/fedimint/fedimint/pull/3160
+
+### Nextest
+
+- Initial support https://github.com/fedimint/fedimint/pull/3156
+- CI https://github.com/fedimint/fedimint/pull/3159
+- Backend tests with nextest https://github.com/fedimint/fedimint/pull/3206
+- codecov nextests https://github.com/fedimint/fedimint/pull/3199
 
 ### API
 
 - Run dkg in background https://github.com/fedimint/fedimint/pull/3218
 - Remove redundant endpoints https://github.com/fedimint/fedimint/pull/3213
+
+### Gateway
+
+- test https://github.com/fedimint/fedimint/pull/3188
+- new cln api https://github.com/fedimint/fedimint/pull/3181
+- expose gw state https://github.com/fedimint/fedimint/pull/3179
 
 ### Other
 
