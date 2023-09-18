@@ -57,6 +57,10 @@
 - publish cargo crates https://github.com/fedimint/fedimint/issues/3168
 - surface versions via api https://github.com/fedimint/fedimint/issues/3169
 
+### UI
+
+- Release https://github.com/fedimint/ui/releases
+
 ### Other
 
 - test span https://github.com/fedimint/fedimint/pull/3193
