@@ -29,19 +29,19 @@
 - devimint random ports https://github.com/fedimint/fedimint/issues/3161
 - improve backend tests https://github.com/fedimint/fedimint/issues/3209
 
-### Nextest
-
-- Initial support https://github.com/fedimint/fedimint/pull/3156
-- CI https://github.com/fedimint/fedimint/pull/3159
-- Backend tests with nextest https://github.com/fedimint/fedimint/pull/3206
-- codecov nextests https://github.com/fedimint/fedimint/pull/3199
-
 ### API
 
 - Run dkg in background https://github.com/fedimint/fedimint/pull/3218
 - Remove redundant endpoints https://github.com/fedimint/fedimint/pull/3213
 - single outpoint outcomes https://github.com/fedimint/fedimint/pull/3134
 - Check `InviteCode::id` https://github.com/fedimint/fedimint/issues/3195
+
+### Nextest
+
+- Initial support https://github.com/fedimint/fedimint/pull/3156
+- CI https://github.com/fedimint/fedimint/pull/3159
+- Backend tests with nextest https://github.com/fedimint/fedimint/pull/3206
+- codecov nextests https://github.com/fedimint/fedimint/pull/3199
 
 ### Gateway
 
