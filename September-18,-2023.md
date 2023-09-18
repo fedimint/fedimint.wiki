@@ -10,6 +10,13 @@
 - user-defined peg-out feerates https://github.com/fedimint/fedimint/issues/3180
 - dbtool uses legacy client https://github.com/fedimint/fedimint/issues/3204
 
+### API
+
+- Run dkg in background https://github.com/fedimint/fedimint/pull/3218
+- Remove redundant endpoints https://github.com/fedimint/fedimint/pull/3213
+- single outpoint outcomes https://github.com/fedimint/fedimint/pull/3134
+- Check `InviteCode::id` https://github.com/fedimint/fedimint/issues/3195
+
 ### Consensus
 
 - wallet module spamming https://github.com/fedimint/fedimint/pull/3205
@@ -28,13 +35,6 @@
 - update fenix https://github.com/fedimint/fedimint/pull/3152
 - devimint random ports https://github.com/fedimint/fedimint/issues/3161
 - improve backend tests https://github.com/fedimint/fedimint/issues/3209
-
-### API
-
-- Run dkg in background https://github.com/fedimint/fedimint/pull/3218
-- Remove redundant endpoints https://github.com/fedimint/fedimint/pull/3213
-- single outpoint outcomes https://github.com/fedimint/fedimint/pull/3134
-- Check `InviteCode::id` https://github.com/fedimint/fedimint/issues/3195
 
 ### Nextest
 
