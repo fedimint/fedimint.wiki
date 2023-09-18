@@ -19,6 +19,7 @@
 - open issue when backport fails https://github.com/fedimint/fedimint/pull/3185
 - fix codeowners https://github.com/fedimint/fedimint/pull/3203
 - macos parallel tests https://github.com/fedimint/fedimint/pull/3160
+- update fenix https://github.com/fedimint/fedimint/pull/3152
 
 ### Nextest
 
@@ -37,6 +38,7 @@
 - test https://github.com/fedimint/fedimint/pull/3188
 - new cln api https://github.com/fedimint/fedimint/pull/3181
 - expose gw state https://github.com/fedimint/fedimint/pull/3179
+- config api https://github.com/fedimint/fedimint/pull/3154
 
 ### Other
 
@@ -44,6 +46,9 @@
 - remove legacy client from devimint https://github.com/fedimint/fedimint/pull/3220
 - Remove legacy client https://github.com/fedimint/fedimint/pull/3216
 - TieredMulti::map https://github.com/fedimint/fedimint/pull/3215
+- DBTransaction::cancel https://github.com/fedimint/fedimint/pull/3151
+- migrate test https://github.com/fedimint/fedimint/pull/3150
+- Setup docs https://github.com/fedimint/fedimint/pull/3147
 
 ### This week
 
