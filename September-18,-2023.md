@@ -1,6 +1,6 @@
 ### Client
 
-* Limit overpayments https://github.com/fedimint/fedimint/pull/3157
+- Limit overpayments https://github.com/fedimint/fedimint/pull/3157
 - Retry connect_fed https://github.com/fedimint/fedimint/pull/3190
 - offline failures https://github.com/fedimint/fedimint/issues/3173
 - retry outcome fetching https://github.com/fedimint/fedimint/pull/3175
@@ -16,9 +16,9 @@
 
 ### CI / Dev env
 
-* zstd crane mode https://github.com/fedimint/fedimint/pull/3219
-* link with mold https://github.com/fedimint/fedimint/pull/3228
-* Skip some MacOS checks https://github.com/fedimint/fedimint/pull/3225
+- zstd crane mode https://github.com/fedimint/fedimint/pull/3219
+- link with mold https://github.com/fedimint/fedimint/pull/3228
+- Skip some MacOS checks https://github.com/fedimint/fedimint/pull/3225
 - Fix needless rebuilds https://github.com/fedimint/fedimint/pull/3212
 - Check flake inputs https://github.com/fedimint/fedimint/pull/3207
 - kill tests after 4 seconds https://github.com/fedimint/fedimint/pull/3197
