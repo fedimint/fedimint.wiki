@@ -43,6 +43,11 @@
 - config api https://github.com/fedimint/fedimint/pull/3154
 - set state https://github.com/fedimint/fedimint/pull/3135
 
+### Release
+
+- nixpkgs https://github.com/fedimint/fedimint/issues/3170
+- surface versions via api https://github.com/fedimint/fedimint/issues/3169
+
 ### Other
 
 - test span https://github.com/fedimint/fedimint/pull/3193
