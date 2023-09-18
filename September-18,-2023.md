@@ -3,6 +3,7 @@
 * Limit overpayments https://github.com/fedimint/fedimint/pull/3157
 - Retry connect_fed https://github.com/fedimint/fedimint/pull/3190
 - retry outcome fetching https://github.com/fedimint/fedimint/pull/3175
+- expose json client config https://github.com/fedimint/fedimint/pull/3079
 
 ### Consensus
 
@@ -32,6 +33,7 @@
 
 - Run dkg in background https://github.com/fedimint/fedimint/pull/3218
 - Remove redundant endpoints https://github.com/fedimint/fedimint/pull/3213
+- single outpoint outcomes https://github.com/fedimint/fedimint/pull/3134
 
 ### Gateway
 
@@ -39,6 +41,7 @@
 - new cln api https://github.com/fedimint/fedimint/pull/3181
 - expose gw state https://github.com/fedimint/fedimint/pull/3179
 - config api https://github.com/fedimint/fedimint/pull/3154
+- set state https://github.com/fedimint/fedimint/pull/3135
 
 ### Other
 
@@ -49,6 +52,7 @@
 - DBTransaction::cancel https://github.com/fedimint/fedimint/pull/3151
 - migrate test https://github.com/fedimint/fedimint/pull/3150
 - Setup docs https://github.com/fedimint/fedimint/pull/3147
+- SafeUrl in logs https://github.com/fedimint/fedimint/pull/3133
 
 ### This week
 
