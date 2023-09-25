@@ -1,6 +1,7 @@
 Consensus
 
 - aleph https://github.com/fedimint/fedimint/pull/3260
+- threshold_encryption prototypehttps://github.com/joschisan/threshold_encryption
 - single note intputs https://github.com/fedimint/fedimint/pull/3227
 - cleanup https://github.com/fedimint/fedimint/pull/3250
 - cleanup https://github.com/fedimint/fedimint/pull/3221
