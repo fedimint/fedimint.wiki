@@ -9,11 +9,6 @@ GW
 - reboot https://github.com/fedimint/fedimint/pull/3241
 - serde_routing_fees https://github.com/fedimint/fedimint/pull/3283
 
-
-
-- align deps https://github.com/fedimint/fedimint/pull/3274
-- cross https://github.com/fedimint/fedimint/pull/3268
-
 Consensus
 
 - aleph https://github.com/fedimint/fedimint/pull/3260
@@ -22,7 +17,6 @@ Consensus
 - https://github.com/fedimint/fedimint/pull/3221
 - timeouts https://github.com/fedimint/fedimint/pull/3269
 - federation id mismatch https://github.com/fedimint/fedimint/pull/3245
-
 
 CI
 
@@ -45,7 +39,6 @@ Client
 - meta https://github.com/fedimint/fedimint/pull/3276
 - `fedimint-cli config api` examples https://github.com/fedimint/fedimint/pull/3237
 
-
 Other
 
 - init https://github.com/fedimint/fedimint/pull/3254
@@ -54,6 +47,8 @@ Other
 - fedimint forks https://github.com/fedimint/fedimint/pull/3233
 - just aliases https://github.com/fedimint/fedimint/pull/3232
 - link with mold https://github.com/fedimint/fedimint/pull/3228
+- align deps https://github.com/fedimint/fedimint/pull/3274
+- cross https://github.com/fedimint/fedimint/pull/3268
 
 Testing
 
