@@ -27,6 +27,7 @@ Consensus
 - aleph https://github.com/fedimint/fedimint/pull/3260
 - single note intputs https://github.com/fedimint/fedimint/pull/3227
 - https://github.com/fedimint/fedimint/pull/3250
+- https://github.com/fedimint/fedimint/pull/3221
 
 CI
 
