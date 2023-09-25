@@ -54,8 +54,8 @@ Client
 
 Other
 
-- init https://github.com/fedimint/fedimint/pull/3254
-- https://github.com/fedimint/fedimint/pull/3255
+- init client https://github.com/fedimint/fedimint/pull/3254
+- init server https://github.com/fedimint/fedimint/pull/3255
 - modularize dbdump https://github.com/fedimint/fedimint/pull/3243
 - fedimint forks https://github.com/fedimint/fedimint/pull/3233
 - just aliases https://github.com/fedimint/fedimint/pull/3232
