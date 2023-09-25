@@ -19,7 +19,7 @@ GW
 - reboot https://github.com/fedimint/fedimint/pull/3241
 - serde_routing_fees https://github.com/fedimint/fedimint/pull/3283
 
-CI
+CI / Nix
 
 - unify semgrep https://github.com/fedimint/fedimint/pull/3286
 - upstream zstd https://github.com/fedimint/fedimint/pull/3285
