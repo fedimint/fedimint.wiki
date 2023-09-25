@@ -13,8 +13,8 @@ Consensus
 
 - aleph https://github.com/fedimint/fedimint/pull/3260
 - single note intputs https://github.com/fedimint/fedimint/pull/3227
-- https://github.com/fedimint/fedimint/pull/3250
-- https://github.com/fedimint/fedimint/pull/3221
+- cleanup https://github.com/fedimint/fedimint/pull/3250
+- cleanup https://github.com/fedimint/fedimint/pull/3221
 - timeouts https://github.com/fedimint/fedimint/pull/3269
 - federation id mismatch https://github.com/fedimint/fedimint/pull/3245
 - `PendingTransactionKey` https://github.com/fedimint/fedimint/issues/3270
