@@ -1,12 +1,10 @@
 redundant?
 
-- https://github.com/fedimint/fedimint/pull/3243
-- https://github.com/fedimint/fedimint/pull/3237
-- https://github.com/fedimint/fedimint/pull/3233
-- https://github.com/fedimint/fedimint/pull/3232
-- https://github.com/fedimint/fedimint/pull/3231
-- https://github.com/fedimint/fedimint/pull/3228
-- https://github.com/fedimint/fedimint/pull/3225
+- modularize dbdump https://github.com/fedimint/fedimint/pull/3243
+- `fedimint-cli config api` examples https://github.com/fedimint/fedimint/pull/3237
+- fedimint forks https://github.com/fedimint/fedimint/pull/3233
+- just aliases https://github.com/fedimint/fedimint/pull/3232
+- link with mold https://github.com/fedimint/fedimint/pull/3228
 - https://github.com/fedimint/fedimint/pull/3224
 
 GW
@@ -37,6 +35,7 @@ CI
 - debugging https://github.com/fedimint/fedimint/pull/3282
 - test ci all https://github.com/fedimint/fedimint/pull/3262
 - macos https://github.com/fedimint/fedimint/pull/3239
+- skip some steps on macos https://github.com/fedimint/fedimint/pull/3225
 
 Docs
 
