@@ -69,5 +69,5 @@ Testing
 
 Release
 
-- https://github.com/fedimint/fedimint/pull/3236
+- backport https://github.com/fedimint/fedimint/pull/3236
 - protect branches https://github.com/fedimint/fedimint/issues/3275
