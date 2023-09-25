@@ -1,1 +1,62 @@
-x
+redundant?
+
+- https://github.com/fedimint/fedimint/pull/3243
+- https://github.com/fedimint/fedimint/pull/3237
+- https://github.com/fedimint/fedimint/pull/3233
+- https://github.com/fedimint/fedimint/pull/3232
+- https://github.com/fedimint/fedimint/pull/3231
+- https://github.com/fedimint/fedimint/pull/3228
+- https://github.com/fedimint/fedimint/pull/3225
+- https://github.com/fedimint/fedimint/pull/3224
+
+GW
+
+- gw garbage collection https://github.com/fedimint/fedimint/pull/3288
+- configure fees https://github.com/fedimint/fedimint/pull/3273
+- shutdown https://github.com/fedimint/fedimint/pull/3278
+- wait https://github.com/fedimint/fedimint/pull/3267
+- reboot https://github.com/fedimint/fedimint/pull/3241
+
+- align deps https://github.com/fedimint/fedimint/pull/3274
+- timeouts https://github.com/fedimint/fedimint/pull/3269
+- cross https://github.com/fedimint/fedimint/pull/3268
+- https://github.com/fedimint/fedimint/pull/3245
+
+Consensus
+
+- aleph https://github.com/fedimint/fedimint/pull/3260
+- single note intputs https://github.com/fedimint/fedimint/pull/3227
+- https://github.com/fedimint/fedimint/pull/3250
+
+CI
+
+- unify semgrep https://github.com/fedimint/fedimint/pull/3286
+- upstream zstd https://github.com/fedimint/fedimint/pull/3285
+- random ports https://github.com/fedimint/fedimint/pull/3247
+- debugging https://github.com/fedimint/fedimint/pull/3282
+- test ci all https://github.com/fedimint/fedimint/pull/3262
+- macos https://github.com/fedimint/fedimint/pull/3239
+
+Docs
+
+- modules docs https://github.com/fedimint/fedimint/pull/3284
+- derivablesecret https://github.com/fedimint/fedimint/pull/3257
+
+Client
+
+- reject zero oob https://github.com/fedimint/fedimint/pull/3281
+- meta https://github.com/fedimint/fedimint/pull/3276
+
+Other
+
+- https://github.com/fedimint/fedimint/pull/3283
+- init https://github.com/fedimint/fedimint/pull/3254
+- https://github.com/fedimint/fedimint/pull/3255
+
+Testing
+
+- https://github.com/fedimint/fedimint/pull/3252
+
+Release
+
+- https://github.com/fedimint/fedimint/pull/3236
