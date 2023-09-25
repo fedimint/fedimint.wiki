@@ -1,14 +1,3 @@
-
-
-GW
-
-- gw garbage collection https://github.com/fedimint/fedimint/pull/3288
-- configure fees https://github.com/fedimint/fedimint/pull/3273
-- shutdown https://github.com/fedimint/fedimint/pull/3278
-- wait https://github.com/fedimint/fedimint/pull/3267
-- reboot https://github.com/fedimint/fedimint/pull/3241
-- serde_routing_fees https://github.com/fedimint/fedimint/pull/3283
-
 Consensus
 
 - aleph https://github.com/fedimint/fedimint/pull/3260
@@ -20,6 +9,15 @@ Consensus
 - `PendingTransactionKey` https://github.com/fedimint/fedimint/issues/3270
 - panic https://github.com/fedimint/fedimint/issues/3266
 - output outcomes https://github.com/fedimint/fedimint/issues/3265
+
+GW
+
+- gw garbage collection https://github.com/fedimint/fedimint/pull/3288
+- configure fees https://github.com/fedimint/fedimint/pull/3273
+- shutdown https://github.com/fedimint/fedimint/pull/3278
+- wait https://github.com/fedimint/fedimint/pull/3267
+- reboot https://github.com/fedimint/fedimint/pull/3241
+- serde_routing_fees https://github.com/fedimint/fedimint/pull/3283
 
 CI
 
