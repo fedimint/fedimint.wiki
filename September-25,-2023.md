@@ -17,6 +17,9 @@ Consensus
 - https://github.com/fedimint/fedimint/pull/3221
 - timeouts https://github.com/fedimint/fedimint/pull/3269
 - federation id mismatch https://github.com/fedimint/fedimint/pull/3245
+- `PendingTransactionKey` https://github.com/fedimint/fedimint/issues/3270
+- panic https://github.com/fedimint/fedimint/issues/3266
+- output outcomes https://github.com/fedimint/fedimint/issues/3265
 
 CI
 
@@ -28,6 +31,12 @@ CI
 - macos https://github.com/fedimint/fedimint/pull/3239
 - skip some steps on macos https://github.com/fedimint/fedimint/pull/3225
 
+Flakes
+
+- test failure https://github.com/fedimint/fedimint/issues/3259
+- federation_should_abort_if_balance_sheet_is_negative https://github.com/fedimint/fedimint/issues/3258
+- wasm flake https://github.com/fedimint/fedimint/issues/3240
+
 Docs
 
 - modules docs https://github.com/fedimint/fedimint/pull/3284
@@ -38,6 +47,10 @@ Client
 - reject zero oob https://github.com/fedimint/fedimint/pull/3281
 - meta https://github.com/fedimint/fedimint/pull/3276
 - `fedimint-cli config api` examples https://github.com/fedimint/fedimint/pull/3237
+- leave federation https://github.com/fedimint/fedimint/issues/3272
+- ability to cancel offers https://github.com/fedimint/fedimint/issues/3271
+- re-attempt refunds https://github.com/fedimint/fedimint/issues/3249
+- re-attempt payments https://github.com/fedimint/fedimint/issues/3248
 
 Other
 
@@ -57,3 +70,4 @@ Testing
 Release
 
 - https://github.com/fedimint/fedimint/pull/3236
+- protect branches https://github.com/fedimint/fedimint/issues/3275
