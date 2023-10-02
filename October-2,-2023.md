@@ -10,6 +10,7 @@ DKG
 
 Dev env
 
+- random ports https://github.com/fedimint/fedimint/pull/3247
 - devimint all interfaces https://github.com/fedimint/fedimint/pull/3317
 - devimint as external tool https://github.com/fedimint/fedimint/issues/3307
 - client.json https://github.com/fedimint/fedimint/issues/3292
@@ -23,6 +24,7 @@ Testing
 Lightning
 
 - swaps https://github.com/fedimint/fedimint/pull/3297
+  - https://github.com/fedimint/fedimint/issues/2633
 - ttl https://github.com/fedimint/fedimint/pull/3289
 - Remove polling from lightning client https://github.com/fedimint/fedimint/issues/3294
 - cln self payments https://github.com/fedimint/fedimint/pull/2960
@@ -31,6 +33,7 @@ Client
 
 - configure notes per denomination https://github.com/fedimint/fedimint/issues/3305
 - btc client from env https://github.com/fedimint/fedimint/pull/3301
+- decode notes https://github.com/fedimint/fedimint/issues/3310
 
 Other
 
