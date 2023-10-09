@@ -9,6 +9,8 @@ other
 - serialization https://github.com/fedimint/fedimint/issues/3332
 - bitcoin rpc https://github.com/fedimint/fedimint/issues/3331
 - dkg via cli https://github.com/fedimint/fedimint/issues/3315
+- dkg fails w/ `FM_PASSWORD` https://github.com/fedimint/fedimint/issues/3314
+
 
 lightning
 - gw fee https://github.com/fedimint/fedimint/pull/3339
