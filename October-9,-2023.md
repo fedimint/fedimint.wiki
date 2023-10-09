@@ -8,6 +8,7 @@ other
 - snapshot command https://github.com/fedimint/fedimint/pull/3340
 - serialization https://github.com/fedimint/fedimint/issues/3332
 - bitcoin rpc https://github.com/fedimint/fedimint/issues/3331
+- dkg via cli https://github.com/fedimint/fedimint/issues/3315
 
 lightning
 - gw fee https://github.com/fedimint/fedimint/pull/3339
@@ -16,6 +17,8 @@ lightning
 - fetch_contract -> wait_contract https://github.com/fedimint/fedimint/pull/3319
 - move incoming state machine https://github.com/fedimint/fedimint/pull/3318
 - gw registration https://github.com/fedimint/fedimint/issues/3338
+- show pegin amounts https://github.com/fedimint/fedimint/issues/3324
+- list_gateways hangs https://github.com/fedimint/fedimint/issues/3320
 
 wallet
 - continuously proposes fee level https://github.com/fedimint/fedimint/issues/3337
@@ -24,6 +27,7 @@ wallet
 dev env
 - devimint retries https://github.com/fedimint/fedimint/pull/3326
 - improve devimint errors https://github.com/fedimint/fedimint/pull/3321
+- FM_INVITE_CODE https://github.com/fedimint/fedimint/issues/3316
 
 - https://breez.technology/sdk/ / https://github.com/fedimint/fedimint/discussions/3139
 
