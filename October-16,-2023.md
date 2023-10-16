@@ -2,23 +2,55 @@
 
 release
 
-- backports https://github.com/fedimint/fedimint/issues/3397
+- API breakages https://github.com/fedimint/fedimint/issues/3356
+- 0.2 https://github.com/fedimint/fedimint/issues/3344
+- ln backports https://github.com/fedimint/fedimint/issues/3397
+- 3400: [Release v0.1.3](https://github.com/fedimint/fedimint/issues/3400) - (2023-10-14 08:01:57)
+- devimint backports https://github.com/fedimint/fedimint/issues/3387
+
+testing / dev env
+
+- https://github.com/fedimint/fedimint/pull/3364
 
 ui
 
 - dockerhub descriptions https://github.com/fedimint/ui/pull/231
 - nixify https://github.com/fedimint/ui/issues/227
 
-
-
-# Open Issues
+Ecash
 ​
 - 3402: [Encode notes as indexes of denomination.](https://github.com/fedimint/fedimint/issues/3402) - (2023-10-16 11:47:51)
 - 3305: [Make notes per denomination targeted by client configurable](https://github.com/fedimint/fedimint/issues/3305) - (2023-10-15 22:25:27)
+- encoding https://github.com/fedimint/fedimint/issues/3342
+
+Consensus
+
+- panic https://github.com/fedimint/fedimint/issues/3399
+- prevent write conlicts https://github.com/fedimint/fedimint/pull/3393
+- parallelization https://github.com/fedimint/fedimint/issues/1110#issuecomment-1761071092
+- refactor https://github.com/fedimint/fedimint/pull/3403
+
+Other
+
 - 3398: [Investigate rust native DB alternatives](https://github.com/fedimint/fedimint/issues/3398) - (2023-10-14 08:05:00)
-- 3397: [Sometimes the gateway will give up on connecting to LND](https://github.com/fedimint/fedimint/issues/3397) - (2023-10-14 08:03:06)
-- 3400: [Release v0.1.3](https://github.com/fedimint/fedimint/issues/3400) - (2023-10-14 08:01:57)
-- 3387: [Backport all devimint fixes to 0.1](https://github.com/fedimint/fedimint/issues/3387) - (2023-10-13 16:10:03)
+- type erasure https://github.com/fedimint/fedimint/issues/3355
+- typed errors https://github.com/fedimint/fedimint/issues/3354
+- https://github.com/fedimint/fedimint/issues/3309#issuecomment-1760082372
+- snake case https://github.com/fedimint/fedimint/pull/3360
+- cleanups https://github.com/fedimint/fedimint/pull/3296
+- to_json https://github.com/fedimint/fedimint/pull/3386
+
+lightning
+
+- primary key for gateways https://github.com/fedimint/fedimint/pull/3389
+- swaps https://github.com/fedimint/fedimint/pull/3297
+- re-attempt https://github.com/fedimint/fedimint/pull/3322
+
+Networking
+
+- remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
+
+
 - 2746: [2nd fedimint user to pay lightning invoice via a gateway receives "successful payment" response](https://github.com/fedimint/fedimint/issues/2746) - (2023-10-13 14:23:18)
 - 1110: [Parallelize everything](https://github.com/fedimint/fedimint/issues/1110) - (2023-10-13 07:58:39)
 - 3178: [`fedimint-cli dev invite-code` broken in mprocs](https://github.com/fedimint/fedimint/issues/3178) - (2023-10-12 22:59:49)
