@@ -22,17 +22,6 @@ Ecash
 - remove nonce from spenable note https://github.com/fedimint/fedimint/pull/3347
 - FederationIdPrefix https://github.com/fedimint/fedimint/pull/3346
 
-Other
-
-- 3398: [Investigate rust native DB alternatives](https://github.com/fedimint/fedimint/issues/3398) - (2023-10-14 08:05:00)
-- type erasure https://github.com/fedimint/fedimint/issues/3355
-- typed errors https://github.com/fedimint/fedimint/issues/3354
-- https://github.com/fedimint/fedimint/issues/3309#issuecomment-1760082372
-- snake case https://github.com/fedimint/fedimint/pull/3360
-- cleanups https://github.com/fedimint/fedimint/pull/3296
-- to_json https://github.com/fedimint/fedimint/pull/3386
-- snake case https://github.com/fedimint/fedimint/pull/3371
-
 lightning
 
 - primary key for gateways https://github.com/fedimint/fedimint/pull/3389
@@ -47,15 +36,32 @@ Networking
 
 - remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
 
-Setup
+Other
 
-- can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
+- 3398: [Investigate rust native DB alternatives](https://github.com/fedimint/fedimint/issues/3398) - (2023-10-14 08:05:00)
+- type erasure https://github.com/fedimint/fedimint/issues/3355
+- typed errors https://github.com/fedimint/fedimint/issues/3354
+- https://github.com/fedimint/fedimint/issues/3309#issuecomment-1760082372
+- snake case https://github.com/fedimint/fedimint/pull/3360
+- cleanups https://github.com/fedimint/fedimint/pull/3296
+- to_json https://github.com/fedimint/fedimint/pull/3386
+- snake case https://github.com/fedimint/fedimint/pull/3371
 
 client
 
 - module-specific configs https://github.com/fedimint/fedimint/pull/3394
 
-release
+testing / dev env
+
+- https://github.com/fedimint/fedimint/pull/3364
+
+UI
+
+- can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
+- dockerhub descriptions https://github.com/fedimint/ui/pull/231
+- nixify https://github.com/fedimint/ui/issues/227
+
+Release
 
 - UI release https://github.com/fedimint/ui/releases/tag/v0.1.1
 - API breakages https://github.com/fedimint/fedimint/issues/3356
@@ -63,13 +69,3 @@ release
 - ln backports https://github.com/fedimint/fedimint/issues/3397
 - 3400: [Release v0.1.3](https://github.com/fedimint/fedimint/issues/3400) - (2023-10-14 08:01:57)
 - devimint backports https://github.com/fedimint/fedimint/issues/3387
-
-testing / dev env
-
-- https://github.com/fedimint/fedimint/pull/3364
-
-ui
-
-- dockerhub descriptions https://github.com/fedimint/ui/pull/231
-- nixify https://github.com/fedimint/ui/issues/227
-
