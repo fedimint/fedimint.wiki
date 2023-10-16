@@ -2,7 +2,6 @@ Consensus
 
 - removing hbbft remnants https://github.com/fedimint/fedimint/pull/3363
 - remove verification cache https://github.com/fedimint/fedimint/pull/3362
-- updated ui https://github.com/fedimint/ui/pull/222
 - panic https://github.com/fedimint/fedimint/issues/3345
 - encoding correctly https://github.com/fedimint/fedimint/pull/3350
 - panic https://github.com/fedimint/fedimint/issues/3399
@@ -51,12 +50,9 @@ client
 
 - module-specific configs https://github.com/fedimint/fedimint/pull/3394
 
-testing / dev env
+UI / setup
 
-- https://github.com/fedimint/fedimint/pull/3364
-
-UI
-
+- updated ui https://github.com/fedimint/ui/pull/222
 - can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
 - dockerhub descriptions https://github.com/fedimint/ui/pull/231
 - nixify https://github.com/fedimint/ui/issues/227
