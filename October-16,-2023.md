@@ -1,0 +1,1 @@
+- can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
