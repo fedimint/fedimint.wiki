@@ -2,15 +2,16 @@ Consensus
 
 - removing hbbft remnants https://github.com/fedimint/fedimint/pull/3363
 - remove verification cache https://github.com/fedimint/fedimint/pull/3362
+- remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
+- simplify network layer https://github.com/fedimint/fedimint/pull/3390
 - panic https://github.com/fedimint/fedimint/issues/3345
 - encoding correctly https://github.com/fedimint/fedimint/pull/3350
 - panic https://github.com/fedimint/fedimint/issues/3399
 - prevent write conlicts https://github.com/fedimint/fedimint/pull/3393
-- parallelization https://github.com/fedimint/fedimint/issues/1110#issuecomment-1761071092
 - refactor https://github.com/fedimint/fedimint/pull/3403
 - fee rate https://github.com/fedimint/fedimint/pull/3351
-- simplify network layer https://github.com/fedimint/fedimint/pull/3390
 - db migrations https://github.com/fedimint/fedimint/pull/3361
+- parallelization https://github.com/fedimint/fedimint/issues/1110#issuecomment-1761071092
 
 Ecash
 ​
@@ -30,10 +31,6 @@ lightning
 - other ttl https://github.com/fedimint/fedimint/pull/3289
 - remove polling https://github.com/fedimint/fedimint/pull/3328
 - register after startup https://github.com/fedimint/fedimint/pull/3352
-
-Networking
-
-- remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
 
 Other
 
