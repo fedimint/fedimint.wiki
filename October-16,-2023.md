@@ -4,14 +4,16 @@ Consensus
 - remove verification cache https://github.com/fedimint/fedimint/pull/3362
 - remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
 - simplify network layer https://github.com/fedimint/fedimint/pull/3390
-- panic https://github.com/fedimint/fedimint/issues/3345
-- encoding correctly https://github.com/fedimint/fedimint/pull/3350
-- panic https://github.com/fedimint/fedimint/issues/3399
-- prevent write conlicts https://github.com/fedimint/fedimint/pull/3393
 - refactor https://github.com/fedimint/fedimint/pull/3403
 - fee rate https://github.com/fedimint/fedimint/pull/3351
 - db migrations https://github.com/fedimint/fedimint/pull/3361
 - parallelization https://github.com/fedimint/fedimint/issues/1110#issuecomment-1761071092
+- panic https://github.com/fedimint/fedimint/issues/3345
+- encoding correctly https://github.com/fedimint/fedimint/pull/3350
+- panic https://github.com/fedimint/fedimint/issues/3399
+- prevent write conlicts https://github.com/fedimint/fedimint/pull/3393
+- warnings https://github.com/fedimint/fedimint/issues/3404
+
 
 Ecash
 ​
