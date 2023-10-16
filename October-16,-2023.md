@@ -1,36 +1,3 @@
-- can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
-
-client
-
-- module-specific configs https://github.com/fedimint/fedimint/pull/3394
-
-release
-
-- UI release https://github.com/fedimint/ui/releases/tag/v0.1.1
-- API breakages https://github.com/fedimint/fedimint/issues/3356
-- 0.2 https://github.com/fedimint/fedimint/issues/3344
-- ln backports https://github.com/fedimint/fedimint/issues/3397
-- 3400: [Release v0.1.3](https://github.com/fedimint/fedimint/issues/3400) - (2023-10-14 08:01:57)
-- devimint backports https://github.com/fedimint/fedimint/issues/3387
-
-testing / dev env
-
-- https://github.com/fedimint/fedimint/pull/3364
-
-ui
-
-- dockerhub descriptions https://github.com/fedimint/ui/pull/231
-- nixify https://github.com/fedimint/ui/issues/227
-
-Ecash
-​
-- 3402: [Encode notes as indexes of denomination.](https://github.com/fedimint/fedimint/issues/3402) - (2023-10-16 11:47:51)
-- 3305: [Make notes per denomination targeted by client configurable](https://github.com/fedimint/fedimint/issues/3305) - (2023-10-15 22:25:27)
-- encoding https://github.com/fedimint/fedimint/issues/3342
-- denominations https://github.com/fedimint/fedimint/pull/3401
-- remove nonce from spenable note https://github.com/fedimint/fedimint/pull/3347
-- FederationIdPrefix https://github.com/fedimint/fedimint/pull/3346
-
 Consensus
 
 - removing hbbft remnants https://github.com/fedimint/fedimint/pull/3363
@@ -45,6 +12,15 @@ Consensus
 - fee rate https://github.com/fedimint/fedimint/pull/3351
 - simplify network layer https://github.com/fedimint/fedimint/pull/3390
 - db migrations https://github.com/fedimint/fedimint/pull/3361
+
+Ecash
+​
+- 3402: [Encode notes as indexes of denomination.](https://github.com/fedimint/fedimint/issues/3402) - (2023-10-16 11:47:51)
+- 3305: [Make notes per denomination targeted by client configurable](https://github.com/fedimint/fedimint/issues/3305) - (2023-10-15 22:25:27)
+- encoding https://github.com/fedimint/fedimint/issues/3342
+- denominations https://github.com/fedimint/fedimint/pull/3401
+- remove nonce from spenable note https://github.com/fedimint/fedimint/pull/3347
+- FederationIdPrefix https://github.com/fedimint/fedimint/pull/3346
 
 Other
 
@@ -70,3 +46,30 @@ lightning
 Networking
 
 - remove reliable network layer https://github.com/fedimint/fedimint/issues/3343
+
+Setup
+
+- can't restart setup https://github.com/fedimint/ui/issues/224#issuecomment-1763478082
+
+client
+
+- module-specific configs https://github.com/fedimint/fedimint/pull/3394
+
+release
+
+- UI release https://github.com/fedimint/ui/releases/tag/v0.1.1
+- API breakages https://github.com/fedimint/fedimint/issues/3356
+- 0.2 https://github.com/fedimint/fedimint/issues/3344
+- ln backports https://github.com/fedimint/fedimint/issues/3397
+- 3400: [Release v0.1.3](https://github.com/fedimint/fedimint/issues/3400) - (2023-10-14 08:01:57)
+- devimint backports https://github.com/fedimint/fedimint/issues/3387
+
+testing / dev env
+
+- https://github.com/fedimint/fedimint/pull/3364
+
+ui
+
+- dockerhub descriptions https://github.com/fedimint/ui/pull/231
+- nixify https://github.com/fedimint/ui/issues/227
+
