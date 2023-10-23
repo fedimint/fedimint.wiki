@@ -76,3 +76,4 @@ Recordings of these calls are uploaded to [bitcointv.com](https://bitcointv.com/
 * [October 2, 2023](https://github.com/fedimint/fedimint/wiki/October-2,-2023)
 * [October 9, 2023](https://github.com/fedimint/fedimint/wiki/October-9,-2023)
 * [October 16, 2023](https://github.com/fedimint/fedimint/wiki/October-16,-2023)
+* [October 23, 2023](https://github.com/fedimint/fedimint/wiki/October-23,-2023)
