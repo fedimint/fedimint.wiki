@@ -39,13 +39,8 @@
 - [bug: test for ecash oob cancel failure](https://github.com/fedimint/fedimint/pull/3435)
 - [chore(deps): bump codecov/codecov-action from 3 to 4](https://github.com/fedimint/fedimint/pull/3189)
 
-
-
-
-
 ## Closed Issues
 
-- [Investigate rust native DB alternatives](https://github.com/fedimint/fedimint/issues/3398)
 - [Add `RestartNeeded` variant to retryable errors](https://github.com/fedimint/fedimint/issues/3410)
 - [fedimint-cli/gateway-cli should show how much was pegged-in](https://github.com/fedimint/fedimint/issues/3324)
 - [Support re-attempting LN invoice payment](https://github.com/fedimint/fedimint/issues/3248)
