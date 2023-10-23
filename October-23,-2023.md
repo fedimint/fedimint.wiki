@@ -28,12 +28,10 @@
 
 ## DevOps
 
-- [re-enable required cross ci checks](https://github.com/fedimint/fedimint/issues/3431)
 - [Docker: To `v` or not to `v`](https://github.com/fedimint/fedimint/issues/3409)
 
 ## Misc
 
-- [Delete multipass setup instructions](https://github.com/fedimint/fedimint/issues/3414)
 - [refactor: remove TieredMulti from MintInput and MintOutput, use single ecash notes instead](https://github.com/fedimint/fedimint/pull/3227)
 - [Split `IBitcoindRpc` into separate server-side and client-side traits](https://github.com/fedimint/fedimint/issues/3331)
 - [refactor: move `OperationId` to `fedimint_core`](https://github.com/fedimint/fedimint/pull/3440)
