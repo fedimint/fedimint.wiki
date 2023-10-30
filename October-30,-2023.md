@@ -1,4 +1,45 @@
 
+Consensus
+
+- prefix panix https://github.com/fedimint/fedimint/issues/3481
+- port recovery tool https://github.com/fedimint/fedimint/issues/3482
+- stateless nonce generation https://github.com/fedimint/fedimint/issues/3480
+
+CI
+
+- https://github.com/fedimint/fedimint/issues/70#issuecomment-1783594248
+
+Lightning
+
+- bug https://github.com/fedimint/fedimint/issues/3478
+- logging https://github.com/fedimint/fedimint/issues/3477
+- re-register https://github.com/fedimint/fedimint/issues/3338#issuecomment-1785013345
+- gateway wightlist https://github.com/fedimint/fedimint/issues/3420
+- lightninggatewaykey https://github.com/fedimint/fedimint/issues/3479
+- ng https://github.com/fedimint/fedimint/issues/3467
+
+Client
+
+- https://github.com/fedimint/fedimint/issues/2610
+- https://github.com/fedimint/fedimint/issues/2543
+
+0.2
+
+- milestones https://github.com/fedimint/fedimint/milestones
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # Open Issues
 
