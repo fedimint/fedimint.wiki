@@ -68,3 +68,4 @@
 - [Port "legacy" integration tests](https://github.com/fedimint/fedimint/issues/3234)
 - [JSON-serialization of fedimint-client states in snake_case](https://github.com/fedimint/fedimint/issues/3332)
 - [backwards incompatible label](https://github.com/fedimint/fedimint/labels/backwards%20incompatible)
+- [board](https://github.com/orgs/fedimint/projects/5)
