@@ -1,5 +1,4 @@
-​
-## Client
+​## Client
 ​
 - [Client state machine failure and retry abstraction](https://github.com/fedimint/fedimint/issues/3530)
 - [Derive root secret that is actually used using federation id ](https://github.com/fedimint/fedimint/issues/3508)
