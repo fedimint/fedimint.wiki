@@ -28,12 +28,13 @@
 - [feat: propose vetted gateways meta field](https://github.com/fedimint/fedimint/pull/3434)
 
 
-## UI
+## UI / Setup
 
 - [Wrong esplora URL being used when a custom one was set](https://github.com/fedimint/fedimint/issues/3525)
 - [Allow guardians to set custom `client_default_bitcoin_rpc` during setup](https://github.com/fedimint/fedimint/issues/3531)
 - [Whenever `ConfigGenApi::state` is changed, log this change at `INFO` level](https://github.com/fedimint/fedimint/issues/3499)
 - [Surface semantic version of fedimintd/gatewayd via API](https://github.com/fedimint/fedimint/issues/3169)
+- [revive reliable networking for dkg](https://github.com/fedimint/fedimint/issues/3532)
 
 ## DB
 
