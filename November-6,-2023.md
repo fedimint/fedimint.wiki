@@ -1,3 +1,4 @@
+
 ​## Client
 ​
 - [Client state machine failure and retry abstraction](https://github.com/fedimint/fedimint/issues/3530)
@@ -67,21 +68,3 @@
 - [Port "legacy" integration tests](https://github.com/fedimint/fedimint/issues/3234)
 - [JSON-serialization of fedimint-client states in snake_case](https://github.com/fedimint/fedimint/issues/3332)
 - [backwards incompatible label](https://github.com/fedimint/fedimint/labels/backwards%20incompatible)
-
-# Open Pull Requests
-​
-- [fix+build(deps): bump `fedimint-core` jsonrpsee dependency,  and fix `SafeUrl` parsing](https://github.com/fedimint/fedimint/pull/3454)
-​​
-# Closed Pull Requests
-​
-- [[Backport releases/v0.1] fix: Reduce client log levels](https://github.com/fedimint/fedimint/pull/3503)
-- [fix: Reduce client log levels](https://github.com/fedimint/fedimint/pull/3502)
-- [refactor: ClientWeak and move logic to ClientInner](https://github.com/fedimint/fedimint/pull/3466)
-- [fix: let load-test-tool properly load the wallet from archive dir](https://github.com/fedimint/fedimint/pull/3495)
-- [docs: update readme](https://github.com/fedimint/fedimint/pull/3483)
-- [dev: expose FM_INVITE_CODE in user shells](https://github.com/fedimint/fedimint/pull/3463)
-- [backport: fix: don't limit max number of concurrent requests](https://github.com/fedimint/fedimint/pull/3470)
-- [fix: increase limit of max number of concurrent requests](https://github.com/fedimint/fedimint/pull/3497)
-- [chore(deps): bump korthout/backport-action from 1 to 2](https://github.com/fedimint/fedimint/pull/3485)
-- [chore: bump version of tonic lnd](https://github.com/fedimint/fedimint/pull/3484)
-- [feat: ClientModule::leave ](https://github.com/fedimint/fedimint/pull/3446)
