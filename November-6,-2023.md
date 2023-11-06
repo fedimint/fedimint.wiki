@@ -14,7 +14,8 @@
 - [feat: trait for NotesSelection in OOB spend](https://github.com/fedimint/fedimint/pull/3490)
 - [bug: test for ecash oob cancel failure](https://github.com/fedimint/fedimint/pull/3435)
 - [WIP: new backup/recovery API](https://github.com/fedimint/fedimint/pull/3008)
-- [feat: Add Preimage Authentication to Gateway](https://github.com/fedimint/fedimint/pull/3425)
+- [feat: make federation info available before joining](https://github.com/fedimint/fedimint/pull/3515)
+
 
 ## Lightning
 
@@ -23,6 +24,9 @@
 - [gateway bug](https://github.com/fedimint/fedimint/issues/3478)
 - [DO NOT MERGE: feat(dbtool): dump state machines](https://github.com/fedimint/fedimint/pull/3492)
 - [feat: match node network to the gateway configuration](https://github.com/fedimint/fedimint/pull/3488)
+- [feat: Add Preimage Authentication to Gateway](https://github.com/fedimint/fedimint/pull/3425)
+- [feat: propose vetted gateways meta field](https://github.com/fedimint/fedimint/pull/3434)
+
 
 ## UI
 
@@ -71,13 +75,6 @@
 ​​
 # Closed Pull Requests
 ​
-- [Only give gatewayd read access to lnd files](https://github.com/fedimint/fedimint/pull/3523)
-- [Remove unecessary restart on docker](https://github.com/fedimint/fedimint/pull/3522)
-- [feat: make federation info available before joining](https://github.com/fedimint/fedimint/pull/3515)
-- [feat: gateway checks network on connect federation](https://github.com/fedimint/fedimint/pull/3455)
-- [chore(docker): use 0.1 docker tags for ui images to always use latest 0.1.x release](https://github.com/fedimint/fedimint/pull/3498)
-- [Fix docker tags](https://github.com/fedimint/fedimint/pull/3511)
-- [feat: propose vetted gateways meta field](https://github.com/fedimint/fedimint/pull/3434)
 - [[Backport releases/v0.1] fix: Reduce client log levels](https://github.com/fedimint/fedimint/pull/3503)
 - [fix: Reduce client log levels](https://github.com/fedimint/fedimint/pull/3502)
 - [refactor: ClientWeak and move logic to ClientInner](https://github.com/fedimint/fedimint/pull/3466)
