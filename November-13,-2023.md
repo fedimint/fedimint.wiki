@@ -1,65 +1,56 @@
-## Client
-- [`ClientModuleInstance` should wrap `M`](https://github.com/fedimint/fedimint/issues/3562)
-- [feat: clients use vetted gateway meta field in selecting gateway](https://github.com/fedimint/fedimint/pull/3533)
-- [feat: add BitcoinAmountOrAll to fedimint-cli ](https://github.com/fedimint/fedimint/pull/3574)
-- [feat: withdraw_fees gateway rpc command](https://github.com/fedimint/fedimint/pull/3573)
-
-## Lightning / Gateway
-- [Allow forcing gateway to re-register with federation](https://github.com/fedimint/fedimint/issues/3580)
-- [Gateway: withdrawal to address from wrong network results in 500 error](https://github.com/fedimint/fedimint/issues/3575)
-- [Gateway fails to run state machines until it's restarted](https://github.com/fedimint/fedimint/issues/3478)
-
-## UI/Setup
-
-## Wallet
-- [Investigate potential overpaying fees by ~4x](https://github.com/fedimint/fedimint/issues/3534)
-- [Implement backup/recovery for wallet module](https://github.com/fedimint/fedimint/issues/2949)
-
-## DB
-- [E-cash note was replaced in DB, this should never happen!](https://github.com/fedimint/fedimint/issues/2543)
-- [Rearchitect modularized backup recovery](https://github.com/fedimint/fedimint/issues/2977)
-
-## DevOps
-- [Intermittant CI failure tracking issue II](https://github.com/fedimint/fedimint/issues/2825)
-- [Publish all dependencies as crates.io packages](https://github.com/fedimint/fedimint/issues/3168)
-- [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
-
-## Devimint
-- [Improve backend tests (especially ln-gateway) scalability](https://github.com/fedimint/fedimint/issues/3209)
-- [Devimint improvements](https://github.com/fedimint/fedimint/issues/2754)
-- [`devimint run-ui` doesn't use random ports](https://github.com/fedimint/fedimint/issues/3541)
-- [Port "legacy" integration tests](https://github.com/fedimint/fedimint/issues/3234)
-
-## Consensus
-- [Properly handle lagging broadcast channel in SM notifier](https://github.com/fedimint/fedimint/issues/3557)
-- [Allow shutdown at a given block height](https://github.com/fedimint/fedimint/issues/3572)
-- [Whitelist gateways](https://github.com/fedimint/fedimint/issues/3420)
-- [Issues on client/server while paying on AlephBFT](https://github.com/fedimint/fedimint/issues/3500)
-- [Wrong esplora URL being used when a custom one was set](https://github.com/fedimint/fedimint/issues/3525)
-- [`fedimint-cli config` crashes if there are unknown modules](https://github.com/fedimint/fedimint/issues/3548)
-- [`client.json` obsolete?](https://github.com/fedimint/fedimint/issues/3292)
-- [chore: remove client.json from client data dir](https://github.com/fedimint/fedimint/pull/3584)
-- [Mainnet federations should enforce TLS](https://github.com/fedimint/fedimint/issues/3306)
-- [RPC method to restart setup process](https://github.com/fedimint/fedimint/issues/3535)
-- [Revive reliable networking for DKG](https://github.com/fedimint/fedimint/issues/3532)
 
 ## Backwards Compatibility
 - [Making backwards compatibility easier](https://github.com/fedimint/fedimint/issues/3556)
 - [Add minor consensus versions](https://github.com/fedimint/fedimint/issues/3571)
 - [Version `OOBNotes` serialization](https://github.com/fedimint/fedimint/issues/3568)
 - [Version Invite Codes](https://github.com/fedimint/fedimint/issues/3567)
-- [Publish binairies for release branches](https://github.com/fedimint/fedimint/issues/3554)
 - [Federation Maintenance with automated migration of funds](https://github.com/fedimint/fedimint/issues/3549)
-
-## Misc
 - [Encode enums length-prefixed](https://github.com/fedimint/fedimint/issues/3569)
 - [Make all module associated types enums for extensibility](https://github.com/fedimint/fedimint/issues/3570)
-- [Whenever `ConfigGenApi::state` is changed, log this change at `INFO` level](https://github.com/fedimint/fedimint/issues/3499)
-- [Get rid of `user-shell.sh`](https://github.com/fedimint/fedimint/issues/3509)
-- [Nostrmint cli](https://github.com/fedimint/fedimint/pull/3583)
-- [chore: update nixpkgs (`nix flake update`)](https://github.com/fedimint/fedimint/pull/3578)
-- [DON'T MERGE: single guardian tests](https://github.com/fedimint/fedimint/pull/3517)
+
+## Client
+- https://github.com/fedimint/fedimint/issues/3173
+- https://github.com/fedimint/fedimint/issues/3557
+- [`ClientModuleInstance` should wrap `M`](https://github.com/fedimint/fedimint/issues/3562)
+- [feat: clients use vetted gateway meta field in selecting gateway](https://github.com/fedimint/fedimint/pull/3533)
+- https://github.com/fedimint/fedimint/issues/2543#issuecomment-1800748310
+- [Rearchitect modularized backup recovery](https://github.com/fedimint/fedimint/issues/2977)
+- [feat: add BitcoinAmountOrAll to fedimint-cli ](https://github.com/fedimint/fedimint/pull/3574)
+- [feat: withdraw_fees gateway rpc command](https://github.com/fedimint/fedimint/pull/3573)
+
+
+## Lightning / Gateway
+- [Allow forcing gateway to re-register with federation](https://github.com/fedimint/fedimint/issues/3580)
+- [Gateway: withdrawal to address from wrong network results in 500 error](https://github.com/fedimint/fedimint/issues/3575)
+- [Gateway fails to run state machines until it's restarted](https://github.com/fedimint/fedimint/issues/3478)
+- [Whitelist gateways](https://github.com/fedimint/fedimint/issues/3420)
+
+## UI/Setup
+- [RPC method to restart setup process](https://github.com/fedimint/fedimint/issues/3535)
+
+## DevOps
+- [Publish all dependencies as crates.io packages](https://github.com/fedimint/fedimint/issues/3168)
+- [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
+
+## Devimint
+- [Improve backend tests (especially ln-gateway) scalability](https://github.com/fedimint/fedimint/issues/3209)
+- [Port "legacy" integration tests](https://github.com/fedimint/fedimint/issues/3234)
+
+## Consensus
+- https://github.com/fedimint/fedimint/issues/3549
+- [Allow shutdown at a given block height](https://github.com/fedimint/fedimint/issues/3572)
+- [Wrong esplora URL being used when a custom one was set](https://github.com/fedimint/fedimint/issues/3525)
+- [Mainnet federations should enforce TLS](https://github.com/fedimint/fedimint/issues/3306)
+- [Revive reliable networking for DKG](https://github.com/fedimint/fedimint/issues/3532)
 - [feat: collect header signatures via federation API](https://github.com/fedimint/fedimint/pull/3501)
+
+## Misc
+- [chore: update nixpkgs (`nix flake update`)](https://github.com/fedimint/fedimint/pull/3578)
+- [Nostrmint cli](https://github.com/fedimint/fedimint/pull/3583)
+
+## Release
+
+- [Publish binairies for release branches](https://github.com/fedimint/fedimint/issues/3554)
 
 # Closed Issues
 
