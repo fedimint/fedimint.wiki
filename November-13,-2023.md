@@ -1,19 +1,13 @@
 ## Client
 - [`ClientModuleInstance` should wrap `M`](https://github.com/fedimint/fedimint/issues/3562)
-- [Leave Federation](https://github.com/fedimint/fedimint/issues/3272)
-- [Client state machine failure and retry abstraction](https://github.com/fedimint/fedimint/issues/3530)
-- [Allow user defined feerate for peg-outs](https://github.com/fedimint/fedimint/issues/3180)
+- [feat: clients use vetted gateway meta field in selecting gateway](https://github.com/fedimint/fedimint/pull/3533)
 - [feat: add BitcoinAmountOrAll to fedimint-cli ](https://github.com/fedimint/fedimint/pull/3574)
 - [feat: withdraw_fees gateway rpc command](https://github.com/fedimint/fedimint/pull/3573)
-- [feat: clients use vetted gateway meta field in selecting gateway](https://github.com/fedimint/fedimint/pull/3533)
 
 ## Lightning / Gateway
-- [BOLT 12](https://github.com/fedimint/fedimint/issues/559)
 - [Allow forcing gateway to re-register with federation](https://github.com/fedimint/fedimint/issues/3580)
 - [Gateway: withdrawal to address from wrong network results in 500 error](https://github.com/fedimint/fedimint/issues/3575)
-- [Gateway option to "withdraw everything"](https://github.com/fedimint/fedimint/issues/2785)
 - [Gateway fails to run state machines until it's restarted](https://github.com/fedimint/fedimint/issues/3478)
-- [Lightning module client should re-attempt refund transaction when transaction submission fails](https://github.com/fedimint/fedimint/issues/3249)
 
 ## UI/Setup
 
