@@ -1,23 +1,32 @@
 # Meta
 * Let's try to always link issues<>closing PRs
 
-
-
-# Open Issues
+## compatability
 
 - [Make backup types enums for backwards compatibility](https://github.com/fedimint/fedimint/issues/3653)
 - [Make backups typed](https://github.com/fedimint/fedimint/issues/3654)
-- [Make client forward-compatible](https://github.com/fedimint/fedimint/issues/3556)
 - [Stop using `XOnlyPublicKey`s](https://github.com/fedimint/fedimint/issues/1458)
 - [JSON-serialization of fedimint-client states in snake_case](https://github.com/fedimint/fedimint/issues/3332)
+
+## client
+
 - [`meta_override_url` is unnecessarily wrapped in quotes](https://github.com/fedimint/fedimint/issues/3648)
 - [cache meta overrides sourced from meta_override_url](https://github.com/fedimint/fedimint/issues/3649)
-- [Allow guardians to configure estimatesmartefee conf_target](https://github.com/fedimint/fedimint/issues/3646)
-- [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
-- [Backport PR `#3631`](https://github.com/fedimint/fedimint/issues/3635)
-- [Audit sometimes starts to take a long time on long running federations](https://github.com/fedimint/fedimint/issues/3623)
 - [Modularize `fedimint-cli` commands](https://github.com/fedimint/fedimint/issues/3630)
+
+
+## wallet
+
+- [Allow guardians to configure estimatesmartefee conf_target](https://github.com/fedimint/fedimint/issues/3646)
+
+## consensus
+
+- [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
+- [Audit sometimes starts to take a long time on long running federations](https://github.com/fedimint/fedimint/issues/3623)
 - [Lightning payment timeouts on AlephBFT when under load](https://github.com/fedimint/fedimint/issues/3621)
+
+# Open Issues
+
 - [Shutdown at specific epoch when applying new consensus rules](https://github.com/fedimint/fedimint/issues/948)
 - [Parallelize everything](https://github.com/fedimint/fedimint/issues/1110)
 - [Port recovery tool to Aleph Bft Consensus](https://github.com/fedimint/fedimint/issues/3482)
