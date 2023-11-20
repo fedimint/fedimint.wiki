@@ -7,6 +7,7 @@
 - [Make backups typed](https://github.com/fedimint/fedimint/issues/3654)
 - [Stop using `XOnlyPublicKey`s](https://github.com/fedimint/fedimint/issues/1458)
 - [JSON-serialization of fedimint-client states in snake_case](https://github.com/fedimint/fedimint/issues/3332)
+- [Port recovery tool to Aleph Bft Consensus](https://github.com/fedimint/fedimint/issues/3482)
 
 ## client
 
@@ -27,9 +28,6 @@
 
 # Open Issues
 
-- [Shutdown at specific epoch when applying new consensus rules](https://github.com/fedimint/fedimint/issues/948)
-- [Parallelize everything](https://github.com/fedimint/fedimint/issues/1110)
-- [Port recovery tool to Aleph Bft Consensus](https://github.com/fedimint/fedimint/issues/3482)
 - [Issues on client/server while paying on AlephBFT](https://github.com/fedimint/fedimint/issues/3500)
 - [`fedimintd` must check `consensus.json.version` against its current consensus version.](https://github.com/fedimint/fedimint/issues/3299)
 - [On start print consensus versions](https://github.com/fedimint/fedimint/issues/3300)
