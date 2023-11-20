@@ -61,6 +61,7 @@
 - [Let us properly pay HOLD invoices](https://github.com/fedimint/fedimint/pull/3615)
 - [new load test](https://github.com/fedimint/fedimint/pull/3601)
 - [gateway debugging](https://github.com/fedimint/fedimint/pull/3605)
+- [thunderhub](https://github.com/fedimint/fedimint-thunderhub)
 
 ## dev env / ci
 
