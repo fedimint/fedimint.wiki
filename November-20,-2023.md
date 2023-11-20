@@ -8,61 +8,49 @@
 - [Stop using `XOnlyPublicKey`s](https://github.com/fedimint/fedimint/issues/1458)
 - [JSON-serialization of fedimint-client states in snake_case](https://github.com/fedimint/fedimint/issues/3332)
 - [Port recovery tool to Aleph Bft Consensus](https://github.com/fedimint/fedimint/issues/3482)
+- [Add minor consensus versions](https://github.com/fedimint/fedimint/issues/3571)
+- [Allow shutdown at a given block height](https://github.com/fedimint/fedimint/issues/3572)
 
 ## client
 
 - [`meta_override_url` is unnecessarily wrapped in quotes](https://github.com/fedimint/fedimint/issues/3648)
 - [cache meta overrides sourced from meta_override_url](https://github.com/fedimint/fedimint/issues/3649)
 - [Modularize `fedimint-cli` commands](https://github.com/fedimint/fedimint/issues/3630)
-
+- [Issues on client/server while paying on AlephBFT](https://github.com/fedimint/fedimint/issues/3500)
+- [E-cash note was replaced in DB, this should never happen!](https://github.com/fedimint/fedimint/issues/2543)
+- [refactor: stop ClientModule from accessing own module_id (mostly)](https://github.com/fedimint/fedimint/pull/3651)
+- [refactor: use ClientContext::get_own_active_states ](https://github.com/fedimint/fedimint/pull/3650)
+- [refactor: remove (some) need for manual module id handling ](https://github.com/fedimint/fedimint/pull/3642)
+- [chore: clean up two versions of same method](https://github.com/fedimint/fedimint/pull/3652)
 
 ## wallet
 
 - [Allow guardians to configure estimatesmartefee conf_target](https://github.com/fedimint/fedimint/issues/3646)
+- [fix: calculate tx fees using vbytes](https://github.com/fedimint/fedimint/pull/3641)
 
 ## consensus
 
 - [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
 - [Audit sometimes starts to take a long time on long running federations](https://github.com/fedimint/fedimint/issues/3623)
 - [Lightning payment timeouts on AlephBFT when under load](https://github.com/fedimint/fedimint/issues/3621)
-
-# Open Issues
-
-- [Issues on client/server while paying on AlephBFT](https://github.com/fedimint/fedimint/issues/3500)
-- [`fedimintd` must check `consensus.json.version` against its current consensus version.](https://github.com/fedimint/fedimint/issues/3299)
-- [On start print consensus versions](https://github.com/fedimint/fedimint/issues/3300)
 - [AlephBFT warning at session switch](https://github.com/fedimint/fedimint/issues/3404)
-- [fedimint-cli timeout while waiting for RocksDB filesystem lock](https://github.com/fedimint/fedimint/issues/3619)
-- [Add bip39 secret strategy support to fedimint-cli](https://github.com/fedimint/fedimint/issues/3618)
-- [Add minor consensus versions](https://github.com/fedimint/fedimint/issues/3571)
+
+## DB
+
 - [`just prepare_db_migration_snapshots` is broken](https://github.com/fedimint/fedimint/issues/3593)
-- [Support multiple htlc subscriptions on LND](https://github.com/fedimint/fedimint/issues/3596)
-- [Upstream `tonic_lnd` feature changes](https://github.com/fedimint/fedimint/issues/2718)
-- [Port "legacy" integration tests](https://github.com/fedimint/fedimint/issues/3234)
-- [Publish binairies for release branches](https://github.com/fedimint/fedimint/issues/3554)
-- [Wrong esplora URL being used when a custom one was set](https://github.com/fedimint/fedimint/issues/3525)
-- [Allow shutdown at a given block height](https://github.com/fedimint/fedimint/issues/3572)
-- [Gateway: withdrawal to address from wrong network results in 500 error](https://github.com/fedimint/fedimint/issues/3575)
-- [E-cash note was replaced in DB, this should never happen!](https://github.com/fedimint/fedimint/issues/2543)
-- [RPC method to restart setup process](https://github.com/fedimint/fedimint/issues/3535)
-
-
-# Open Pull Requests
-
 - [chore: get rid of `DatabaseTransactionRef`](https://github.com/fedimint/fedimint/pull/3647)
-- [Implement Next Generation Lightning ServerModule](https://github.com/fedimint/fedimint/pull/3468)
+
+## Lightning
+
+- [Support multiple htlc subscriptions on LND](https://github.com/fedimint/fedimint/issues/3596)
 - [feat: clients use vetted gateway meta field in selecting gateway](https://github.com/fedimint/fedimint/pull/3533)
-- [ refactor: stop ClientModule from accessing own module_id (mostly)](https://github.com/fedimint/fedimint/pull/3651)
-- [chore: clean up two versions of same method](https://github.com/fedimint/fedimint/pull/3652)
-- [ refactor: use ClientContext::get_own_active_states ](https://github.com/fedimint/fedimint/pull/3650)
+- [Gateway option to "withdraw everything"](https://github.com/fedimint/fedimint/issues/2785)
 - [Gateway leave federation](https://github.com/fedimint/fedimint/pull/3636)
-- [backport: chore: add timing logs to module audits](https://github.com/fedimint/fedimint/pull/3637)
-- [Nostrmint cli](https://github.com/fedimint/fedimint/pull/3583)
+- [Let us properly pay HOLD invoices](https://github.com/fedimint/fedimint/pull/3615)
 
 
 # Closed Issues
 
-- [Gateway option to "withdraw everything"](https://github.com/fedimint/fedimint/issues/2785)
 - [Whitelist gateways](https://github.com/fedimint/fedimint/issues/3420)
 - [`just test-ci-all` fails locally on linux x86-64](https://github.com/fedimint/fedimint/issues/3259)
 - [Investigate potential overpaying fees by ~4x](https://github.com/fedimint/fedimint/issues/3534)
@@ -90,11 +78,6 @@
 
 # Closed Pull Requests
 
-- [experiment: Eliminated `DatabaseTransacationRef` by (ab-)using lifetimes](https://github.com/fedimint/fedimint/pull/3644)
-- [Renamed dev-running.md  to tutorial.md ](https://github.com/fedimint/fedimint/pull/3645)
-- [ refactor: remove (some) need for manual module id handling ](https://github.com/fedimint/fedimint/pull/3642)
-- [fix: calculate tx fees using vbytes](https://github.com/fedimint/fedimint/pull/3641)
-- [Let us properly pay HOLD invoices](https://github.com/fedimint/fedimint/pull/3615)
 - [chore: remove `UnzipConsensus`](https://github.com/fedimint/fedimint/pull/3638)
 - [Renamed  dev-running.md file to tutorial.md #2836](https://github.com/fedimint/fedimint/pull/3643)
 - [refactor: get rid of GatewayClientExt](https://github.com/fedimint/fedimint/pull/3640)
