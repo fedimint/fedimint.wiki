@@ -3,6 +3,10 @@
 
 ## compatability
 
+- [enum encoding](https://github.com/fedimint/fedimint/pull/3591)
+- [associated types](https://github.com/fedimint/fedimint/issues/3570)
+- [versioned invite codes](https://github.com/fedimint/fedimint/pull/3595)
+- [versioned notes](https://github.com/fedimint/fedimint/pull/3609)
 - [Make backup types enums for backwards compatibility](https://github.com/fedimint/fedimint/issues/3653)
 - [Make backups typed](https://github.com/fedimint/fedimint/issues/3654)
 - [Stop using `XOnlyPublicKey`s](https://github.com/fedimint/fedimint/issues/1458)
@@ -18,22 +22,30 @@
 - [Modularize `fedimint-cli` commands](https://github.com/fedimint/fedimint/issues/3630)
 - [Issues on client/server while paying on AlephBFT](https://github.com/fedimint/fedimint/issues/3500)
 - [E-cash note was replaced in DB, this should never happen!](https://github.com/fedimint/fedimint/issues/2543)
+- [refactor: get rid of GatewayClientExt](https://github.com/fedimint/fedimint/pull/3640)
 - [refactor: stop ClientModule from accessing own module_id (mostly)](https://github.com/fedimint/fedimint/pull/3651)
 - [refactor: use ClientContext::get_own_active_states ](https://github.com/fedimint/fedimint/pull/3650)
 - [refactor: remove (some) need for manual module id handling ](https://github.com/fedimint/fedimint/pull/3642)
 - [chore: clean up two versions of same method](https://github.com/fedimint/fedimint/pull/3652)
+- [notifier workaround](https://github.com/fedimint/fedimint/pull/3622)
+- [fedimint-cli lock](https://github.com/fedimint/fedimint/pull/3616)
 
 ## wallet
 
 - [Allow guardians to configure estimatesmartefee conf_target](https://github.com/fedimint/fedimint/issues/3646)
 - [fix: calculate tx fees using vbytes](https://github.com/fedimint/fedimint/pull/3641)
+- [feat: add BitcoinAmountOrAll to fedimint-cli ](https://github.com/fedimint/fedimint/pull/3574)
 
 ## consensus
 
+- [chore: add timing logs to module audits](https://github.com/fedimint/fedimint/pull/3631)
 - [Panics under load test](https://github.com/fedimint/fedimint/issues/3553)
 - [Audit sometimes starts to take a long time on long running federations](https://github.com/fedimint/fedimint/issues/3623)
 - [Lightning payment timeouts on AlephBFT when under load](https://github.com/fedimint/fedimint/issues/3621)
 - [AlephBFT warning at session switch](https://github.com/fedimint/fedimint/issues/3404)
+- [cleanup: remove ability to return multiple pks per input](https://github.com/fedimint/fedimint/pull/3629)
+- [log changes to config state](https://github.com/fedimint/fedimint/pull/3603)
+- [transaction nonce](https://github.com/fedimint/fedimint/pull/3608)
 
 ## DB
 
@@ -47,7 +59,20 @@
 - [Gateway option to "withdraw everything"](https://github.com/fedimint/fedimint/issues/2785)
 - [Gateway leave federation](https://github.com/fedimint/fedimint/pull/3636)
 - [Let us properly pay HOLD invoices](https://github.com/fedimint/fedimint/pull/3615)
+- [new load test](https://github.com/fedimint/fedimint/pull/3601)
+- [gateway debugging](https://github.com/fedimint/fedimint/pull/3605)
 
+## dev env / ci
+
+- [chore: streamline how we run devimint/mprocs/tmuxinator](https://github.com/fedimint/fedimint/pull/3624)
+- [exec](https://github.com/fedimint/fedimint/pull/3617)
+- [rustfmt edition](https://github.com/fedimint/fedimint/pull/3614)
+- [fiat ci fiasco](https://github.com/fedimint/fedimint/pull/3589)
+- [release binaries](https://github.com/fedimint/fedimint/pull/3597)
+
+## other
+
+- [safeurl](https://github.com/fedimint/fedimint/issues/1298)
 
 # Closed Issues
 
@@ -78,20 +103,6 @@
 
 # Closed Pull Requests
 
-- [chore: remove `UnzipConsensus`](https://github.com/fedimint/fedimint/pull/3638)
-- [Renamed  dev-running.md file to tutorial.md #2836](https://github.com/fedimint/fedimint/pull/3643)
-- [refactor: get rid of GatewayClientExt](https://github.com/fedimint/fedimint/pull/3640)
-- [feat: make wallet associated types extensible](https://github.com/fedimint/fedimint/pull/3632)
-- [ feat: make lightning associated types extensible ](https://github.com/fedimint/fedimint/pull/3634)
-- [feat: add BitcoinAmountOrAll to fedimint-cli ](https://github.com/fedimint/fedimint/pull/3574)
-- [fix(gateway): shows the inner error instead of a "0"](https://github.com/fedimint/fedimint/pull/3612)
-- [Hothotfix](https://github.com/fedimint/fedimint/pull/3476)
-- [chore: streamline how we run devimint/mprocs/tmuxinator](https://github.com/fedimint/fedimint/pull/3624)
-- [refactor: get rid of LightningClientExt](https://github.com/fedimint/fedimint/pull/3628)
-- [chore: add timing logs to module audits](https://github.com/fedimint/fedimint/pull/3631)
-- [cleanup: remove ability to return multiple pks per input](https://github.com/fedimint/fedimint/pull/3629)
-- [refactor: `ClientModule::handle_cli_command` doesn't need Client](https://github.com/fedimint/fedimint/pull/3626)
-- [refactor: get rid of `WalletClientExt`](https://github.com/fedimint/fedimint/pull/3627)
 - [refactor: Rename `SafeUrl::reap_guts()` -> `SafeUrl::to_unsafe()`](https://github.com/fedimint/fedimint/pull/3602)
 - [chore: get rid of some noisy error level log messages ](https://github.com/fedimint/fedimint/pull/3625)
 - [feat: collect header signatures via federation API](https://github.com/fedimint/fedimint/pull/3501)
