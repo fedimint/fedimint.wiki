@@ -14,6 +14,7 @@
 - repository links to cargo.toml https://github.com/fedimint/fedimint/issues/3725
 - prefix https://github.com/fedimint/fedimint/pull/3721
 - self-published ldk-node https://github.com/fedimint/fedimint/pull/3719
+- nix?
 
 ## consensus
 
