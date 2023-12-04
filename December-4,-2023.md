@@ -1,3 +1,42 @@
+# CLI
+
+- laundry list https://github.com/fedimint/fedimint/issues/3822
+- gateway-cli too verbose https://github.com/fedimint/fedimint/issues/3815
+- arbitrary secrets https://github.com/fedimint/fedimint/issues/3828
+- setup federation https://github.com/fedimint/fedimint/pull/3796
+
+# Gateway
+
+- GET https://github.com/fedimint/fedimint/issues/3809
+- probing https://github.com/fedimint/fedimint/issues/3826
+
+# Wallet
+
+- detect external spends https://github.com/fedimint/fedimint/issues/3802
+
+# General
+
+- requires
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 # Open Issues
