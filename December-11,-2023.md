@@ -1,4 +1,61 @@
+## General
 
+- network https://github.com/fedimint/fedimint/issues/3831
+- update flake https://github.com/fedimint/fedimint/pull/3862
+
+## CI / dev env
+
+- issue for not opening backport when backport was actually opened https://github.com/fedimint/fedimint/issues/3887
+- long dirs https://github.com/fedimint/fedimint/issues/3856
+- devimint non-local addresses https://github.com/fedimint/fedimint/issues/3841
+- electrs port problems https://github.com/fedimint/fedimint/pull/3894
+- remove dead ref https://github.com/fedimint/fedimint/pull/3890
+- wasm-bindgen yanked https://github.com/fedimint/fedimint/pull/3877
+- customize version-hash https://github.com/fedimint/fedimint/pull/3858
+
+## Client
+
+- spans https://github.com/fedimint/fedimint/issues/3883
+- excessive network requests https://github.com/fedimint/fedimint/issues/3842
+- gateway selection https://github.com/fedimint/fedimint/issues/3844
+- fix ^^ https://github.com/fedimint/fedimint/pull/3882
+- gateway state machines https://github.com/fedimint/fedimint/issues/3881
+- double payments https://github.com/fedimint/fedimint/issues/3876
+- https://github.com/fedimint/fedimint/issues/3249
+- remote lightning-invoice std https://github.com/fedimint/fedimint/issues/3838
+
+## CLI
+
+- spend exact amount https://github.com/fedimint/fedimint/issues/3834
+- amount improvements https://github.com/fedimint/fedimint/pull/3889
+- https://github.com/fedimint/fedimint/pull/3880
+- split and combine https://github.com/fedimint/fedimint/pull/3879
+- configurable wallet timeouts https://github.com/fedimint/fedimint/pull/3864
+
+## Lightning
+
+- timeouts https://github.com/fedimint/fedimint/issues/3874
+- multiple outputs https://github.com/fedimint/fedimint/pull/3899
+- private payments https://github.com/fedimint/fedimint/pull/3896
+
+## Setup
+
+- config gen params after dkg https://github.com/fedimint/fedimint/issues/3875
+- restart https://github.com/fedimint/fedimint/pull/3669
+- docker image versioning https://github.com/fedimint/fedimint/pull/3853
+
+## Consensus
+
+- byte limit https://github.com/fedimint/fedimint/issues/3868
+- hotfix ^^ https://github.com/fedimint/fedimint/pull/3867
+- increase amounts https://github.com/fedimint/fedimint/issues/3866
+- fix ^^ https://github.com/fedimint/fedimint/pull/3872
+
+## Wallet
+
+- public wallet data https://github.com/fedimint/fedimint/issues/3843
+- mempool off-by-one https://github.com/fedimint/fedimint/pull/3893
+- recovery tool change outputs https://github.com/fedimint/fedimint/pull/3865
 
 # Open Issues
 
