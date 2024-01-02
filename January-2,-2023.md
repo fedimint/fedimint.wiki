@@ -1,3 +1,5 @@
+- [gateway spending limits](https://github.com/fedimint/fedimint/issues/3998)
+
 
 
 # Open Issues
