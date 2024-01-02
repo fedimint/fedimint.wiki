@@ -2,7 +2,7 @@
 - [devimint with shared daemons](https://github.com/fedimint/fedimint/issues/3985)
 - [gateway liquidity management](https://github.com/fedimint/fedimint/issues/3980)
 - [test coverage for paying lnurls](https://github.com/fedimint/fedimint/issues/3981)
-- [can get rid of tokio_unstable](https://github.com/fedimint/fedimint/issues/3951#issuecomment-18648972330
+- [can get rid of tokio_unstable](https://github.com/fedimint/fedimint/issues/3951#issuecomment-18648972330)
 - [cranelift backend](https://github.com/fedimint/fedimint/issues/3979)
 - [backwards compatibility docs](https://github.com/fedimint/fedimint/issues/3978)
 - [gateway-cli error handling](https://github.com/fedimint/fedimint/issues/3966)
