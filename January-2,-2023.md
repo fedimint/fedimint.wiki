@@ -28,7 +28,6 @@
 - [Investigate high latency on internal payments](https://github.com/fedimint/fedimint/issues/3967)
 - [Devimint backwards-compatibility tests](https://github.com/fedimint/fedimint/issues/3962)
 
-
 # Open Pull Requests
 
 - [feat: overridable binaries and cross test](https://github.com/fedimint/fedimint/pull/3982)
@@ -38,36 +37,3 @@
 - [fix: handle write write conflicts in mem db](https://github.com/fedimint/fedimint/pull/3989)
 - [chore: remove usage of bitcoin_hashes::hex::ToHex trait](https://github.com/fedimint/fedimint/pull/3994)
 - [chore: remove hbbft](https://github.com/fedimint/fedimint/pull/3993)
-
-
-# Closed Issues
-
-- [Gateway fails to pay despite LND paying invoice just fine](https://github.com/fedimint/fedimint/issues/3990)
-- [Sock paths > 108 chars breaks local test env](https://github.com/fedimint/fedimint/issues/3983)
-- [Update docker description](https://github.com/fedimint/fedimint/issues/3945)
-- [`gateway-cli info` displays far too much information](https://github.com/fedimint/fedimint/issues/3815)
-- [Backport PR `#3972`](https://github.com/fedimint/fedimint/issues/3976)
-- [`BYTE_LIMIT` limits number of e-cash notes per transaction](https://github.com/fedimint/fedimint/issues/3868)
-- [Add latency test for internal swap](https://github.com/fedimint/fedimint/issues/3695)
-
-
-# Closed Pull Requests
-
-- [chore: bump version to 0.2.1-rc4](https://github.com/fedimint/fedimint/pull/3999)
-- [[Backport releases/v0.2] feat: more server metrics](https://github.com/fedimint/fedimint/pull/3992)
-- [feat: more server metrics](https://github.com/fedimint/fedimint/pull/3975)
-- [fix: wasm dev shell on macos](https://github.com/fedimint/fedimint/pull/3986)
-- [feat: added comment/description for lnurl invoices](https://github.com/fedimint/fedimint/pull/3971)
-- [[Backport releases/v0.2] fix: dont require muc.xmpp as a traefik router](https://github.com/fedimint/fedimint/pull/3987)
-- [fix: dont require muc.xmpp as a traefik router](https://github.com/fedimint/fedimint/pull/3800)
-- [fix: prevent spamming blockchain.info with requests](https://github.com/fedimint/fedimint/pull/3969)
-- [feat: latency test for restore](https://github.com/fedimint/fedimint/pull/3956)
-- [chore: separate fedimint config info from gateway info endpoint](https://github.com/fedimint/fedimint/pull/3880)
-- [chore: update zerocopy to fix vulnerability](https://github.com/fedimint/fedimint/pull/3972)
-- [fix: client detects too big transactions and rejects them](https://github.com/fedimint/fedimint/pull/3953)
-- [chore: fix `nix flake show .#`](https://github.com/fedimint/fedimint/pull/3973)
-- [feat(lightning-client): deterministically derive lightning keys](https://github.com/fedimint/fedimint/pull/2878)
-- [chore: release v0.2.1-rc2](https://github.com/fedimint/fedimint/pull/3968)
-- [fix(lightning): proper handle timeouts while receiving a payment](https://github.com/fedimint/fedimint/pull/3963)
-- [[Backport releases/v0.2] fix(lightning): proper handle timeouts while receiving a payment](https://github.com/fedimint/fedimint/pull/3965)
-- [test: latency of internal payments within fed](https://github.com/fedimint/fedimint/pull/3964)
