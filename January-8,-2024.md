@@ -26,3 +26,6 @@
 - refactor tbs https://github.com/fedimint/fedimint/pull/4009
 - write / write https://github.com/fedimint/fedimint/pull/3989
 - bitcoin hashes https://github.com/fedimint/fedimint/pull/3994
+
+### Roadmap
+- [roadmap](https://github.com/orgs/fedimint/projects/5)
