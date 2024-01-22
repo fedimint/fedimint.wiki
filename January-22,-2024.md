@@ -1,3 +1,26 @@
+### other
+
+- tbs refactor https://github.com/fedimint/fedimint/pull/4009
+- metadata consensus module https://github.com/fedimint/fedimint/issues/4087
+- session_count https://github.com/fedimint/fedimint/issues/4066
+- backport https://github.com/fedimint/fedimint/issues/4082
+- expose dbtool https://github.com/fedimint/fedimint/pull/4075
+- backport https://github.com/fedimint/fedimint/issues/4079
+- audit rpc auth https://github.com/fedimint/fedimint/issues/4077
+- new strategy https://github.com/fedimint/fedimint/issues/1697#issuecomment-1893383585
+- https://github.com/fedimint/fedimint/pull/4090
+- rc3 https://github.com/fedimint/fedimint/pull/4089
+- module dkg msg https://github.com/fedimint/fedimint/pull/4055
+- run dummy tests https://github.com/fedimint/fedimint/pull/4018
+
+### update rust-bitcoin 
+
+- https://github.com/fedimint/fedimint/pull/4086
+
+### devimint
+
+- backwards compat https://github.com/fedimint/fedimint/pull/4010
+- client.json https://github.com/fedimint/fedimint/issues/3292#issuecomment-1893769352
 
 ### lightning
 
@@ -34,30 +57,6 @@
 ### UI
 
 - backup config+keys https://github.com/fedimint/fedimint/issues/4039
-
-### other
-
-- tbs refactor https://github.com/fedimint/fedimint/pull/4009
-- metadata consensus module https://github.com/fedimint/fedimint/issues/4087
-- session_count https://github.com/fedimint/fedimint/issues/4066
-- backport https://github.com/fedimint/fedimint/issues/4082
-- expose dbtool https://github.com/fedimint/fedimint/pull/4075
-- backport https://github.com/fedimint/fedimint/issues/4079
-- audit rpc auth https://github.com/fedimint/fedimint/issues/4077
-- new strategy https://github.com/fedimint/fedimint/issues/1697#issuecomment-1893383585
-- https://github.com/fedimint/fedimint/pull/4090
-- rc3 https://github.com/fedimint/fedimint/pull/4089
-- module dkg msg https://github.com/fedimint/fedimint/pull/4055
-- run dummy tests https://github.com/fedimint/fedimint/pull/4018
-
-### update rust-bitcoin 
-
-- https://github.com/fedimint/fedimint/pull/4086
-
-### devimint
-
-- backwards compat https://github.com/fedimint/fedimint/pull/4010
-- client.json https://github.com/fedimint/fedimint/issues/3292#issuecomment-1893769352
 
 # 0.3
 
