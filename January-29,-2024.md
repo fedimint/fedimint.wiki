@@ -57,3 +57,4 @@
 ### Deep dive
 
 - https://github.com/fedimint/fedimint/issues/4109
+- https://github.com/fedimint/fedimint/issues/4124
