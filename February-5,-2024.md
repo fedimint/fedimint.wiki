@@ -1,0 +1,1 @@
+- collect env vars https://github.com/fedimint/fedimint/issues/4191
