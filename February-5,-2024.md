@@ -1,1 +1,2 @@
 - collect env vars https://github.com/fedimint/fedimint/issues/4191
+- docker deployment tests https://github.com/fedimint/fedimint/issues/4201
