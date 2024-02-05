@@ -42,6 +42,7 @@
 - invite codes https://github.com/fedimint/fedimint/issues/4225
 - default to 1 guardian offline https://github.com/fedimint/fedimint/pull/4198
 - https://github.com/fedimint/fedimint/pull/4199
+- https://github.com/fedimint/fedimint/issues/4241
 
 ### Other
 
