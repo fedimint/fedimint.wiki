@@ -37,9 +37,9 @@
 - degraded https://github.com/fedimint/fedimint/pull/4173
 - https://github.com/fedimint/fedimint/pull/4238
 - join https://github.com/fedimint/fedimint/pull/4226
+- invite codes https://github.com/fedimint/fedimint/issues/4225
 - docker tests https://github.com/fedimint/fedimint/issues/4201
 - bc test in parallel https://github.com/fedimint/fedimint/issues/4206
-- invite codes https://github.com/fedimint/fedimint/issues/4225
 - default to 1 guardian offline https://github.com/fedimint/fedimint/pull/4198
 - https://github.com/fedimint/fedimint/pull/4199
 - https://github.com/fedimint/fedimint/issues/4241
