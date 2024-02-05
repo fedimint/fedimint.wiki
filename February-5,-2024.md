@@ -1,7 +1,3 @@
-- collect env vars https://github.com/fedimint/fedimint/issues/4191
-- docker deployment tests https://github.com/fedimint/fedimint/issues/4201
-- joscha can't run tests https://github.com/fedimint/fedimint/issues/3136
-
 ### DB
 
 - databaseversion https://github.com/fedimint/fedimint/pull/4192
@@ -10,6 +6,10 @@
 
 - https://github.com/fedimint/fedimint/issues/4196
 - https://github.com/fedimint/fedimint/issues/4195
+
+### Consensus
+
+- https://github.com/fedimint/fedimint/pull/4188
 
 ### API
 
@@ -45,6 +45,7 @@
 ### Other
 
 - https://github.com/fedimint/fedimint/pull/4086
+- collect env vars https://github.com/fedimint/fedimint/issues/4191
 
 ### 0.2
 
