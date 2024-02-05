@@ -3,7 +3,43 @@
 - joscha can't run tests https://github.com/fedimint/fedimint/issues/3136
 
 
+### Logging
 
+- https://github.com/fedimint/fedimint/issues/4196
+- https://github.com/fedimint/fedimint/issues/4195
+
+### API
+
+- https://github.com/fedimint/fedimint/issues/4190
+- units https://github.com/fedimint/fedimint/issues/4185
+
+### Client
+
+- electrum https://github.com/fedimint/fedimint/issues/4223
+- secret serialization https://github.com/fedimint/fedimint/issues/4170
+
+### Gateway
+
+- remove active gateway https://github.com/fedimint/fedimint/issues/3844#issuecomment-1919411773
+
+### Devimint / tests
+
+- degraded https://github.com/fedimint/fedimint/pull/4173
+- https://github.com/fedimint/fedimint/pull/4238
+- docker tests https://github.com/fedimint/fedimint/issues/4201
+- bc test in parallel https://github.com/fedimint/fedimint/issues/4206
+- invite codes https://github.com/fedimint/fedimint/issues/4225
+
+### 0.2
+
+- dev shell broke https://github.com/fedimint/fedimint/pull/4234
+- backwards compatibility https://github.com/fedimint/fedimint/pull/4215
+- https://github.com/fedimint/fedimint/issues/4205
+
+
+### 0.3
+
+- https://github.com/fedimint/fedimint/issues/4047
 
 # Open Issues
 
