@@ -6,11 +6,6 @@ Every Monday we do a "dev call" where we all code changes made in the previous w
 
 Recordings of these calls are uploaded to [bitcointv.com](https://bitcointv.com/c/fedimint_dev/videos).
 
-### Deep Dive Ideas
-
-- [ ] https://github.com/fedimint/fedimint/issues/3962
-- [ ] Re https://github.com/fedimint/fedimint/issues/3807, for a future deep dive where we we all turn on missing_docs for different crates and spend an hour writing docs. Ask questions where we don't understand something.
-
 ### Monday Dev Call Agendas
 
 [Dev call agenda template](https://github.com/fedimint/fedimint/wiki/Dev-call-template)
