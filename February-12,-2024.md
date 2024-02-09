@@ -1,1 +1,1 @@
-- mint state machine regression https://github.com/fedimint/fedimint/pull/4035#discussion_r1483055564
+- breaking state machine change https://github.com/fedimint/fedimint/issues/4271
