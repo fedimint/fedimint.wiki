@@ -57,3 +57,4 @@
 - degraded https://github.com/fedimint/fedimint/pull/4247
 - degraded latency https://github.com/fedimint/fedimint/pull/4173
 - wasm ecash tests https://github.com/fedimint/fedimint/pull/4304
+- mprocs on devimint tests
