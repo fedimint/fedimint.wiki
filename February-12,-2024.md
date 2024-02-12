@@ -50,6 +50,7 @@
 - https://github.com/fedimint/fedimint/pull/3468
 - https://github.com/fedimint/fedimint/pull/4295
 - scid https://github.com/fedimint/fedimint/pull/4275
+- https://github.com/tvolk131/fedimint/tree/gateway_generates_invoice
 
 ## Tests
 
