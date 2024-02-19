@@ -4,6 +4,7 @@
 - https://github.com/fedimint/fedimint/pull/4282
 - https://github.com/fedimint/fedimint/pull/4356
 - https://github.com/fedimint/fedimint/pull/4326#issuecomment-1946231291
+- https://github.com/fedimint/fedimint/pull/4274
 
 ### Testing
 
