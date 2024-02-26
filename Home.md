@@ -92,3 +92,4 @@ Recordings of these calls are uploaded to [bitcointv.com](https://bitcointv.com/
 * [February 5, 2024](https://github.com/fedimint/fedimint/wiki/February-5,-2024)
 * [February 12, 2024](https://github.com/fedimint/fedimint/wiki/February-12,-2024)
 * [February 19, 2024](https://github.com/fedimint/fedimint/wiki/February-19,-2023)
+* [February 26, 2024](https://github.com/fedimint/fedimint/wiki/February-26,-2023)
