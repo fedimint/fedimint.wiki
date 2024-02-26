@@ -35,6 +35,7 @@
 
 ### Recovery
 
+- derivation https://github.com/fedimint/fedimint/issues/1477
 - bloom filters https://github.com/fedimint/fedimint/issues/4416
 
 ### DOS
