@@ -57,3 +57,8 @@
 
 - backup keys https://github.com/fedimint/fedimint/pull/4415
 - generate passwords https://github.com/fedimint/fedimint/issues/4364
+
+### Release
+
+- https://github.com/fedimint/fedimint/issues/4047
+- https://github.com/orgs/fedimint/projects/5
