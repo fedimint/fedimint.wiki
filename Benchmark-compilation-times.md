@@ -60,3 +60,48 @@ real    0m47.992s
 user    17m25.358s
 sys     0m27.354s
 ```
+
+#### `maan2003` ryzen 9 laptop
+
+```
+user@new-plastic
+----------------
+OS: NixOS 24.05.20240217.6e2f00c (Uakari) x86_64
+Host: ASUSTeK COMPUTER INC. FA617XS
+Kernel: 6.6.16
+Uptime: 38 mins
+Packages: 640 (nix-system)
+Shell: bash 5.2.26
+Resolution: 1920x1200
+Terminal: /dev/pts/0
+CPU: AMD Ryzen 9 7940HS w/ Radeon 780M Graphics (16) @ 5.583GHz
+GPU: AMD ATI Phoenix1
+GPU: AMD ATI Radeon RX 7700S/7600/7600S/7600M XT/PRO W7600
+Memory: 3066MiB / 15216MiB
+
+Date: 2024-03-06
+Commit: f55311601e
+Dev full:
+
+real    2m25.172s
+user    29m44.601s
+sys     1m30.798s
+
+Dev incremental:
+
+real    0m15.478s
+user    0m24.371s
+sys     0m7.953s
+
+Release full:
+
+real    3m8.436s
+user    42m25.119s
+sys     1m23.139s
+
+Release incremental:
+
+real    1m42.200s
+user    24m1.040s
+sys     0m29.182s
+```
