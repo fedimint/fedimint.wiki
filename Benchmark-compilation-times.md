@@ -105,3 +105,42 @@ real    1m42.200s
 user    24m1.040s
 sys     0m29.182s
 ```
+
+---
+
+#### `@bradleystachurski`'s proxmox vm with Ryzen 5
+
+```
+OS: Ubuntu 20.04.6 LTS x86_64
+Host: KVM/QEMU (Standard PC (i440FX + PIIX, 1996) pc-i440fx-8.1)
+Kernel: 5.15.0-97-generic
+Uptime: 5 hours, 4 mins
+CPU: QEMU Virtual version 2.5+ (12) @ 3.423GHz
+Memory: 1285MiB / 32091MiB
+
+Date: 2024-03-05
+Commit: f55311601e
+Dev full:
+
+real    4m42.770s
+user    41m4.775s
+sys     2m33.114s
+
+Dev incremental:
+
+real    0m24.362s
+user    0m38.671s
+sys     0m10.583s
+
+Release full:
+
+real    6m14.947s
+user    60m56.548s
+sys     2m3.622s
+
+Release incremental:
+
+real    3m21.251s
+user    34m4.107s
+sys     0m56.908s
+```
