@@ -21,7 +21,7 @@ just bench-compilation
 Feel free to **append** your results, along with information about your OS, hardware & setup.
 
 
-#### `dpc`s recent desktop build with Ryzen 9:
+#### @dpc's recent desktop build with Ryzen 9:
 
 ```
 dpc@ren
