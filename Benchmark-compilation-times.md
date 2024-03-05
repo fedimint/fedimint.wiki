@@ -1,8 +1,8 @@
-### Why
+## Why
 
 We collect the results to to better judge the DX , but also out of curiosity, and to compare different hardware.
  
-### How
+## How
 
 In the dev shell, checkout out latest master branch and run:
 
@@ -10,14 +10,22 @@ In the dev shell, checkout out latest master branch and run:
 just bench-compilation
 ```
 
-### Results
+## Results
 
 Feel free to **append** your results, along with information about your OS, hardware & setup.
 
 
-`dpc`s recent desktop build with Ryzen 9:
+#### `dpc`s recent desktop build with Ryzen 9:
 
 ```
+dpc@ren
+-------
+OS: NixOS 23.11.20240129.f4a8d6d (Tapir) x86_64
+Host: ASUSTeK COMPUTER INC. ROG STRIX B650E-I GAMING WIFI
+Kernel: 6.7.2
+Uptime: 10 days, 21 hours, 4 mins
+Memory: 22384MiB / 63510MiB
+
 Date: 2024-37-14
 Commit: 7a36cafa29
 OS: Linux
