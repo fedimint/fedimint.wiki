@@ -8,6 +8,5 @@ just bench-compilation
 
 ### Results
 
-Feel free to post the output, along with information about your OS & machine
-
+Feel free to **append** your results, along with information about your OS, hardware & setup.
 
