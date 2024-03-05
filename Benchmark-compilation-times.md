@@ -14,3 +14,34 @@ just bench-compilation
 
 Feel free to **append** your results, along with information about your OS, hardware & setup.
 
+
+`dpc`s recent desktop build with Ryzen 9:
+
+```
+Date: 2024-37-14
+Commit: 7a36cafa29
+OS: Linux
+Dev full:
+
+real    1m2.855s
+user    21m24.474s
+sys     1m29.384s
+
+Dev incremental:
+
+real    0m9.108s
+user    0m17.348s
+sys     0m8.610s
+
+Release full:
+
+real    1m28.623s
+user    30m6.054s
+sys     1m20.572s
+
+Release incremental:
+
+real    0m47.992s
+user    17m25.358s
+sys     0m27.354s
+```
