@@ -24,6 +24,7 @@ OS: NixOS 23.11.20240129.f4a8d6d (Tapir) x86_64
 Host: ASUSTeK COMPUTER INC. ROG STRIX B650E-I GAMING WIFI
 Kernel: 6.7.2
 Uptime: 10 days, 21 hours, 4 mins
+CPU: AMD Ryzen 9 7950X3D (32) @ 5.759GHz
 Memory: 22384MiB / 63510MiB
 
 Date: 2024-37-14
