@@ -21,7 +21,7 @@ just bench-compilation
 Feel free to **append** your results, along with information about your OS, hardware & setup.
 
 
-#### @dpc's recent desktop build with Ryzen 9
+#### `@dpc`'s recent desktop build with Ryzen 9
 
 ```
 dpc@ren
@@ -61,7 +61,7 @@ user    17m25.358s
 sys     0m27.354s
 ```
 
-#### `maan2003` ryzen 9 laptop
+#### `@maan2003`'s ryzen 9 laptop
 
 ```
 user@new-plastic
@@ -145,7 +145,7 @@ user    34m4.107s
 sys     0m56.908s
 ```
 
-#### @dpc's Framework laptop
+#### `@dpc`'s Framework laptop
 
 ```
 dpc@mutex
