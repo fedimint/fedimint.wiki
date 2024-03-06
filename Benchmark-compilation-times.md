@@ -213,7 +213,7 @@ user    1m48.973s
 sys     0m35.601s
 
 Release full:
-9
+
 real    6m52.641s
 user    49m52.853s
 sys     0m55.819s
