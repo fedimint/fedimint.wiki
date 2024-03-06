@@ -144,3 +144,41 @@ real    3m21.251s
 user    34m4.107s
 sys     0m56.908s
 ```
+
+#### @dpc's Framework laptop
+
+```
+dpc@mutex
+---------
+OS: NixOS 23.11.20240129.f4a8d6d (Tapir) x86_64
+Host: Framework FRANMACP08
+Kernel: 6.7.2
+CPU: 12th Gen Intel i7-1280P (20) @ 4.700GHz
+Memory: 9220MiB / 64023MiB
+
+Date: 2024-03-05
+Commit: 054d10ab40
+Dev full:
+
+real    4m41.045s
+user    76m53.704s
+sys     3m9.785s
+
+Dev incremental:
+
+real    0m17.881s
+user    0m34.290s
+sys     0m9.498s
+
+Release full:
+
+real    6m29.313s
+user    103m30.603s
+sys     2m35.451s
+
+Release incremental:
+
+real    3m50.983s
+user    67m44.646s
+sys     1m3.924s
+```
