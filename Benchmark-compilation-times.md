@@ -182,3 +182,45 @@ real    3m50.983s
 user    67m44.646s
 sys     1m3.924s
 ```
+
+#### `@LeNei`'s Macbook Air M2
+```
+OS: macOS 14.2.1 23C71 arm64
+Host: Mac14,2
+Kernel: 23.2.0
+Uptime: 22 days, 12 mins
+Packages: 208 (brew)
+Shell: bash 5.2.26
+Resolution: 3840x2160 @ UHDHz, 2560x1664
+DE: Aqua
+WM: Quartz Compositor
+WM Theme: Blue (Dark)
+Terminal: WezTerm
+CPU: Apple M2
+GPU: Apple M2
+Memory: 7802MiB / 24576MiB
+
+Date: 2024-03-06
+Commit: 348c4d3a7a
+Dev full:
+
+real    7m34.237s
+user    35m33.406s
+sys     1m12.030s
+
+realincr5m11.271s
+user    1m48.973s
+sys     0m35.601s
+
+Release full:
+9
+real    6m52.641s
+user    49m52.853s
+sys     0m55.819s
+
+Release incremental:
+
+real    4m26.639s
+user    33m24.373s
+sys     0m20.623s
+```
