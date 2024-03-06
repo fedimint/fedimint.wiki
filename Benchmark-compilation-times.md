@@ -277,7 +277,7 @@ sys	0m43.506s
 OS: NixOS 23.11 
 Host: ASRockRack EPYCD8 
 Kernel: 6.1.68 
-Uptime: 75 days, 9 hours, 35 mins OS: NixOS 24.05pre585059.5863c27340ba (Uakari) x86_64 
+Uptime: 75 days, 9 hours, 35 mins
 Packages: 423 (nix-system) 
 Shell: bash 5.2.26 
 Resolution: 1280x1024 
