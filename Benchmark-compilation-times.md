@@ -1,6 +1,6 @@
 ## Why
 
-We collect the results to to better judge the DX, possibly detect glaring regressions and inconsistencies, but also out of curiosity, and to compare different hardware.
+We collect the results to better judge the DX, possibly detect glaring regressions and inconsistencies, but also out of curiosity, and to compare different hardware.
  
 ## How
 
