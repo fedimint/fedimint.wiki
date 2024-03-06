@@ -224,3 +224,91 @@ real    4m26.639s
 user    33m24.373s
 sys     0m20.623s
 ```
+
+#### `@elsirion`'s P14s Gen 4
+
+```
+OS: NixOS 24.05pre
+Host: LENOVO 21K5000JGE 
+Kernel: 6.7.4 
+Uptime: 3 days, 10 hours, 48 mins 
+Packages: 1428 (nix-system), 7373 (nix-user), 88 (nix-default) 
+Shell: bash 5.2.26 
+Resolution: 2880x1800 
+DE: Xfce 4.18 
+WM: i3 
+Theme: Xfce-4.6 [GTK2], Adwaita [GTK3] 
+Icons: Tango [GTK2], Rodent [GTK3] 
+Terminal: just 
+CPU: AMD Ryzen 7 PRO 7840U w/ Radeon 780M Graphics (16) @ 5.132GHz 
+GPU: AMD ATI Phoenix1 
+Memory: 16326MiB / 59975MiB 
+
+Date: 2024-03-06
+Commit: 96ad434808
+Dev full:
+
+real	3m9.083s
+user	37m53.347s
+sys	2m5.348s
+
+Dev incremental:
+
+real	0m18.468s
+user	0m32.099s
+sys	0m10.763s
+
+Release full:
+
+real	4m22.878s
+user	58m32.987s
+sys	1m57.165s
+
+Release incremental:
+
+real	2m23.608s
+user	33m56.817s
+sys	0m43.506s
+```
+
+#### `@elsirion`'s AMD EPYC build server
+
+```
+OS: NixOS 23.11 
+Host: ASRockRack EPYCD8 
+Kernel: 6.1.68 
+Uptime: 75 days, 9 hours, 35 mins OS: NixOS 24.05pre585059.5863c27340ba (Uakari) x86_64 
+Packages: 423 (nix-system) 
+Shell: bash 5.2.26 
+Resolution: 1280x1024 
+Terminal: /dev/pts/0 
+CPU: AMD EPYC 7542 (64) @ 2.900GHz 
+GPU: ASPEED Technology, Inc. ASPEED Graphics Family 
+Memory: 5998MiB / 128682MiB 
+
+Date: 2024-03-06
+Commit: 348c4d3a7a
+Dev full:
+
+real	1m23.765s
+user	35m40.398s
+sys	1m51.891s
+
+Dev incremental:
+
+real	0m11.760s
+user	0m26.651s
+sys	0m9.277s
+
+Release full:
+
+real	2m2.462s
+user	47m32.776s
+sys	1m38.923s
+
+Release incremental:
+
+real	1m4.803s
+user	26m18.556s
+sys	0m29.847s
+```
