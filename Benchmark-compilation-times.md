@@ -312,3 +312,37 @@ real	1m4.803s
 user	26m18.556s
 sys	0m29.847s
 ```
+
+#### `@m1sterc001guy`'s XEON desktop
+```
+jumoell@pop-os 
+-------------- 
+OS: Pop!_OS 22.04 LTS x86_64 
+Host: Hewlett-Packard 212A 
+Kernel: 6.2.6-76060206-generic 
+Uptime: 47 days, 13 hours, 35 mins 
+Packages: 2055 (dpkg), 52 (nix-default), 30 (flatpak) 
+Shell: bash 5.2.26 
+Resolution: 3840x2160 
+DE: GNOME 42.5 
+WM: Mutter 
+WM Theme: Pop 
+Theme: Pop-dark [GTK2/3] 
+Icons: Pop [GTK2/3] 
+Terminal: just 
+CPU: Intel Xeon E5-2630 v3 (16) @ 2.400GHz 
+GPU: NVIDIA Quadro K2200 
+Memory: 43104MiB / 128713MiB 
+
+Date: 2024-03-11
+Commit: e08dd655ce
+                       total    user     sys
+Full  check   debug:  165.88 1577.36   83.77
+Incr  check   debug:    8.26   13.18    4.41
+Full  build   debug:  409.42 4219.54  183.74
+Incr  build   debug:   44.58   55.40   17.39
+Full  check release:  139.37  882.66   68.83
+Incr  check release:   31.06   51.17    4.75
+Full  build release:  513.49 6187.96  179.39
+Incr  build release:  273.73 3470.64   68.70
+```
