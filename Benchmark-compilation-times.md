@@ -346,3 +346,29 @@ Incr  check release:   31.06   51.17    4.75
 Full  build release:  513.49 6187.96  179.39
 Incr  build release:  273.73 3470.64   68.70
 ```
+
+
+### `dpc` testing new output format
+
+```
+dpc@ren
+-------
+OS: NixOS 24.05.20240303.b8697e5 (Uakari) x86_64
+Host: ASUSTeK COMPUTER INC. ROG STRIX B650E-I GAMING WIFI
+Kernel: 6.7.7
+Uptime: 1 day, 6 hours, 9 mins
+CPU: AMD Ryzen 9 7950X3D (32) @ 5.759GHz
+Memory: 20297MiB / 63510MiB
+
+Date: 2024-03-11
+Commit: 4b26cd23a3
+                       total    user     sys
+Full  check   debug:   33.83  438.50   38.83
+Incr  check   debug:    2.93    3.76    2.37
+Full  build   debug:   61.84 1114.34   83.12
+Incr  build   debug:   10.18   18.33   10.36
+Full  check release:   25.77  228.78   34.02
+Incr  check release:    9.54   14.69    2.43
+Full  build release:   76.84 1732.95   76.50
+Incr  build release:   48.54 1042.74   27.82
+```
