@@ -372,3 +372,36 @@ Incr  check release:    9.54   14.69    2.43
 Full  build release:   76.84 1732.95   76.50
 Incr  build release:   48.54 1042.74   27.82
 ```
+
+### `@shaurya947` testing MSI Codex R2 B14NUD7-096US dual-boot w/ Fedora
+
+```
+OS: Fedora Linux 40 (Workstation Edition) x86_64 
+Host: Micro-Star International Co., Ltd. PRO B760-VC WIFI 7 BULK (MS-7D98) 
+Kernel: 6.8.9-300.fc40.x86_64 
+Uptime: 1 hour, 16 mins 
+Packages: 2029 (dnf), 50 (nix-user) 
+Shell: bash 5.2.26 
+Resolution: 1920x1080 
+DE: GNOME 46.1 (Wayland) 
+WM: Mutter 
+WM Theme: Adwaita 
+Theme: Adwaita [GTK2/3] 
+Icons: Adwaita [GTK2/3] 
+Terminal: just 
+CPU: Intel i7-14700F (28) @ 5.300GHz 
+GPU: NVIDIA GeForce RTX 4060 Ti 
+Memory: 2945MiB / 31914MiB 
+
+Date: 2024-05-10
+Commit: 0cc73cc61
+                       total    user     sys
+Full  check   debug:   40.89  527.94   29.20
+Incr  check   debug:    2.65    4.68    2.06
+Full  build   debug:   91.22 1679.70   73.32
+Incr  build   debug:   12.48   21.88    7.96
+Full  check release:   29.54  284.59   27.28
+Incr  check release:    9.77   17.58    2.26
+Full  build release:  128.30 3120.37   72.43
+Incr  build release:   86.66 2054.20   32.10
+```
