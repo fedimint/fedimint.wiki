@@ -1,0 +1,1 @@
+![Linux CI Test](https://perfit-fedimint.dpc.pw/m/eNKLuiKcRc2Q6_eTIhLuJQ/svg?title=Linux+CI+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=0)
