@@ -1,5 +1,5 @@
 
-[![Workspace Build](https://perfit.dev.fedimint.org/m/U6-uakhBSo6AHQg5tmB_bg/svg?title=Workspace+Build&y-label=seconds&start-rel=2months&end-rel=0s&min=15)](https://perfit.dev.fedimint.org/m/eNKLuiKcRc2Q6_eTIhLuJQ?title=Linux+CI+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=15)
+[![Workspace Build](https://perfit.dev.fedimint.org/m/U6-uakhBSo6AHQg5tmB_bg/svg?title=Workspace+Build&y-label=seconds&start-rel=2months&end-rel=0s&min=15)](https://perfit.dev.fedimint.org/m/U6-uakhBSo6AHQg5tmB_bg?title=Workspace+Build&y-label=seconds&start-rel=2months&end-rel=0s&min=15)
 
 [![Linux CI Test](https://perfit.dev.fedimint.org/m/eNKLuiKcRc2Q6_eTIhLuJQ/svg?title=Linux+CI+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=15)](https://perfit.dev.fedimint.org/m/eNKLuiKcRc2Q6_eTIhLuJQ?title=Linux+CI+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=15)
 
