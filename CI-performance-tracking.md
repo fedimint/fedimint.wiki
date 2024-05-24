@@ -14,3 +14,6 @@
 
 [![Backward Compat Test](https://perfit.dev.fedimint.org/m/L3yA_sgbQ_mc2t-IWtKI4g/svg?title=Backward+Compat+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=15)](https://perfit.dev.fedimint.org/m/L3yA_sgbQ_mc2t-IWtKI4g?title=Backward+Compat+Test&y-label=seconds&start-rel=2months&end-rel=0s&min=15)
 
+
+
+[![Quick Fuzzing](https://perfit.dev.fedimint.org/m/G7nbgg0NS_mR5377weP5gg/svg?title=Quick+Fuzzing&y-label=seconds&start-rel=2months&end-rel=0s&min=15)](https://perfit.dev.fedimint.org/m/G7nbgg0NS_mR5377weP5gg?title=Quick+Fuzzing&y-label=seconds&start-rel=2months&end-rel=0s&min=15)
