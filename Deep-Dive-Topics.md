@@ -1,6 +1,7 @@
 ### Upcoming
 
-Please add.
+
+* API version discovery
 
 ### Past
 
