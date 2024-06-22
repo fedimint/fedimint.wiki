@@ -405,3 +405,27 @@ Incr  check release:    9.77   17.58    2.26
 Full  build release:  128.30 3120.37   72.43
 Incr  build release:   86.66 2054.20   32.10
 ```
+
+
+### `@dpc` testing how things changed
+
+```
+dpc@ren
+-------
+OS: NixOS 24.05.20240531.805a384 (Uakari) x86_64
+Kernel: 6.8.11
+Uptime: 13 days, 23 hours, 39 mins
+Memory: 31101MiB / 63502MiB
+
+Date: 2024-06-21
+Commit: 4ee762e223
+                       total    user     sys
+Full  check   debug:   38.38  447.02   44.17
+Incr  check   debug:    3.31    4.79    3.42
+Full  build   debug:   69.23 1166.67   97.05
+Incr  build   debug:   14.32   24.23   14.01
+Full  check release:   29.36  235.47   37.98
+Incr  check release:   11.61   19.32    3.50
+Full  build release:   88.18 1836.70   87.49
+Incr  build release:   58.48 1163.73   36.20
+``
