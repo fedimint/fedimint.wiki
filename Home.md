@@ -112,3 +112,4 @@ Recordings of these calls are uploaded to [bitcointv.com](https://bitcointv.com/
 * [June 10, 2024](https://github.com/fedimint/fedimint/wiki/June-10,-2024)
 * [June 17, 2024](https://github.com/fedimint/fedimint/wiki/June-17,-2024)
 * [June 24, 2024](https://github.com/fedimint/fedimint/wiki/June-24,-2024)
+* [July 1, 2024](https://github.com/fedimint/fedimint/wiki/July-1,-2024)
