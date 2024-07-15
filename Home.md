@@ -12,6 +12,8 @@ Recordings of these calls are uploaded to [bitcointv.com](https://bitcointv.com/
 
 [Dev call agenda template](https://github.com/fedimint/fedimint/wiki/Dev-call-template)
 
+[Dev call list generator](https://dev-call.replit.app/)
+
 * [June 20, 2022](https://github.com/fedimint/minimint/wiki/June-20,-2022-Meeting)
 * [June 27, 2022](https://github.com/fedimint/minimint/wiki/June-27,-2022)
 * [July 4, 2022](https://github.com/fedimint/minimint/wiki/July-4,-2022)
