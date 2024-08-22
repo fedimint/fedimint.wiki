@@ -1,5 +1,6 @@
 ### Upcoming
 
+* client pegin refactor (https://github.com/fedimint/fedimint/pull/5473)
 
 Please add.
 
