@@ -2,7 +2,6 @@
 
 # Open Issues
 
-- [Upgrade all (most) dependencies before releasing 0.3](https://github.com/fedimint/fedimint/issues/4561)
 - [Benchmark `find_by_prefix_sorted_descending`](https://github.com/fedimint/fedimint/issues/6050)
 - [Gateway APIs for melting external ecash](https://github.com/fedimint/fedimint/issues/6026)
 - [Slow guardian recovery / synchronization](https://github.com/fedimint/fedimint/issues/6030)
@@ -24,9 +23,7 @@
 - [chore(db): improve `global_dbtx` when module uses nested `with_prefix`](https://github.com/fedimint/fedimint/pull/6058)
 - [fix: GatewayLdkClient::info() doesn't rely on timestamps](https://github.com/fedimint/fedimint/pull/6037)
 - [Update tokio-rustls to v0.26.0](https://github.com/fedimint/fedimint/pull/5956)
-- [chore(deps): bump opentelemetry from 0.24.0 to 0.25.0](https://github.com/fedimint/fedimint/pull/6061)
 - [refactor: gateway error refactor](https://github.com/fedimint/fedimint/pull/6051)
-- [chore(deps): bump tracing-opentelemetry from 0.24.0 to 0.26.0](https://github.com/fedimint/fedimint/pull/6062)
 - [feat: client side event log](https://github.com/fedimint/fedimint/pull/5995)
 - [fix: GatewayLdkClient::info() doesn't rely on esplora](https://github.com/fedimint/fedimint/pull/6022)
 - [fix: stop listening for payments when shutting down](https://github.com/fedimint/fedimint/pull/6034)
@@ -54,11 +51,6 @@
 - [chore: document lnv2 fee configuration](https://github.com/fedimint/fedimint/pull/6052)
 - [[Backport releases/v0.4] fix(consensus): cache unit count in `BackupWriter`](https://github.com/fedimint/fedimint/pull/6057)
 - [fix: misleading error message](https://github.com/fedimint/fedimint/pull/6056)
-- [chore(deps): bump the patch group across 1 directory with 7 updates](https://github.com/fedimint/fedimint/pull/6067)
-- [chore(deps): bump tower-http from 0.5.2 to 0.6.0](https://github.com/fedimint/fedimint/pull/6060)
-- [chore: bump version to v0.4.3-rc.1](https://github.com/fedimint/fedimint/pull/6066)
-- [chore(deps): bump the patch group with 6 updates](https://github.com/fedimint/fedimint/pull/6059)
-- [chore(deps): bump lnurl-rs from 0.6.0 to 0.8.0](https://github.com/fedimint/fedimint/pull/6063)
 - [Backport feat(wallet): add wallet summary](https://github.com/fedimint/fedimint/pull/6065)
 - [feat(wallet): add wallet summary](https://github.com/fedimint/fedimint/pull/6031)
 - [fix(consensus): cache unit count in `BackupWriter`](https://github.com/fedimint/fedimint/pull/6054)
@@ -83,8 +75,6 @@
 - [chore(deps): bump cachix/install-nix-action from V27 to 28](https://github.com/fedimint/fedimint/pull/6017)
 - [fix: make sync_to_chain authenticated](https://github.com/fedimint/fedimint/pull/6036)
 - [chore: reenable LNv2 inter federation tests in parallel](https://github.com/fedimint/fedimint/pull/6029)
-- [chore(deps): bump DeterminateSystems/nix-installer-action from 13 to 14](https://github.com/fedimint/fedimint/pull/6016)
-- [chore: v0.4.3-rc.0](https://github.com/fedimint/fedimint/pull/6028)
 - [chore: wallet client recovery privacy improvements (v0.4 backport)](https://github.com/fedimint/fedimint/pull/6027)
 - [fix: lower LND's max-commit-fee-rate-anchors in devimint](https://github.com/fedimint/fedimint/pull/6025)
 - [chore: add ldk logs to mprocs](https://github.com/fedimint/fedimint/pull/6024)
