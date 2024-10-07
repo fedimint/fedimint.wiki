@@ -1,4 +1,8 @@
-
+- PG Database Support
+- Production Gateways
+- 0.4.4 and all the backporting
+- Release planning / signoffs
+- Fedimint Web SDK
 
 # Open Issues
 
