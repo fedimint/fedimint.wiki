@@ -431,7 +431,9 @@ Incr  build release:   58.48 1163.73   36.20
 ```
 
 
-@dpc, routine check again
+#### @dpc, routine check again
+
+Looks like Rust 1.82 regression and more code caused some slowdown
 
 ```
 OS: NixOS 24.11.20241116.057f63b (Vicuna) x86_64
