@@ -428,4 +428,29 @@ Full  check release:   29.36  235.47   37.98
 Incr  check release:   11.61   19.32    3.50
 Full  build release:   88.18 1836.70   87.49
 Incr  build release:   58.48 1163.73   36.20
-``
+```
+
+
+@dpc, routine check again
+
+```
+OS: NixOS 24.11.20241116.057f63b (Vicuna) x86_64
+Kernel: 6.12.0-rc6
+Uptime: 2 hours, 8 mins
+Packages: 2470 (nix-system), 194 (nix-user), 2 (nix-default)
+Shell: fish 3.7.1
+
+Memory: 26452MiB / 63502MiB
+
+Date: 2024-12-10
+Commit: 894a25b6f5
+                       total    user     sys
+Full  check   debug:   51.35  731.34   83.03
+Incr  check   debug:    4.43    6.67    4.39
+Full  build   debug:  102.66 1734.37  147.62
+Incr  build   debug:   21.77   27.85   16.69
+Full  check release:   44.77  407.03   73.42
+Incr  check release:   15.42   26.21    4.48
+Full  build release:  114.43 2418.18  135.61
+Incr  build release:   60.49 1358.07   40.56
+```
