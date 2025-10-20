@@ -459,6 +459,7 @@ Incr  build release:   60.49 1358.07   40.56
 
 thesimplekid@nixos
 ------------------
+```
 OS: NixOS 25.05.810995.5da4a26309e7 (Warbler) x86_64
 Host: Framework FRANMGCP09
 Kernel: 6.17.1
@@ -478,7 +479,7 @@ Memory: 7574MiB / 63581MiB
 
 Date: 2025-10-19
 Commit: 790902a895
-```
+
                        total    user     sys
 Full  check   debug:  102.69 1655.84  124.50
 Incr  check   debug:    4.31   12.06    4.82
