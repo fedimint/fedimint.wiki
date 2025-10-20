@@ -456,3 +456,36 @@ Incr  check release:   15.42   26.21    4.48
 Full  build release:  114.43 2418.18  135.61
 Incr  build release:   60.49 1358.07   40.56
 ```
+
+thesimplekid@nixos
+------------------
+OS: NixOS 25.05.810995.5da4a26309e7 (Warbler) x86_64
+Host: Framework FRANMGCP09
+Kernel: 6.17.1
+Uptime: 5 days, 16 hours
+Packages: 1124 (nix-system), 1278 (nix-user)
+Shell: bash 5.3.3
+Resolution: 2880x1920
+DE: GNOME 48.2 (Wayland)
+WM: Mutter
+WM Theme: Adwaita
+Theme: Adwaita [GTK2/3]
+Icons: Adwaita [GTK2/3]
+Terminal: tmux
+CPU: AMD Ryzen AI 9 HX 370 w/ Radeon 890M (24) @ 5.157GHz
+GPU: AMD ATI Radeon 880M / 890M
+Memory: 7574MiB / 63581MiB
+
+Date: 2025-10-19
+Commit: 790902a895
+```
+                       total    user     sys
+Full  check   debug:  102.69 1655.84  124.50
+Incr  check   debug:    4.31   12.06    4.82
+Full  build   debug:  212.02 3871.81  199.82
+Incr  build   debug:   21.16   33.53   12.69
+Full  check release:   82.34  991.26  119.97
+Incr  check release:   15.62   44.34    5.57
+Full  build release: 1262.4628055.68  691.92
+Incr  build release: 1127.7325148.80  521.61
+```
