@@ -490,3 +490,58 @@ Incr  check release:   15.62   44.34    5.57
 Full  build release: 1262.4628055.68  691.92
 Incr  build release: 1127.7325148.80  521.61
 ```
+
+
+### dpc@ren
+
+```
+dpc@ren
+-------
+OS: NixOS 26.05 (Yarara) x86_64
+Kernel: Linux 6.19.9
+CPU: AMD Ryzen 9 7950X3D (32) @ 4.04 GHz
+Memory: 26.22 GiB / 62.01 GiB (42%)
+Swap: 5.26 GiB / 31.00 GiB (17%)
+Disk (/): 11.47 MiB / 31.00 GiB (0%) - tmpfs
+Disk (/bin): 2.61 TiB / 6.84 TiB (38%) - bcachefs [Read-only]
+
+
+Date: 2026-03-30
+Commit: 08fb6c1b613
+                       total    user     sys
+Full  check   debug:   62.21  986.43  145.05
+Incr  check   debug:    4.38   10.46    8.01
+Full  build   debug:  111.77 2129.55  213.69
+Incr  build   debug:   13.69   38.91   27.34
+Full  check release:   54.47  566.00  132.61
+Incr  check release:   15.77   39.94    7.89
+Full  build release:  448.3712471.30  674.43
+Incr  build release:  371.4410790.08  399.68
+```
+
+### dpc@tlb
+
+```
+dpc@tlb
+-------
+OS: NixOS 26.05 (Yarara) x86_64
+Kernel: Linux 6.19.9
+CPU: AMD Ryzen AI 9 HX 370 (24) @ 1.95 GHz
+Memory: 14.24 GiB / 93.59 GiB (15%)
+Swap: 0 B / 46.80 GiB (0%)
+Disk (/): 10.86 MiB / 46.80 GiB (0%) - tmpfs
+Disk (/bin): 91.67 GiB / 6.69 TiB (1%) - bcachefs [Read-only]
+
+
+Date: 2026-03-30
+Commit: 08fb6c1b613
+                       total    user     sys
+Full  check   debug:  162.62 2473.10  164.12
+Incr  check   debug:    7.66   21.89    8.53
+Full  build   debug:  317.64 5398.69  252.56
+Incr  build   debug:   19.44   69.70   21.61
+Full  check release:  129.30 1324.88  144.16
+Incr  check release:   37.23   95.91    9.08
+Full  build release: 1488.1131536.63  726.96
+Incr  build release: HANG?
+```
