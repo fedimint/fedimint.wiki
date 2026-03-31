@@ -545,3 +545,27 @@ Incr  check release:   37.23   95.91    9.08
 Full  build release: 1488.1131536.63  726.96
 Incr  build release: HANG?
 ```
+
+```
+dpc@mutex
+---------
+OS: NixOS 26.05 (Yarara) x86_64
+Kernel: Linux 6.19.9
+CPU: 12th Gen Intel(R) Core(TM) i7-1280P (20) @ 3.60 GHz
+Memory: 3.76 GiB / 62.51 GiB (6%)
+Swap: 0 B / 40.05 GiB (0%)
+Disk (/): 11.96 MiB / 31.26 GiB (0%) - tmpfs
+Disk (/bin): 755.77 GiB / 906.66 GiB (83%) - ext4 [Read-only]
+
+Date: 2026-03-31
+Commit: 5272f1734c4
+                       total    user     sys
+Full  check   debug:  226.67 2951.83  196.04
+Incr  check   debug:    8.78   25.72   10.34
+Full  build   debug:  433.46 6511.59  309.13
+Incr  build   debug:   28.67   81.74   27.63
+Full  check release:  157.38 1606.74  183.38
+Incr  check release:   42.21  107.07   12.39
+Full  build release: 2062.6238336.06  860.68
+Incr  build release: HANG?
+```
