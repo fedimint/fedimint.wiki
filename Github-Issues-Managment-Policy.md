@@ -1,12 +1,12 @@
-In order to help Fedimint's dedicated but relatively small team deliver as much of real user value as possible, and in the light of productivity gains and stress that puts on FOSS maintainers, Fedimint projects uses Github Issues and PR Open/Closed status with an explicit "currently being worked on" meaning.
+To help Fedimint's dedicated but relatively small team deliver as much real value to users as possible, and in light of productivity gains and the stress they put on FOSS maintainers, Fedimint projects use the open/closed status of GitHub issues and PRs with an explicit meaning: open means "currently being worked on."
 
-Issue or a PRs will be closed manually and automatically for various reasons, so that things that actually require attention and being actively worked on are easier to identify and focus on.
+We close issues and PRs manually and automatically for various reasons so that items that require attention and are being actively worked on are easier to identify and focus on.
 
-If a PR or Issue you care about got closed, please know that it is not a final status, and we can always re-open it at a later time. You are free and welcome to continue discussion in closed issues/PRs.
+If we close a PR or issue you care about, please know that the decision isn't final: we can always reopen it later. You're welcome to continue the discussion on closed issues and PRs.
 
 If you believe that the issue:
 
-* is actually being worked on right now, or
-* is very important (important security issue or bug).
+* is still being worked on, or
+* is very important (for example, a serious security issue or bug),
 
-Feel free to contact us on Discord or other forms of more direct communication to discuss it, but please be aware that we appreciate your ideas and help, but our time is limited, and we are trying to make Github reflect the reality of what we can do, and not what we wish we could do.
+feel free to contact us on Discord or through other direct channels to discuss it. We appreciate your ideas and help, but our time is limited, and we're trying to make GitHub reflect what we can do, not what we wish we could do.
